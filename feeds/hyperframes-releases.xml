@@ -4,11 +4,129 @@
         <title>hyperframes Releases</title>
         <link>https://github.com/heygen-com/hyperframes/releases</link>
         <description>GitHub releases for heygen-com/hyperframes</description>
-        <lastBuildDate>Sun, 29 Nov 2026 04:41:04 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 18:53:17 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/wm-zqbx/ai-rss-feeds)</generator>
         <language>en</language>
         <atom:link href="https://raw.githubusercontent.com/wm-zqbx/ai-rss-feeds/main/feeds/hyperframes-releases.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[v0.9.107]]></title>
+            <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.9.107</link>
+            <guid>https://github.com/heygen-com/hyperframes/releases/tag/v0.9.107</guid>
+            <pubDate>Sun, 29 Nov 2026 18:53:17 GMT</pubDate>
+            <description><![CDATA[<h1>HyperFrames v0.9.107</h1>
+<p>Released on 2026-11-29.</p>
+<p>Sealed previews find and click clips by id again, after 0.9.106 could leave a clip without one. Reading video frames for a render uses less memory on machines with many cores. The player now plays the sound and video of a film that does not include the runtime. Renders keep their cached video frames while other renders clean up, and Studio&#39;s history never drops an edit to make room for media it must keep.</p>
+<h2>Features</h2>
+<ul>
+<li><strong>Engine:</strong> A refused download&#39;s log line names the server that answered and its error code (<a href="https://github.com/heygen-com/hyperframes/commit/02a69b6b7ba4bf329990b0585339032d82755a9b">02a69b6b7</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9101">#9101</a>).</li>
+<li><strong>CLI:</strong> Check warns on a blank stretch between two hard cuts (<a href="https://github.com/heygen-com/hyperframes/commit/bf582adaa326a0f8e3381cceb0c17add5bcab6ce">bf582adaa</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9059">#9059</a>).</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li><strong>Studio Server:</strong> History never drops an edit to make room for bytes it must keep (<a href="https://github.com/heygen-com/hyperframes/commit/3f0a20b2c3cb1de43f80287f7227606abff6f501">3f0a20b2c</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9096">#9096</a>).</li>
+<li><strong>Studio Server:</strong> A same-size clip copied over with its time kept gets its own media copy (<a href="https://github.com/heygen-com/hyperframes/commit/c679dff75ab1231689773271a750aaf6ccf28020">c679dff75</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9098">#9098</a>).</li>
+<li><strong>Engine:</strong> A running render keeps its cached video frames through other renders&#39; cleanup (<a href="https://github.com/heygen-com/hyperframes/commit/b5fec73a18516b27430efc7e1033c23ccfda08d0">b5fec73a1</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9080">#9080</a>).</li>
+<li><strong>Engine:</strong> Asset downloads stay on HTTP/1.1 under undici 8, as they do on undici 7 (<a href="https://github.com/heygen-com/hyperframes/commit/1ec31214b423ed1cfffda99cf53ebf7d8fa777a7">1ec31214b</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9084">#9084</a>).</li>
+<li><strong>Share:</strong> A project snapshot reports progress while it reads, so a slow disk never looks stuck (<a href="https://github.com/heygen-com/hyperframes/commit/b39289066af891a4603a58ffbb362904debe6b30">b39289066</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9083">#9083</a>).</li>
+<li><strong>CLI:</strong> Check measures its screenshots outside the composition&#39;s page (<a href="https://github.com/heygen-com/hyperframes/commit/511edaee740dd6a9fb4f80bb4299d595baea7f7c">511edaee7</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9079">#9079</a>).</li>
+<li><strong>CLI:</strong> Reject bad keyframes --shot --samples, --from and --to values as usage errors (<a href="https://github.com/heygen-com/hyperframes/commit/8482be04b2cef9c8c83fefef30ba5290d8d9c878">8482be04b</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9057">#9057</a>).</li>
+<li><strong>Studio:</strong> A clip list read again keeps every change, so sealed clips get their ids (<a href="https://github.com/heygen-com/hyperframes/commit/68a6d733d1991355adc9c7a74f94433962e2bfe7">68a6d733d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9076">#9076</a>).</li>
+<li><strong>Player:</strong> A film without the runtime plays its sound unsealed, as sealed does (<a href="https://github.com/heygen-com/hyperframes/commit/e113bfd6d3134ae267933090cb511b3d80dfa67d">e113bfd6d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9071">#9071</a>).</li>
+<li><strong>Studio:</strong> A sealed preview edits text over 200,000 characters in place, as unsealed does (<a href="https://github.com/heygen-com/hyperframes/commit/17f10469e086be216fe3bbd80f1922e7d514c6f4">17f10469e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9074">#9074</a>).</li>
+<li><strong>Engine:</strong> Give each video frame extraction its share of the CPUs (<a href="https://github.com/heygen-com/hyperframes/commit/0a82f611ea77c35da5f851db6b1ad413b6219b78">0a82f611e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/8951">#8951</a>).</li>
+<li><strong>Studio:</strong> A typed caption position draws in a preview without GSAP (<a href="https://github.com/heygen-com/hyperframes/commit/bbd229f02ec1967b8b65d1d672815a08602cdfb5">bbd229f02</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9055">#9055</a>).</li>
+</ul>
+<h2>Docs &amp; Examples</h2>
+<ul>
+<li>Link docs pages to HyperFrames Studio pages, and fix outdated plan and download facts (<a href="https://github.com/heygen-com/hyperframes/commit/da8c087c2e9a1455a067262f6086d419ddab58f9">da8c087c2</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9060">#9060</a>).</li>
+</ul>
+<h2>Internal</h2>
+<ul>
+<li><strong>CI:</strong> The CLI tests run on three shards, so the first one stays inside its time limit (<a href="https://github.com/heygen-com/hyperframes/commit/be8da4850276be097b3f8e270c13ddcd050e1d5d">be8da4850</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9093">#9093</a>).</li>
+<li><strong>Edit Accuracy:</strong> A sealed drop warns in the required gate instead of dropping the pull request (<a href="https://github.com/heygen-com/hyperframes/commit/6b8be5e0eb47ffc747c499c077b76dfccd7d806e">6b8be5e0e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9089">#9089</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts a clip list read again giving its clips their ids (<a href="https://github.com/heygen-com/hyperframes/commit/05b34df828e49a622e492cdf2d5c4e745ae205f7">05b34df82</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9091">#9091</a>).</li>
+<li><strong>CI:</strong> A sealed parity row can read chosen edit accuracy cases, and scale-resize reads its own (<a href="https://github.com/heygen-com/hyperframes/commit/a7d1496255dc1daea16b1060a7484c87129440d0">a7d149625</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9090">#9090</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts an undo that adds, removes or renames an element (<a href="https://github.com/heygen-com/hyperframes/commit/915ea43110c095f83eab15308458bc7c865f90c4">915ea4311</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9085">#9085</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts timeline thumbnails in both modes (<a href="https://github.com/heygen-com/hyperframes/commit/556d44929e964f04f7e38a96f3d09832e6a4f5e2">556d44929</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9063">#9063</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts a selected layer&#39;s canvas keys after a reload (<a href="https://github.com/heygen-com/hyperframes/commit/1f4a9b758887755e17247fa89aafa2aa435a5f6f">1f4a9b758</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9072">#9072</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts redo and undo of a timing or a tween in place (<a href="https://github.com/heygen-com/hyperframes/commit/38d8d29885e8e51457f6050cc28401bf8f265958">38d8d2988</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9078">#9078</a>).</li>
+<li><strong>CI:</strong> The merge queue measures edit accuracy in a sealed preview too, and the parity gate counts it (<a href="https://github.com/heygen-com/hyperframes/commit/436c0b62ebfd30f03002353f8517b614cea4ae62">436c0b62e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9068">#9068</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts move, resize and rotate handle drags in both modes (<a href="https://github.com/heygen-com/hyperframes/commit/6c6c1474eb84066393e21a6f5d13c00eb2290ae0">6c6c1474e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9082">#9082</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts playback keys and grading previews after a reload (<a href="https://github.com/heygen-com/hyperframes/commit/767fc252c9fcf6cee58d0681873cbe4f62474717">767fc252c</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9069">#9069</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts the timeline&#39;s live retime and playhead (<a href="https://github.com/heygen-com/hyperframes/commit/91e4df87f618580e70f2a365a29c53d8f16d8b0d">91e4df87f</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9077">#9077</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts the agent&#39;s tools and resize draft (<a href="https://github.com/heygen-com/hyperframes/commit/c3d34ead4e341a5753196dae96679fc0f9c81412">c3d34ead4</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9062">#9062</a>).</li>
+<li><strong>Windows:</strong> The test step logs the machine&#39;s memory every minute (<a href="https://github.com/heygen-com/hyperframes/commit/ef1d5db76f14dca65e4abcbe9af43965a82272a4">ef1d5db76</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9075">#9075</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts caption editing and colour grading after a reload (<a href="https://github.com/heygen-com/hyperframes/commit/66278ba4cb2145d3f1d2094032a383c46dc303a4">66278ba4c</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9066">#9066</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts the player&#39;s iPhone sound and video pixels (<a href="https://github.com/heygen-com/hyperframes/commit/782155aa4ca509aacf0199084c5fc2ca4ef10f03">782155aa4</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9070">#9070</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts the layers panel after an undo that reloads (<a href="https://github.com/heygen-com/hyperframes/commit/4fcb463f12bd51a01d52d0bd451f88f5c6c3834c">4fcb463f1</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9073">#9073</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts preview loading and a late runtime (<a href="https://github.com/heygen-com/hyperframes/commit/bf7d90ad907b81c8ae22e440e3958b9906918751">bf7d90ad9</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9067">#9067</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts typing and committing inline text in both modes (<a href="https://github.com/heygen-com/hyperframes/commit/3b8b857d833137379bd76e463588fa5ef4039319">3b8b857d8</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9064">#9064</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts Studio&#39;s shortcuts after a reload (<a href="https://github.com/heygen-com/hyperframes/commit/7d332a0252b97ea04e3452a6b900d4a40092fa4c">7d332a025</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9065">#9065</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts the property panel&#39;s typed fields in both modes (<a href="https://github.com/heygen-com/hyperframes/commit/ade37bfed300e80d9a9fce7015ee956ed32f1d4a">ade37bfed</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9061">#9061</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts only rows its tests fully cover, and undo in place (<a href="https://github.com/heygen-com/hyperframes/commit/487502e3e3fbc011eb4cc08f47a647780f2ae948">487502e3e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9058">#9058</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts text fields and copy-paste in both modes (<a href="https://github.com/heygen-com/hyperframes/commit/746d591230c5de1d603d807c0dcc63effdd75483">746d59123</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9054">#9054</a>).</li>
+</ul>
+<h2>Full changelog</h2>
+<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.9.106...v0.9.107">https://github.com/heygen-com/hyperframes/compare/v0.9.106...v0.9.107</a></p>
+]]></description>
+            <content:encoded><![CDATA[<h1>HyperFrames v0.9.107</h1>
+<p>Released on 2026-11-29.</p>
+<p>Sealed previews find and click clips by id again, after 0.9.106 could leave a clip without one. Reading video frames for a render uses less memory on machines with many cores. The player now plays the sound and video of a film that does not include the runtime. Renders keep their cached video frames while other renders clean up, and Studio&#39;s history never drops an edit to make room for media it must keep.</p>
+<h2>Features</h2>
+<ul>
+<li><strong>Engine:</strong> A refused download&#39;s log line names the server that answered and its error code (<a href="https://github.com/heygen-com/hyperframes/commit/02a69b6b7ba4bf329990b0585339032d82755a9b">02a69b6b7</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9101">#9101</a>).</li>
+<li><strong>CLI:</strong> Check warns on a blank stretch between two hard cuts (<a href="https://github.com/heygen-com/hyperframes/commit/bf582adaa326a0f8e3381cceb0c17add5bcab6ce">bf582adaa</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9059">#9059</a>).</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li><strong>Studio Server:</strong> History never drops an edit to make room for bytes it must keep (<a href="https://github.com/heygen-com/hyperframes/commit/3f0a20b2c3cb1de43f80287f7227606abff6f501">3f0a20b2c</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9096">#9096</a>).</li>
+<li><strong>Studio Server:</strong> A same-size clip copied over with its time kept gets its own media copy (<a href="https://github.com/heygen-com/hyperframes/commit/c679dff75ab1231689773271a750aaf6ccf28020">c679dff75</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9098">#9098</a>).</li>
+<li><strong>Engine:</strong> A running render keeps its cached video frames through other renders&#39; cleanup (<a href="https://github.com/heygen-com/hyperframes/commit/b5fec73a18516b27430efc7e1033c23ccfda08d0">b5fec73a1</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9080">#9080</a>).</li>
+<li><strong>Engine:</strong> Asset downloads stay on HTTP/1.1 under undici 8, as they do on undici 7 (<a href="https://github.com/heygen-com/hyperframes/commit/1ec31214b423ed1cfffda99cf53ebf7d8fa777a7">1ec31214b</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9084">#9084</a>).</li>
+<li><strong>Share:</strong> A project snapshot reports progress while it reads, so a slow disk never looks stuck (<a href="https://github.com/heygen-com/hyperframes/commit/b39289066af891a4603a58ffbb362904debe6b30">b39289066</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9083">#9083</a>).</li>
+<li><strong>CLI:</strong> Check measures its screenshots outside the composition&#39;s page (<a href="https://github.com/heygen-com/hyperframes/commit/511edaee740dd6a9fb4f80bb4299d595baea7f7c">511edaee7</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9079">#9079</a>).</li>
+<li><strong>CLI:</strong> Reject bad keyframes --shot --samples, --from and --to values as usage errors (<a href="https://github.com/heygen-com/hyperframes/commit/8482be04b2cef9c8c83fefef30ba5290d8d9c878">8482be04b</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9057">#9057</a>).</li>
+<li><strong>Studio:</strong> A clip list read again keeps every change, so sealed clips get their ids (<a href="https://github.com/heygen-com/hyperframes/commit/68a6d733d1991355adc9c7a74f94433962e2bfe7">68a6d733d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9076">#9076</a>).</li>
+<li><strong>Player:</strong> A film without the runtime plays its sound unsealed, as sealed does (<a href="https://github.com/heygen-com/hyperframes/commit/e113bfd6d3134ae267933090cb511b3d80dfa67d">e113bfd6d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9071">#9071</a>).</li>
+<li><strong>Studio:</strong> A sealed preview edits text over 200,000 characters in place, as unsealed does (<a href="https://github.com/heygen-com/hyperframes/commit/17f10469e086be216fe3bbd80f1922e7d514c6f4">17f10469e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9074">#9074</a>).</li>
+<li><strong>Engine:</strong> Give each video frame extraction its share of the CPUs (<a href="https://github.com/heygen-com/hyperframes/commit/0a82f611ea77c35da5f851db6b1ad413b6219b78">0a82f611e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/8951">#8951</a>).</li>
+<li><strong>Studio:</strong> A typed caption position draws in a preview without GSAP (<a href="https://github.com/heygen-com/hyperframes/commit/bbd229f02ec1967b8b65d1d672815a08602cdfb5">bbd229f02</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9055">#9055</a>).</li>
+</ul>
+<h2>Docs &amp; Examples</h2>
+<ul>
+<li>Link docs pages to HyperFrames Studio pages, and fix outdated plan and download facts (<a href="https://github.com/heygen-com/hyperframes/commit/da8c087c2e9a1455a067262f6086d419ddab58f9">da8c087c2</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9060">#9060</a>).</li>
+</ul>
+<h2>Internal</h2>
+<ul>
+<li><strong>CI:</strong> The CLI tests run on three shards, so the first one stays inside its time limit (<a href="https://github.com/heygen-com/hyperframes/commit/be8da4850276be097b3f8e270c13ddcd050e1d5d">be8da4850</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9093">#9093</a>).</li>
+<li><strong>Edit Accuracy:</strong> A sealed drop warns in the required gate instead of dropping the pull request (<a href="https://github.com/heygen-com/hyperframes/commit/6b8be5e0eb47ffc747c499c077b76dfccd7d806e">6b8be5e0e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9089">#9089</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts a clip list read again giving its clips their ids (<a href="https://github.com/heygen-com/hyperframes/commit/05b34df828e49a622e492cdf2d5c4e745ae205f7">05b34df82</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9091">#9091</a>).</li>
+<li><strong>CI:</strong> A sealed parity row can read chosen edit accuracy cases, and scale-resize reads its own (<a href="https://github.com/heygen-com/hyperframes/commit/a7d1496255dc1daea16b1060a7484c87129440d0">a7d149625</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9090">#9090</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts an undo that adds, removes or renames an element (<a href="https://github.com/heygen-com/hyperframes/commit/915ea43110c095f83eab15308458bc7c865f90c4">915ea4311</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9085">#9085</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts timeline thumbnails in both modes (<a href="https://github.com/heygen-com/hyperframes/commit/556d44929e964f04f7e38a96f3d09832e6a4f5e2">556d44929</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9063">#9063</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts a selected layer&#39;s canvas keys after a reload (<a href="https://github.com/heygen-com/hyperframes/commit/1f4a9b758887755e17247fa89aafa2aa435a5f6f">1f4a9b758</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9072">#9072</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts redo and undo of a timing or a tween in place (<a href="https://github.com/heygen-com/hyperframes/commit/38d8d29885e8e51457f6050cc28401bf8f265958">38d8d2988</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9078">#9078</a>).</li>
+<li><strong>CI:</strong> The merge queue measures edit accuracy in a sealed preview too, and the parity gate counts it (<a href="https://github.com/heygen-com/hyperframes/commit/436c0b62ebfd30f03002353f8517b614cea4ae62">436c0b62e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9068">#9068</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts move, resize and rotate handle drags in both modes (<a href="https://github.com/heygen-com/hyperframes/commit/6c6c1474eb84066393e21a6f5d13c00eb2290ae0">6c6c1474e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9082">#9082</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts playback keys and grading previews after a reload (<a href="https://github.com/heygen-com/hyperframes/commit/767fc252c9fcf6cee58d0681873cbe4f62474717">767fc252c</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9069">#9069</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts the timeline&#39;s live retime and playhead (<a href="https://github.com/heygen-com/hyperframes/commit/91e4df87f618580e70f2a365a29c53d8f16d8b0d">91e4df87f</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9077">#9077</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts the agent&#39;s tools and resize draft (<a href="https://github.com/heygen-com/hyperframes/commit/c3d34ead4e341a5753196dae96679fc0f9c81412">c3d34ead4</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9062">#9062</a>).</li>
+<li><strong>Windows:</strong> The test step logs the machine&#39;s memory every minute (<a href="https://github.com/heygen-com/hyperframes/commit/ef1d5db76f14dca65e4abcbe9af43965a82272a4">ef1d5db76</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9075">#9075</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts caption editing and colour grading after a reload (<a href="https://github.com/heygen-com/hyperframes/commit/66278ba4cb2145d3f1d2094032a383c46dc303a4">66278ba4c</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9066">#9066</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts the player&#39;s iPhone sound and video pixels (<a href="https://github.com/heygen-com/hyperframes/commit/782155aa4ca509aacf0199084c5fc2ca4ef10f03">782155aa4</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9070">#9070</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts the layers panel after an undo that reloads (<a href="https://github.com/heygen-com/hyperframes/commit/4fcb463f12bd51a01d52d0bd451f88f5c6c3834c">4fcb463f1</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9073">#9073</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts preview loading and a late runtime (<a href="https://github.com/heygen-com/hyperframes/commit/bf7d90ad907b81c8ae22e440e3958b9906918751">bf7d90ad9</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9067">#9067</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts typing and committing inline text in both modes (<a href="https://github.com/heygen-com/hyperframes/commit/3b8b857d833137379bd76e463588fa5ef4039319">3b8b857d8</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9064">#9064</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts Studio&#39;s shortcuts after a reload (<a href="https://github.com/heygen-com/hyperframes/commit/7d332a0252b97ea04e3452a6b900d4a40092fa4c">7d332a025</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9065">#9065</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts the property panel&#39;s typed fields in both modes (<a href="https://github.com/heygen-com/hyperframes/commit/ade37bfed300e80d9a9fce7015ee956ed32f1d4a">ade37bfed</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9061">#9061</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts only rows its tests fully cover, and undo in place (<a href="https://github.com/heygen-com/hyperframes/commit/487502e3e3fbc011eb4cc08f47a647780f2ae948">487502e3e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9058">#9058</a>).</li>
+<li><strong>Studio:</strong> The sealed parity gate counts text fields and copy-paste in both modes (<a href="https://github.com/heygen-com/hyperframes/commit/746d591230c5de1d603d807c0dcc63effdd75483">746d59123</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9054">#9054</a>).</li>
+</ul>
+<h2>Full changelog</h2>
+<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.9.106...v0.9.107">https://github.com/heygen-com/hyperframes/compare/v0.9.106...v0.9.107</a></p>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[v0.9.106]]></title>
             <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.9.106</link>
@@ -3563,66 +3681,6 @@
 </ul>
 <h2>Full changelog</h2>
 <p><a href="https://github.com/heygen-com/hyperframes/compare/v0.9.54...v0.9.55">https://github.com/heygen-com/hyperframes/compare/v0.9.54...v0.9.55</a></p>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[v0.9.54]]></title>
-            <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.9.54</link>
-            <guid>https://github.com/heygen-com/hyperframes/releases/tag/v0.9.54</guid>
-            <pubDate>Sun, 15 Nov 2026 19:47:22 GMT</pubDate>
-            <description><![CDATA[<h1>HyperFrames v0.9.54</h1>
-<p>Released on 2026-11-15.</p>
-<p>Studio hosts can now run the preview on its own sealed origin with the sandboxOrigin option or VITE_STUDIO_OPAQUE_PREVIEW_ENABLED, off by default. When sealed, the preview&#39;s images, media, fetched files, console errors panel and GSAP keyframe and 3D previews keep working. Render, capture and bundling also leave out the app&#39;s own .hyperframes records.</p>
-<h2>Features</h2>
-<ul>
-<li><strong>Studio:</strong> Hosts can share the preview&#39;s editing-port client (<a href="https://github.com/heygen-com/hyperframes/commit/3a4f57252377051f6602bd0149e84f8ead0845b2">3a4f57252</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7811">#7811</a>).</li>
-<li><strong>Studio:</strong> Hosts can seal the preview frames NLEPreview draws (<a href="https://github.com/heygen-com/hyperframes/commit/a73ecff2bef2168c47625e781bc1de13c7ca23ce">a73ecff2b</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7817">#7817</a>).</li>
-<li><strong>Studio:</strong> The console errors panel reads a sealed preview over its editing port (<a href="https://github.com/heygen-com/hyperframes/commit/5341d7255c4795a9dda676cb21409a4655b2e429">5341d7255</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7824">#7824</a>).</li>
-<li><strong>Studio Server:</strong> An opaque preview loads its images, media and fetched files (<a href="https://github.com/heygen-com/hyperframes/commit/88ffe087cae5d005fdc3d7b9567283c72a9ba5d7">88ffe087c</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7806">#7806</a>).</li>
-</ul>
-<h2>Fixes</h2>
-<ul>
-<li><strong>Producer:</strong> Check scheme-prefixed media sources against the project folder (<a href="https://github.com/heygen-com/hyperframes/commit/d8e36aa9dc7b4c007cbcb6bc0be0dcb21c1205bc">d8e36aa9d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7851">#7851</a>).</li>
-<li><strong>Docs:</strong> The v0.9.53 notes list the key rules moving into core (<a href="https://github.com/heygen-com/hyperframes/commit/c46143dd7904204c6dc0a2e574607d8dab238496">c46143dd7</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7855">#7855</a>).</li>
-<li>Answer only the loopback Host on the render and capture file servers (<a href="https://github.com/heygen-com/hyperframes/commit/f891a305812e9046777e32ff49eef83afe9bf7f5">f891a3058</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7853">#7853</a>).</li>
-<li><strong>Engine:</strong> Remote downloads get an absolute deadline and stop before the disk fills (<a href="https://github.com/heygen-com/hyperframes/commit/e1043659d4490fde8458063a9585c30478464c8d">e1043659d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7827">#7827</a>).</li>
-<li><strong>CLI:</strong> The audio caches never write or read through links in .hyperframes (<a href="https://github.com/heygen-com/hyperframes/commit/9701f0639c3614f4fb33f2a83973adafd179ef08">9701f0639</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7825">#7825</a>).</li>
-<li><strong>Parsers:</strong> Helper programs never come from the project a subfolder sits in (<a href="https://github.com/heygen-com/hyperframes/commit/96cc8cb85242fc72bb2e1371048d733cb4993c68">96cc8cb85</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7845">#7845</a>).</li>
-<li><strong>CLI:</strong> A project .env key is used only when nothing is saved (<a href="https://github.com/heygen-com/hyperframes/commit/de1ce68988a6cce48a73a67a8d2c2b7fb4603bad">de1ce6898</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7848">#7848</a>).</li>
-<li><strong>CLI:</strong> Keep project text and other computers&#39; shares out of render and upload notices (<a href="https://github.com/heygen-com/hyperframes/commit/70d60ce03719030bda362d6c7107a9fa350c6090">70d60ce03</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7849">#7849</a>).</li>
-<li><strong>Studio:</strong> GSAP keyframe and 3D previews stop throwing on a sealed preview (<a href="https://github.com/heygen-com/hyperframes/commit/39dc1e232d242cdecf9ad782483587b288cc1392">39dc1e232</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7833">#7833</a>).</li>
-<li>Snapshot escapes composition text in its output; stills sweep the transcode cache (<a href="https://github.com/heygen-com/hyperframes/commit/a2f926708901f1fc52c18888db103cd768537824">a2f926708</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7832">#7832</a>).</li>
-<li>Render, capture and bundling refuse the app&#39;s .hyperframes records (<a href="https://github.com/heygen-com/hyperframes/commit/962ddb7c543519be17f6085a9c105d29d5886ecc">962ddb7c5</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7828">#7828</a>).</li>
-</ul>
-<h2>Full changelog</h2>
-<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.9.53...v0.9.54">https://github.com/heygen-com/hyperframes/compare/v0.9.53...v0.9.54</a></p>
-]]></description>
-            <content:encoded><![CDATA[<h1>HyperFrames v0.9.54</h1>
-<p>Released on 2026-11-15.</p>
-<p>Studio hosts can now run the preview on its own sealed origin with the sandboxOrigin option or VITE_STUDIO_OPAQUE_PREVIEW_ENABLED, off by default. When sealed, the preview&#39;s images, media, fetched files, console errors panel and GSAP keyframe and 3D previews keep working. Render, capture and bundling also leave out the app&#39;s own .hyperframes records.</p>
-<h2>Features</h2>
-<ul>
-<li><strong>Studio:</strong> Hosts can share the preview&#39;s editing-port client (<a href="https://github.com/heygen-com/hyperframes/commit/3a4f57252377051f6602bd0149e84f8ead0845b2">3a4f57252</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7811">#7811</a>).</li>
-<li><strong>Studio:</strong> Hosts can seal the preview frames NLEPreview draws (<a href="https://github.com/heygen-com/hyperframes/commit/a73ecff2bef2168c47625e781bc1de13c7ca23ce">a73ecff2b</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7817">#7817</a>).</li>
-<li><strong>Studio:</strong> The console errors panel reads a sealed preview over its editing port (<a href="https://github.com/heygen-com/hyperframes/commit/5341d7255c4795a9dda676cb21409a4655b2e429">5341d7255</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7824">#7824</a>).</li>
-<li><strong>Studio Server:</strong> An opaque preview loads its images, media and fetched files (<a href="https://github.com/heygen-com/hyperframes/commit/88ffe087cae5d005fdc3d7b9567283c72a9ba5d7">88ffe087c</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7806">#7806</a>).</li>
-</ul>
-<h2>Fixes</h2>
-<ul>
-<li><strong>Producer:</strong> Check scheme-prefixed media sources against the project folder (<a href="https://github.com/heygen-com/hyperframes/commit/d8e36aa9dc7b4c007cbcb6bc0be0dcb21c1205bc">d8e36aa9d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7851">#7851</a>).</li>
-<li><strong>Docs:</strong> The v0.9.53 notes list the key rules moving into core (<a href="https://github.com/heygen-com/hyperframes/commit/c46143dd7904204c6dc0a2e574607d8dab238496">c46143dd7</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7855">#7855</a>).</li>
-<li>Answer only the loopback Host on the render and capture file servers (<a href="https://github.com/heygen-com/hyperframes/commit/f891a305812e9046777e32ff49eef83afe9bf7f5">f891a3058</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7853">#7853</a>).</li>
-<li><strong>Engine:</strong> Remote downloads get an absolute deadline and stop before the disk fills (<a href="https://github.com/heygen-com/hyperframes/commit/e1043659d4490fde8458063a9585c30478464c8d">e1043659d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7827">#7827</a>).</li>
-<li><strong>CLI:</strong> The audio caches never write or read through links in .hyperframes (<a href="https://github.com/heygen-com/hyperframes/commit/9701f0639c3614f4fb33f2a83973adafd179ef08">9701f0639</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7825">#7825</a>).</li>
-<li><strong>Parsers:</strong> Helper programs never come from the project a subfolder sits in (<a href="https://github.com/heygen-com/hyperframes/commit/96cc8cb85242fc72bb2e1371048d733cb4993c68">96cc8cb85</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7845">#7845</a>).</li>
-<li><strong>CLI:</strong> A project .env key is used only when nothing is saved (<a href="https://github.com/heygen-com/hyperframes/commit/de1ce68988a6cce48a73a67a8d2c2b7fb4603bad">de1ce6898</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7848">#7848</a>).</li>
-<li><strong>CLI:</strong> Keep project text and other computers&#39; shares out of render and upload notices (<a href="https://github.com/heygen-com/hyperframes/commit/70d60ce03719030bda362d6c7107a9fa350c6090">70d60ce03</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7849">#7849</a>).</li>
-<li><strong>Studio:</strong> GSAP keyframe and 3D previews stop throwing on a sealed preview (<a href="https://github.com/heygen-com/hyperframes/commit/39dc1e232d242cdecf9ad782483587b288cc1392">39dc1e232</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7833">#7833</a>).</li>
-<li>Snapshot escapes composition text in its output; stills sweep the transcode cache (<a href="https://github.com/heygen-com/hyperframes/commit/a2f926708901f1fc52c18888db103cd768537824">a2f926708</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7832">#7832</a>).</li>
-<li>Render, capture and bundling refuse the app&#39;s .hyperframes records (<a href="https://github.com/heygen-com/hyperframes/commit/962ddb7c543519be17f6085a9c105d29d5886ecc">962ddb7c5</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7828">#7828</a>).</li>
-</ul>
-<h2>Full changelog</h2>
-<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.9.53...v0.9.54">https://github.com/heygen-com/hyperframes/compare/v0.9.53...v0.9.54</a></p>
 ]]></content:encoded>
         </item>
     </channel>
