@@ -4,11 +4,97 @@
         <title>hyperframes Releases</title>
         <link>https://github.com/heygen-com/hyperframes/releases</link>
         <description>GitHub releases for heygen-com/hyperframes</description>
-        <lastBuildDate>Tue, 15 Dec 2026 01:49:01 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 11:08:02 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/wm-zqbx/ai-rss-feeds)</generator>
         <language>en</language>
         <atom:link href="https://raw.githubusercontent.com/wm-zqbx/ai-rss-feeds/main/feeds/hyperframes-releases.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[v0.10.46]]></title>
+            <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.46</link>
+            <guid>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.46</guid>
+            <pubDate>Tue, 15 Dec 2026 11:08:02 GMT</pubDate>
+            <description><![CDATA[<h1>HyperFrames v0.10.46</h1>
+<p>Released on 2026-12-15.</p>
+<p>Hidden capture pages now release off-screen video decoders, and large renders cap concurrent ffprobe checks so heavy timelines stay stable. CLI uploads report per-file and job progress fields, Producer falls back to copying extracted frames with progress when hard-linking is refused and renders GSAP from its own copy when a CDN address cannot be downloaded, and Studio writes waveform caches off the request path.</p>
+<h2>Features</h2>
+<ul>
+<li><strong>CLI:</strong> Emit additive upload_id, path, phase, terminal bytes and job total on upload_progress (<a href="https://github.com/heygen-com/hyperframes/commit/87fa1cb5518dad5f6ddab35e943402455e7c5de7">87fa1cb551</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10257">#10257</a>).</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li><strong>Producer:</strong> Hard-link extracted frame files on link refusal and report copy progress (<a href="https://github.com/heygen-com/hyperframes/commit/f310fbc923325128b4dc23d0e4fd0da1e2375645">f310fbc923</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10250">#10250</a>).</li>
+<li><strong>Producer:</strong> Render the default GSAP from the producer&#39;s own copy (<a href="https://github.com/heygen-com/hyperframes/commit/9e2f0652633d97e213800557390c588450003589">9e2f065263</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10284">#10284</a>).</li>
+<li><strong>Producer:</strong> Use the host&#39;s GSAP when a major-only or minor-only CDN address cannot be downloaded (<a href="https://github.com/heygen-com/hyperframes/commit/33f88fa894ea4be0faf7f7307ea21874c9da5499">33f88fa894</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10281">#10281</a>).</li>
+<li><strong>Studio Server:</strong> Write waveform cache asynchronously with bounded wait and folder cap (<a href="https://github.com/heygen-com/hyperframes/commit/ff60be1d65f9d313faa156e71efa6d92b962359d">ff60be1d65</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10275">#10275</a>).</li>
+<li><strong>Ci:</strong> Wait for first CPU sample in Windows run-with-deadline tests (<a href="https://github.com/heygen-com/hyperframes/commit/3b13ee8c26e23c803dec9952694b0cca7886d187">3b13ee8c26</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10278">#10278</a>).</li>
+<li><strong>Core:</strong> Release off-screen untrimmed video decoders on hidden capture pages (<a href="https://github.com/heygen-com/hyperframes/commit/14de1f082cca4bce82ea8a8da4a1077a6937767b">14de1f082c</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10259">#10259</a>).</li>
+<li><strong>Engine:</strong> Cap concurrent ffprobe runs so large renders do not time out (<a href="https://github.com/heygen-com/hyperframes/commit/5b0e4657a96a4912a10d721add62e8ebc2f14b1e">5b0e4657a9</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10226">#10226</a>).</li>
+</ul>
+<h2>Performance</h2>
+<ul>
+<li><strong>Engine:</strong> Speed up manyTracks, audioFxRender, and urlRead tests (<a href="https://github.com/heygen-com/hyperframes/commit/b07954d2dac349ef13dd17a6084c40c128396a3d">b07954d2da</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10276">#10276</a>).</li>
+<li><strong>Ci:</strong> Shard Player Safari perf 3-way and build dist once on Linux (<a href="https://github.com/heygen-com/hyperframes/commit/d6d01cff34105e1be1c329f93816a0ec700ebab7">d6d01cff34</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10267">#10267</a>).</li>
+<li><strong>CLI:</strong> Remove artificial sleeps in publicNetwork and uploadParts tests (<a href="https://github.com/heygen-com/hyperframes/commit/73d520a4b34292f1ba4120fcbef1b5cb551cef11">73d520a4b3</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10271">#10271</a>).</li>
+<li><strong>Ci:</strong> Split Studio E2E walks into two parallel lanes (<a href="https://github.com/heygen-com/hyperframes/commit/85c9b1c98595d3ef6db1b445fab405ee9d3cbf76">85c9b1c985</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10274">#10274</a>).</li>
+<li><strong>Studio:</strong> Advance performance.now clock in previewLoads browser test (<a href="https://github.com/heygen-com/hyperframes/commit/b36f2ae049fc78d742d9e6ab375216176bc19199">b36f2ae049</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10273">#10273</a>).</li>
+<li><strong>Ci:</strong> Run Windows run-with-deadline tests concurrently (<a href="https://github.com/heygen-com/hyperframes/commit/35da0fc381c10cb8005ec9b38f1be9455846e176">35da0fc381</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10272">#10272</a>).</li>
+<li><strong>Build:</strong> Parallelize studio vite+tsup builds and verify-packed-manifests (<a href="https://github.com/heygen-com/hyperframes/commit/1e24ceb58f6f8905a2ea626a8c4f1c64d0b0ffac">1e24ceb58f</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10269">#10269</a>).</li>
+<li><strong>Ci:</strong> Skip Producer output LFS goldens and shard test-cli 4-way (<a href="https://github.com/heygen-com/hyperframes/commit/4c95dbf3ecfbf2d8af1d24a87717e852f3550181">4c95dbf3ec</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10270">#10270</a>).</li>
+<li><strong>Ci:</strong> Skip unneeded LFS checkouts across 16 non-producer Linux CI jobs (<a href="https://github.com/heygen-com/hyperframes/commit/dc4d1fa7a0a6d751ae2ad2d883e8f958c521038b">dc4d1fa7a0</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10255">#10255</a>).</li>
+</ul>
+<h2>Docs &amp; Examples</h2>
+<ul>
+<li><strong>Changelog:</strong> Weekly digest 2026-12-07-2026-12-14 (<a href="https://github.com/heygen-com/hyperframes/commit/c712b96df8a9b95fa71dc4c32281a3085cf42002">c712b96df8</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10234">#10234</a>).</li>
+</ul>
+<h2>Internal</h2>
+<ul>
+<li><strong>Engine:</strong> Tighten vacuous unit tests in shaderTransitions, processTracker, warmup, and alphaBlit (<a href="https://github.com/heygen-com/hyperframes/commit/2271343dedf0f74a4627f8aa7bd6767649db3f71">2271343ded</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10280">#10280</a>).</li>
+</ul>
+<h2>Full changelog</h2>
+<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.45...v0.10.46">https://github.com/heygen-com/hyperframes/compare/v0.10.45...v0.10.46</a></p>
+]]></description>
+            <content:encoded><![CDATA[<h1>HyperFrames v0.10.46</h1>
+<p>Released on 2026-12-15.</p>
+<p>Hidden capture pages now release off-screen video decoders, and large renders cap concurrent ffprobe checks so heavy timelines stay stable. CLI uploads report per-file and job progress fields, Producer falls back to copying extracted frames with progress when hard-linking is refused and renders GSAP from its own copy when a CDN address cannot be downloaded, and Studio writes waveform caches off the request path.</p>
+<h2>Features</h2>
+<ul>
+<li><strong>CLI:</strong> Emit additive upload_id, path, phase, terminal bytes and job total on upload_progress (<a href="https://github.com/heygen-com/hyperframes/commit/87fa1cb5518dad5f6ddab35e943402455e7c5de7">87fa1cb551</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10257">#10257</a>).</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li><strong>Producer:</strong> Hard-link extracted frame files on link refusal and report copy progress (<a href="https://github.com/heygen-com/hyperframes/commit/f310fbc923325128b4dc23d0e4fd0da1e2375645">f310fbc923</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10250">#10250</a>).</li>
+<li><strong>Producer:</strong> Render the default GSAP from the producer&#39;s own copy (<a href="https://github.com/heygen-com/hyperframes/commit/9e2f0652633d97e213800557390c588450003589">9e2f065263</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10284">#10284</a>).</li>
+<li><strong>Producer:</strong> Use the host&#39;s GSAP when a major-only or minor-only CDN address cannot be downloaded (<a href="https://github.com/heygen-com/hyperframes/commit/33f88fa894ea4be0faf7f7307ea21874c9da5499">33f88fa894</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10281">#10281</a>).</li>
+<li><strong>Studio Server:</strong> Write waveform cache asynchronously with bounded wait and folder cap (<a href="https://github.com/heygen-com/hyperframes/commit/ff60be1d65f9d313faa156e71efa6d92b962359d">ff60be1d65</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10275">#10275</a>).</li>
+<li><strong>Ci:</strong> Wait for first CPU sample in Windows run-with-deadline tests (<a href="https://github.com/heygen-com/hyperframes/commit/3b13ee8c26e23c803dec9952694b0cca7886d187">3b13ee8c26</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10278">#10278</a>).</li>
+<li><strong>Core:</strong> Release off-screen untrimmed video decoders on hidden capture pages (<a href="https://github.com/heygen-com/hyperframes/commit/14de1f082cca4bce82ea8a8da4a1077a6937767b">14de1f082c</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10259">#10259</a>).</li>
+<li><strong>Engine:</strong> Cap concurrent ffprobe runs so large renders do not time out (<a href="https://github.com/heygen-com/hyperframes/commit/5b0e4657a96a4912a10d721add62e8ebc2f14b1e">5b0e4657a9</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10226">#10226</a>).</li>
+</ul>
+<h2>Performance</h2>
+<ul>
+<li><strong>Engine:</strong> Speed up manyTracks, audioFxRender, and urlRead tests (<a href="https://github.com/heygen-com/hyperframes/commit/b07954d2dac349ef13dd17a6084c40c128396a3d">b07954d2da</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10276">#10276</a>).</li>
+<li><strong>Ci:</strong> Shard Player Safari perf 3-way and build dist once on Linux (<a href="https://github.com/heygen-com/hyperframes/commit/d6d01cff34105e1be1c329f93816a0ec700ebab7">d6d01cff34</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10267">#10267</a>).</li>
+<li><strong>CLI:</strong> Remove artificial sleeps in publicNetwork and uploadParts tests (<a href="https://github.com/heygen-com/hyperframes/commit/73d520a4b34292f1ba4120fcbef1b5cb551cef11">73d520a4b3</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10271">#10271</a>).</li>
+<li><strong>Ci:</strong> Split Studio E2E walks into two parallel lanes (<a href="https://github.com/heygen-com/hyperframes/commit/85c9b1c98595d3ef6db1b445fab405ee9d3cbf76">85c9b1c985</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10274">#10274</a>).</li>
+<li><strong>Studio:</strong> Advance performance.now clock in previewLoads browser test (<a href="https://github.com/heygen-com/hyperframes/commit/b36f2ae049fc78d742d9e6ab375216176bc19199">b36f2ae049</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10273">#10273</a>).</li>
+<li><strong>Ci:</strong> Run Windows run-with-deadline tests concurrently (<a href="https://github.com/heygen-com/hyperframes/commit/35da0fc381c10cb8005ec9b38f1be9455846e176">35da0fc381</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10272">#10272</a>).</li>
+<li><strong>Build:</strong> Parallelize studio vite+tsup builds and verify-packed-manifests (<a href="https://github.com/heygen-com/hyperframes/commit/1e24ceb58f6f8905a2ea626a8c4f1c64d0b0ffac">1e24ceb58f</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10269">#10269</a>).</li>
+<li><strong>Ci:</strong> Skip Producer output LFS goldens and shard test-cli 4-way (<a href="https://github.com/heygen-com/hyperframes/commit/4c95dbf3ecfbf2d8af1d24a87717e852f3550181">4c95dbf3ec</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10270">#10270</a>).</li>
+<li><strong>Ci:</strong> Skip unneeded LFS checkouts across 16 non-producer Linux CI jobs (<a href="https://github.com/heygen-com/hyperframes/commit/dc4d1fa7a0a6d751ae2ad2d883e8f958c521038b">dc4d1fa7a0</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10255">#10255</a>).</li>
+</ul>
+<h2>Docs &amp; Examples</h2>
+<ul>
+<li><strong>Changelog:</strong> Weekly digest 2026-12-07-2026-12-14 (<a href="https://github.com/heygen-com/hyperframes/commit/c712b96df8a9b95fa71dc4c32281a3085cf42002">c712b96df8</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10234">#10234</a>).</li>
+</ul>
+<h2>Internal</h2>
+<ul>
+<li><strong>Engine:</strong> Tighten vacuous unit tests in shaderTransitions, processTracker, warmup, and alphaBlit (<a href="https://github.com/heygen-com/hyperframes/commit/2271343dedf0f74a4627f8aa7bd6767649db3f71">2271343ded</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10280">#10280</a>).</li>
+</ul>
+<h2>Full changelog</h2>
+<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.45...v0.10.46">https://github.com/heygen-com/hyperframes/compare/v0.10.45...v0.10.46</a></p>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[v0.10.45]]></title>
             <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.45</link>
@@ -3833,38 +3919,6 @@
 </ul>
 <h2>Full changelog</h2>
 <p><a href="https://github.com/heygen-com/hyperframes/compare/v0.9.102...v0.9.103">https://github.com/heygen-com/hyperframes/compare/v0.9.102...v0.9.103</a></p>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[v0.9.102]]></title>
-            <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.9.102</link>
-            <guid>https://github.com/heygen-com/hyperframes/releases/tag/v0.9.102</guid>
-            <pubDate>Fri, 27 Nov 2026 01:25:43 GMT</pubDate>
-            <description><![CDATA[<h1>HyperFrames v0.9.102</h1>
-<p>Released on 2026-11-27.</p>
-<p>Studio stays responsive when a preview asks for paused frames or the disk holding a history lock stops answering. The CLI reports EPIPE crashes from browser pipes, and core starts safely when the page has no body yet.</p>
-<h2>Fixes</h2>
-<ul>
-<li><strong>CLI:</strong> Report non-stdio EPIPE crashes and guard launched browser pipes (<a href="https://github.com/heygen-com/hyperframes/commit/bd477dc45215c70d98879bb5f3cb9f170184e7e9">bd477dc45</a>, <a href="https://github.com/heygen-com/hyperframes/pull/8949">#8949</a>).</li>
-<li><strong>Studio Server:</strong> A history lock on a disk that stops answering no longer freezes the app (<a href="https://github.com/heygen-com/hyperframes/commit/281db3bd6dfd0cb914f44c3bcfd6f752c86d9c4f">281db3bd6</a>, <a href="https://github.com/heygen-com/hyperframes/pull/8948">#8948</a>).</li>
-<li><strong>Core:</strong> Guard runtime init and paused video observer when document.body is null (<a href="https://github.com/heygen-com/hyperframes/commit/0c3bd551e2cd8dd2d1dcb5540c8240e1120a7d48">0c3bd551e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/8936">#8936</a>).</li>
-<li><strong>Studio:</strong> Keep the editor responsive when a preview asks for paused frames (<a href="https://github.com/heygen-com/hyperframes/commit/5d0d9945d5c44182d8bd04ae1bebbaa257f1cc09">5d0d9945d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/8943">#8943</a>).</li>
-</ul>
-<h2>Full changelog</h2>
-<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.9.101...v0.9.102">https://github.com/heygen-com/hyperframes/compare/v0.9.101...v0.9.102</a></p>
-]]></description>
-            <content:encoded><![CDATA[<h1>HyperFrames v0.9.102</h1>
-<p>Released on 2026-11-27.</p>
-<p>Studio stays responsive when a preview asks for paused frames or the disk holding a history lock stops answering. The CLI reports EPIPE crashes from browser pipes, and core starts safely when the page has no body yet.</p>
-<h2>Fixes</h2>
-<ul>
-<li><strong>CLI:</strong> Report non-stdio EPIPE crashes and guard launched browser pipes (<a href="https://github.com/heygen-com/hyperframes/commit/bd477dc45215c70d98879bb5f3cb9f170184e7e9">bd477dc45</a>, <a href="https://github.com/heygen-com/hyperframes/pull/8949">#8949</a>).</li>
-<li><strong>Studio Server:</strong> A history lock on a disk that stops answering no longer freezes the app (<a href="https://github.com/heygen-com/hyperframes/commit/281db3bd6dfd0cb914f44c3bcfd6f752c86d9c4f">281db3bd6</a>, <a href="https://github.com/heygen-com/hyperframes/pull/8948">#8948</a>).</li>
-<li><strong>Core:</strong> Guard runtime init and paused video observer when document.body is null (<a href="https://github.com/heygen-com/hyperframes/commit/0c3bd551e2cd8dd2d1dcb5540c8240e1120a7d48">0c3bd551e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/8936">#8936</a>).</li>
-<li><strong>Studio:</strong> Keep the editor responsive when a preview asks for paused frames (<a href="https://github.com/heygen-com/hyperframes/commit/5d0d9945d5c44182d8bd04ae1bebbaa257f1cc09">5d0d9945d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/8943">#8943</a>).</li>
-</ul>
-<h2>Full changelog</h2>
-<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.9.101...v0.9.102">https://github.com/heygen-com/hyperframes/compare/v0.9.101...v0.9.102</a></p>
 ]]></content:encoded>
         </item>
     </channel>
