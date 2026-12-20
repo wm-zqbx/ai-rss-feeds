@@ -4,11 +4,117 @@
         <title>hyperframes Releases</title>
         <link>https://github.com/heygen-com/hyperframes/releases</link>
         <description>GitHub releases for heygen-com/hyperframes</description>
-        <lastBuildDate>Sat, 19 Dec 2026 15:48:02 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 00:54:07 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/wm-zqbx/ai-rss-feeds)</generator>
         <language>en</language>
         <atom:link href="https://raw.githubusercontent.com/wm-zqbx/ai-rss-feeds/main/feeds/hyperframes-releases.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[v0.10.55]]></title>
+            <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.55</link>
+            <guid>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.55</guid>
+            <pubDate>Sun, 20 Dec 2026 00:54:07 GMT</pubDate>
+            <description><![CDATA[<h1>HyperFrames v0.10.55</h1>
+<p>Released on 2026-12-20.</p>
+<p>On iOS, paused videos could go blank after you scrubbed or switched apps. The player now keeps a copy of the paused frame behind the video.</p>
+<h2>Fixes</h2>
+<ul>
+<li>On iOS, the player keeps a paused video frame visible when WebKit stops drawing it after a seek or an app switch (<a href="https://github.com/heygen-com/hyperframes/commit/7733ec53f0abf7130a5a2bcdf7fcb3fe07b6a462">7733ec53f0</a>).</li>
+<li>Auto groups preset captions into one clip on the timeline (<a href="https://github.com/heygen-com/hyperframes/commit/056901199b77ad99387606b2bc94cd01ca0941c8">056901199b</a>).</li>
+<li>Snapshots now match the fonts in rendered videos when a project uses generic font families (<a href="https://github.com/heygen-com/hyperframes/commit/cb9a2f5097ebb545ec6f5f75d1f5296978c5c8bc">cb9a2f5097</a>).</li>
+<li>The SDK preserves trailing escapes in saved CSS values when you edit inline styles (<a href="https://github.com/heygen-com/hyperframes/commit/de739366dabfc51f20c199a6acead8c29080d1b2">de739366da</a>).</li>
+</ul>
+<h2>Full changelog</h2>
+<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.54...v0.10.55">https://github.com/heygen-com/hyperframes/compare/v0.10.54...v0.10.55</a></p>
+]]></description>
+            <content:encoded><![CDATA[<h1>HyperFrames v0.10.55</h1>
+<p>Released on 2026-12-20.</p>
+<p>On iOS, paused videos could go blank after you scrubbed or switched apps. The player now keeps a copy of the paused frame behind the video.</p>
+<h2>Fixes</h2>
+<ul>
+<li>On iOS, the player keeps a paused video frame visible when WebKit stops drawing it after a seek or an app switch (<a href="https://github.com/heygen-com/hyperframes/commit/7733ec53f0abf7130a5a2bcdf7fcb3fe07b6a462">7733ec53f0</a>).</li>
+<li>Auto groups preset captions into one clip on the timeline (<a href="https://github.com/heygen-com/hyperframes/commit/056901199b77ad99387606b2bc94cd01ca0941c8">056901199b</a>).</li>
+<li>Snapshots now match the fonts in rendered videos when a project uses generic font families (<a href="https://github.com/heygen-com/hyperframes/commit/cb9a2f5097ebb545ec6f5f75d1f5296978c5c8bc">cb9a2f5097</a>).</li>
+<li>The SDK preserves trailing escapes in saved CSS values when you edit inline styles (<a href="https://github.com/heygen-com/hyperframes/commit/de739366dabfc51f20c199a6acead8c29080d1b2">de739366da</a>).</li>
+</ul>
+<h2>Full changelog</h2>
+<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.54...v0.10.55">https://github.com/heygen-com/hyperframes/compare/v0.10.54...v0.10.55</a></p>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[v0.10.54]]></title>
+            <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.54</link>
+            <guid>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.54</guid>
+            <pubDate>Sun, 20 Dec 2026 00:03:53 GMT</pubDate>
+            <description><![CDATA[<h1>HyperFrames v0.10.54</h1>
+<p>Released on 2026-12-19.</p>
+<p>Repeated snapshots start faster, and the player keeps the picture visible when you seek back to a clip. This release includes the changes from v0.10.53, which did not reach npm.</p>
+<h2>Features</h2>
+<ul>
+<li>The producer reports when a rendered video is one frame short (<a href="https://github.com/heygen-com/hyperframes/commit/59f0388f573eba910c8e624174395651c2cc64b7">59f0388f57</a>).</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li>Hidden clips stay silent when the player takes over audio playback from the browser (<a href="https://github.com/heygen-com/hyperframes/commit/88177073041c115cf61ee4cd93a26ef55df75c66">8817707304</a>).</li>
+<li>On WebKit, the player keeps the video visible if seeking while paused produces an empty preview frame (<a href="https://github.com/heygen-com/hyperframes/commit/538782bcee64bc12ba8e06ca9f1a852b87666fce">538782bcee</a>).</li>
+<li>When Auto requires sign-in and you used an API key, the CLI tells you to run <code>hyperframes auth login</code> (<a href="https://github.com/heygen-com/hyperframes/commit/588a02df7d350c4d61b9b38cae8fcef0ff1130de">588a02df7d</a>).</li>
+<li>When you seek back to a clip or replay a film, the player keeps the last picture visible until the video is ready (<a href="https://github.com/heygen-com/hyperframes/commit/cf5707f6d4964de7b55d8e87806265c673f34632">cf5707f6d4</a>).</li>
+<li>Semicolons in variable text no longer change styles on the root element (<a href="https://github.com/heygen-com/hyperframes/commit/6a8ce06310cd30d392000195d1c163d8fa3ffc26">6a8ce06310</a>).</li>
+<li>The SDK rejects style edits that would leave extra styles behind after undo (<a href="https://github.com/heygen-com/hyperframes/commit/8eecb402a501ffc7d9c77888d7678f806311f9c1">8eecb402a5</a>).</li>
+<li>The timeline now recognizes captions created by Auto’s style feature as captions (<a href="https://github.com/heygen-com/hyperframes/commit/2f7e58334859a5874d623cbc0a520761c40d85ad">2f7e583348</a>).</li>
+<li>You can use <code>render --start</code> without specifying <code>--end</code> (<a href="https://github.com/heygen-com/hyperframes/commit/61c291813bced11226577abcc6946e4118614b74">61c291813b</a>).</li>
+<li>The CLI saves the result of a paid HeyGen job even if it cannot write the log entry (<a href="https://github.com/heygen-com/hyperframes/commit/44b6efdabdaf4c536860676eb99a8e7298fff5e8">44b6efdabd</a>).</li>
+<li>Videos set to autoplay now start when you reach their slide (<a href="https://github.com/heygen-com/hyperframes/commit/0637709ee4c732022679be1b4e98582221dac3db">0637709ee4</a>).</li>
+</ul>
+<h2>Performance</h2>
+<ul>
+<li>Repeated snapshots in the same folder can reuse a running process, so you spend less time waiting for Chrome to start (<a href="https://github.com/heygen-com/hyperframes/commit/e5a63ffea7852dade8efb4f75e974b1546638846">e5a63ffea7</a>).</li>
+<li>The engine reuses its Chrome check while the files stay unchanged (<a href="https://github.com/heygen-com/hyperframes/commit/b596b82d5db6f94dd1c79b4eae13be698678d57d">b596b82d5d</a>).</li>
+<li>On iPhone, scrubbing follows your finger without flashing black (<a href="https://github.com/heygen-com/hyperframes/commit/0191c153aaab6cdffe7fed16f733fa6826879488">0191c153aa</a>).</li>
+</ul>
+<h2>Internal</h2>
+<ul>
+<li>The Studio test for undo in an idle tab now waits for its history to load (<a href="https://github.com/heygen-com/hyperframes/commit/475d6cb095544917c1ee6d0ab20c71a96581f765">475d6cb095</a>).</li>
+<li>The CLI upload test now allows for slower machines (<a href="https://github.com/heygen-com/hyperframes/commit/2fcf3e3907373fdfa05b2e9e1737cb95e2bbd552">2fcf3e3907</a>).</li>
+</ul>
+<h2>Full changelog</h2>
+<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.52...v0.10.54">https://github.com/heygen-com/hyperframes/compare/v0.10.52...v0.10.54</a></p>
+]]></description>
+            <content:encoded><![CDATA[<h1>HyperFrames v0.10.54</h1>
+<p>Released on 2026-12-19.</p>
+<p>Repeated snapshots start faster, and the player keeps the picture visible when you seek back to a clip. This release includes the changes from v0.10.53, which did not reach npm.</p>
+<h2>Features</h2>
+<ul>
+<li>The producer reports when a rendered video is one frame short (<a href="https://github.com/heygen-com/hyperframes/commit/59f0388f573eba910c8e624174395651c2cc64b7">59f0388f57</a>).</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li>Hidden clips stay silent when the player takes over audio playback from the browser (<a href="https://github.com/heygen-com/hyperframes/commit/88177073041c115cf61ee4cd93a26ef55df75c66">8817707304</a>).</li>
+<li>On WebKit, the player keeps the video visible if seeking while paused produces an empty preview frame (<a href="https://github.com/heygen-com/hyperframes/commit/538782bcee64bc12ba8e06ca9f1a852b87666fce">538782bcee</a>).</li>
+<li>When Auto requires sign-in and you used an API key, the CLI tells you to run <code>hyperframes auth login</code> (<a href="https://github.com/heygen-com/hyperframes/commit/588a02df7d350c4d61b9b38cae8fcef0ff1130de">588a02df7d</a>).</li>
+<li>When you seek back to a clip or replay a film, the player keeps the last picture visible until the video is ready (<a href="https://github.com/heygen-com/hyperframes/commit/cf5707f6d4964de7b55d8e87806265c673f34632">cf5707f6d4</a>).</li>
+<li>Semicolons in variable text no longer change styles on the root element (<a href="https://github.com/heygen-com/hyperframes/commit/6a8ce06310cd30d392000195d1c163d8fa3ffc26">6a8ce06310</a>).</li>
+<li>The SDK rejects style edits that would leave extra styles behind after undo (<a href="https://github.com/heygen-com/hyperframes/commit/8eecb402a501ffc7d9c77888d7678f806311f9c1">8eecb402a5</a>).</li>
+<li>The timeline now recognizes captions created by Auto’s style feature as captions (<a href="https://github.com/heygen-com/hyperframes/commit/2f7e58334859a5874d623cbc0a520761c40d85ad">2f7e583348</a>).</li>
+<li>You can use <code>render --start</code> without specifying <code>--end</code> (<a href="https://github.com/heygen-com/hyperframes/commit/61c291813bced11226577abcc6946e4118614b74">61c291813b</a>).</li>
+<li>The CLI saves the result of a paid HeyGen job even if it cannot write the log entry (<a href="https://github.com/heygen-com/hyperframes/commit/44b6efdabdaf4c536860676eb99a8e7298fff5e8">44b6efdabd</a>).</li>
+<li>Videos set to autoplay now start when you reach their slide (<a href="https://github.com/heygen-com/hyperframes/commit/0637709ee4c732022679be1b4e98582221dac3db">0637709ee4</a>).</li>
+</ul>
+<h2>Performance</h2>
+<ul>
+<li>Repeated snapshots in the same folder can reuse a running process, so you spend less time waiting for Chrome to start (<a href="https://github.com/heygen-com/hyperframes/commit/e5a63ffea7852dade8efb4f75e974b1546638846">e5a63ffea7</a>).</li>
+<li>The engine reuses its Chrome check while the files stay unchanged (<a href="https://github.com/heygen-com/hyperframes/commit/b596b82d5db6f94dd1c79b4eae13be698678d57d">b596b82d5d</a>).</li>
+<li>On iPhone, scrubbing follows your finger without flashing black (<a href="https://github.com/heygen-com/hyperframes/commit/0191c153aaab6cdffe7fed16f733fa6826879488">0191c153aa</a>).</li>
+</ul>
+<h2>Internal</h2>
+<ul>
+<li>The Studio test for undo in an idle tab now waits for its history to load (<a href="https://github.com/heygen-com/hyperframes/commit/475d6cb095544917c1ee6d0ab20c71a96581f765">475d6cb095</a>).</li>
+<li>The CLI upload test now allows for slower machines (<a href="https://github.com/heygen-com/hyperframes/commit/2fcf3e3907373fdfa05b2e9e1737cb95e2bbd552">2fcf3e3907</a>).</li>
+</ul>
+<h2>Full changelog</h2>
+<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.52...v0.10.54">https://github.com/heygen-com/hyperframes/compare/v0.10.52...v0.10.54</a></p>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[v0.10.52]]></title>
             <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.52</link>
@@ -3805,148 +3911,6 @@ Cloud renders now accept ZIP uploads up to 2 GiB. Studio previews load fewer vid
 </ul>
 <h2>Full changelog</h2>
 <p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.1...v0.10.2">https://github.com/heygen-com/hyperframes/compare/v0.10.1...v0.10.2</a></p>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[v0.10.1]]></title>
-            <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.1</link>
-            <guid>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.1</guid>
-            <pubDate>Mon, 30 Nov 2026 08:46:00 GMT</pubDate>
-            <description><![CDATA[<h1>HyperFrames v0.10.1</h1>
-<p>Released on 2026-11-30.</p>
-<p>A sealed preview keeps drags, presses and colour compare working when it takes the keyboard or reloads. A held clip&#39;s still shows the moment it comes on screen.</p>
-<h2>Features</h2>
-<ul>
-<li><strong>Producer:</strong> Log a chunk&#39;s capture worker sizing (<a href="https://github.com/heygen-com/hyperframes/commit/245dc803475ce87e7a7166643e28aa8d548fcf12">245dc8034</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9119">#9119</a>).</li>
-</ul>
-<h2>Fixes</h2>
-<ul>
-<li><strong>Core:</strong> <code>window.__hf</code> has one type, owned by the runtime that sets it. <code>HfProtocol</code> from <code>@hyperframes/engine</code> is now that type, so its <code>duration</code> and <code>seek</code> are optional (<a href="https://github.com/heygen-com/hyperframes/commit/766ce9277389bfa111c6e9195e3f447567c85b98">766ce9277</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9114">#9114</a>).</li>
-<li><strong>Studio Server:</strong> The unbuilt preview gives marked clips the ids their file stamps to (<a href="https://github.com/heygen-com/hyperframes/commit/b82851b152428dc0cf0cc77d89be6ba8a4f16084">b82851b15</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9133">#9133</a>).</li>
-<li><strong>Studio:</strong> A press just after a sealed preview reloads drags the selection (<a href="https://github.com/heygen-com/hyperframes/commit/782252aa8d97fc24f1e3952d820da07575bb1ddb">782252aa8</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9126">#9126</a>).</li>
-<li><strong>Studio:</strong> A press on an animated layer in a sealed preview starts at once (<a href="https://github.com/heygen-com/hyperframes/commit/8b80c243e9d4a6618f917612ebaf605b13b37802">8b80c243e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9121">#9121</a>).</li>
-<li><strong>Studio:</strong> Colour compare holds and beat drags survive a sealed preview taking the keyboard (<a href="https://github.com/heygen-com/hyperframes/commit/f48dff59f1c5eb7f835186492577820340795fd7">f48dff59f</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9108">#9108</a>).</li>
-<li><strong>Core:</strong> A held clip&#39;s still goes up the moment it comes on screen, not at the copy&#39;s next poll (<a href="https://github.com/heygen-com/hyperframes/commit/426cdc0d006ffb7f601c8917eeb7b180ec9e3f90">426cdc0d0</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9115">#9115</a>).</li>
-</ul>
-<h2>Catalog</h2>
-<ul>
-<li><strong>Producer:</strong> The catalog payload check passes when Google Fonts drops a connection (<a href="https://github.com/heygen-com/hyperframes/commit/78ee6051161357da3371f8c2470bcd22506c7237">78ee60511</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9109">#9109</a>).</li>
-</ul>
-<h2>Internal</h2>
-<ul>
-<li><strong>Studio:</strong> The scale-resize parity row reads both second-resize bench cases (<a href="https://github.com/heygen-com/hyperframes/commit/4f241a8c681ac65fdd45928359203ed902864075">4f241a8c6</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9097">#9097</a>).</li>
-<li><strong>Player:</strong> A sealed sound timeout names the player&#39;s sound state and the frame&#39;s messages (<a href="https://github.com/heygen-com/hyperframes/commit/01482450f9e457fa79821c8bd37ed9991ec2c14d">01482450f</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9132">#9132</a>).</li>
-</ul>
-<h2>Full changelog</h2>
-<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.0...v0.10.1">https://github.com/heygen-com/hyperframes/compare/v0.10.0...v0.10.1</a></p>
-]]></description>
-            <content:encoded><![CDATA[<h1>HyperFrames v0.10.1</h1>
-<p>Released on 2026-11-30.</p>
-<p>A sealed preview keeps drags, presses and colour compare working when it takes the keyboard or reloads. A held clip&#39;s still shows the moment it comes on screen.</p>
-<h2>Features</h2>
-<ul>
-<li><strong>Producer:</strong> Log a chunk&#39;s capture worker sizing (<a href="https://github.com/heygen-com/hyperframes/commit/245dc803475ce87e7a7166643e28aa8d548fcf12">245dc8034</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9119">#9119</a>).</li>
-</ul>
-<h2>Fixes</h2>
-<ul>
-<li><strong>Core:</strong> <code>window.__hf</code> has one type, owned by the runtime that sets it. <code>HfProtocol</code> from <code>@hyperframes/engine</code> is now that type, so its <code>duration</code> and <code>seek</code> are optional (<a href="https://github.com/heygen-com/hyperframes/commit/766ce9277389bfa111c6e9195e3f447567c85b98">766ce9277</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9114">#9114</a>).</li>
-<li><strong>Studio Server:</strong> The unbuilt preview gives marked clips the ids their file stamps to (<a href="https://github.com/heygen-com/hyperframes/commit/b82851b152428dc0cf0cc77d89be6ba8a4f16084">b82851b15</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9133">#9133</a>).</li>
-<li><strong>Studio:</strong> A press just after a sealed preview reloads drags the selection (<a href="https://github.com/heygen-com/hyperframes/commit/782252aa8d97fc24f1e3952d820da07575bb1ddb">782252aa8</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9126">#9126</a>).</li>
-<li><strong>Studio:</strong> A press on an animated layer in a sealed preview starts at once (<a href="https://github.com/heygen-com/hyperframes/commit/8b80c243e9d4a6618f917612ebaf605b13b37802">8b80c243e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9121">#9121</a>).</li>
-<li><strong>Studio:</strong> Colour compare holds and beat drags survive a sealed preview taking the keyboard (<a href="https://github.com/heygen-com/hyperframes/commit/f48dff59f1c5eb7f835186492577820340795fd7">f48dff59f</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9108">#9108</a>).</li>
-<li><strong>Core:</strong> A held clip&#39;s still goes up the moment it comes on screen, not at the copy&#39;s next poll (<a href="https://github.com/heygen-com/hyperframes/commit/426cdc0d006ffb7f601c8917eeb7b180ec9e3f90">426cdc0d0</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9115">#9115</a>).</li>
-</ul>
-<h2>Catalog</h2>
-<ul>
-<li><strong>Producer:</strong> The catalog payload check passes when Google Fonts drops a connection (<a href="https://github.com/heygen-com/hyperframes/commit/78ee6051161357da3371f8c2470bcd22506c7237">78ee60511</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9109">#9109</a>).</li>
-</ul>
-<h2>Internal</h2>
-<ul>
-<li><strong>Studio:</strong> The scale-resize parity row reads both second-resize bench cases (<a href="https://github.com/heygen-com/hyperframes/commit/4f241a8c681ac65fdd45928359203ed902864075">4f241a8c6</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9097">#9097</a>).</li>
-<li><strong>Player:</strong> A sealed sound timeout names the player&#39;s sound state and the frame&#39;s messages (<a href="https://github.com/heygen-com/hyperframes/commit/01482450f9e457fa79821c8bd37ed9991ec2c14d">01482450f</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9132">#9132</a>).</li>
-</ul>
-<h2>Full changelog</h2>
-<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.0...v0.10.1">https://github.com/heygen-com/hyperframes/compare/v0.10.0...v0.10.1</a></p>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[v0.10.0]]></title>
-            <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.0</link>
-            <guid>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.0</guid>
-            <pubDate>Mon, 30 Nov 2026 03:12:15 GMT</pubDate>
-            <description><![CDATA[<h1>HyperFrames v0.10.0</h1>
-<p>Released on 2026-11-30.</p>
-<p>Distributed renders of pages with video are faster, because every capture worker of a chunk now shares the video measuring. 4k distributed renders capture each chunk once, not twice. The CLI now needs Node 22.19 or later, so its downloads survive slow readers and dropped proxy tunnels.</p>
-<h2>Breaking Changes</h2>
-<ul>
-<li><strong>CLI:</strong> Undici 8 and Node 22.19, so downloads survive slow readers and dropped proxy tunnels (<a href="https://github.com/heygen-com/hyperframes/commit/4986ec49f062fe2afa5e902e3f70371d1e54a263">4986ec49f0</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9088">#9088</a>).</li>
-</ul>
-<h2>Fixes</h2>
-<ul>
-<li><strong>Producer:</strong> Plan screenshot capture for a supersampled distributed render (<a href="https://github.com/heygen-com/hyperframes/commit/73096f47ecce23c4aac8b508997bedc8454967ec">73096f47ec</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9124">#9124</a>).</li>
-<li><strong>Core:</strong> A page answered to another site carries its mark at the very start (<a href="https://github.com/heygen-com/hyperframes/commit/90522c48140c283ac9b4c02ce59694561ba40c36">90522c4814</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9120">#9120</a>).</li>
-<li><strong>Studio:</strong> A drag pressed as a sealed preview takes the keyboard is no longer dropped (<a href="https://github.com/heygen-com/hyperframes/commit/02c5a3376e89c93a0bb856cb1f649c6fdaba0ee4">02c5a3376e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9107">#9107</a>).</li>
-<li><strong>CLI:</strong> Check asks the page the same whatever its screenshots show (<a href="https://github.com/heygen-com/hyperframes/commit/6f27ee65cb82201cfdaa8e109f961d2d1da0e0b9">6f27ee65cb</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9103">#9103</a>).</li>
-</ul>
-<h2>Performance</h2>
-<ul>
-<li><strong>Producer:</strong> Share the video box measuring across a chunk&#39;s capture workers (<a href="https://github.com/heygen-com/hyperframes/commit/c772385db0d7b4cb50f4e83fb0fb082f35936269">c772385db0</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9127">#9127</a>).</li>
-</ul>
-<h2>Docs &amp; Examples</h2>
-<ul>
-<li><strong>Studio App:</strong> The reference link field takes TikTok, Instagram and X, not YouTube (<a href="https://github.com/heygen-com/hyperframes/commit/98b2153d4b096a59e2442eb2e0d7e5b478106877">98b2153d4b</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9122">#9122</a>).</li>
-</ul>
-<h2>Internal</h2>
-<ul>
-<li><strong>Core:</strong> One function writes the another-site mark for every page server (<a href="https://github.com/heygen-com/hyperframes/commit/a7c4a86966b10719ae63b3d5765ef2d4f60ccc29">a7c4a86966</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9128">#9128</a>).</li>
-<li>A sealed parity row that differs names the failing test, its side and its error (<a href="https://github.com/heygen-com/hyperframes/commit/7cd7053be098743537f9def99b044dab9f4d5c27">7cd7053be0</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9125">#9125</a>).</li>
-<li><strong>Studio:</strong> Type-check Studio&#39;s utils tests (<a href="https://github.com/heygen-com/hyperframes/commit/b974158e827f773769ca13933735e442ab3ad23b">b974158e82</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9118">#9118</a>).</li>
-<li><strong>Studio:</strong> Type-check Studio&#39;s root dev server tests, styles and telemetry tests (<a href="https://github.com/heygen-com/hyperframes/commit/8d220e765c104c756a8e242e05381380e25e5a09">8d220e765c</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9113">#9113</a>).</li>
-<li><strong>Engine:</strong> One place decides which refused download is asked for again (<a href="https://github.com/heygen-com/hyperframes/commit/26f15ca5873ef38446c33b30945d0be1e37d4739">26f15ca587</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9104">#9104</a>).</li>
-<li>Publishing finds a just-merged release by its own PR number, before GitHub links it (<a href="https://github.com/heygen-com/hyperframes/commit/d87bfa53c60dc124c815606f16284e588e2e45b3">d87bfa53c6</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9111">#9111</a>).</li>
-<li><strong>Studio:</strong> Type-check Studio&#39;s dev server files and test helpers (<a href="https://github.com/heygen-com/hyperframes/commit/8b44c9d2a3b8e90bdf7f2bac650f4fab14d124e7">8b44c9d2a3</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9105">#9105</a>).</li>
-<li>The scale-resize parity row fails when a resize-scale case did not report (<a href="https://github.com/heygen-com/hyperframes/commit/e60261a07cdc6bd2b38034dd3d6354f7de483232">e60261a07c</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9095">#9095</a>).</li>
-<li><strong>Studio:</strong> The player pixel test waits for a decoded frame before it reads (<a href="https://github.com/heygen-com/hyperframes/commit/075a5e4cefd11cb0b79a2dc201da636b5f651f5f">075a5e4cef</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9094">#9094</a>).</li>
-</ul>
-<h2>Full changelog</h2>
-<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.9.107...v0.10.0">https://github.com/heygen-com/hyperframes/compare/v0.9.107...v0.10.0</a></p>
-]]></description>
-            <content:encoded><![CDATA[<h1>HyperFrames v0.10.0</h1>
-<p>Released on 2026-11-30.</p>
-<p>Distributed renders of pages with video are faster, because every capture worker of a chunk now shares the video measuring. 4k distributed renders capture each chunk once, not twice. The CLI now needs Node 22.19 or later, so its downloads survive slow readers and dropped proxy tunnels.</p>
-<h2>Breaking Changes</h2>
-<ul>
-<li><strong>CLI:</strong> Undici 8 and Node 22.19, so downloads survive slow readers and dropped proxy tunnels (<a href="https://github.com/heygen-com/hyperframes/commit/4986ec49f062fe2afa5e902e3f70371d1e54a263">4986ec49f0</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9088">#9088</a>).</li>
-</ul>
-<h2>Fixes</h2>
-<ul>
-<li><strong>Producer:</strong> Plan screenshot capture for a supersampled distributed render (<a href="https://github.com/heygen-com/hyperframes/commit/73096f47ecce23c4aac8b508997bedc8454967ec">73096f47ec</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9124">#9124</a>).</li>
-<li><strong>Core:</strong> A page answered to another site carries its mark at the very start (<a href="https://github.com/heygen-com/hyperframes/commit/90522c48140c283ac9b4c02ce59694561ba40c36">90522c4814</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9120">#9120</a>).</li>
-<li><strong>Studio:</strong> A drag pressed as a sealed preview takes the keyboard is no longer dropped (<a href="https://github.com/heygen-com/hyperframes/commit/02c5a3376e89c93a0bb856cb1f649c6fdaba0ee4">02c5a3376e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9107">#9107</a>).</li>
-<li><strong>CLI:</strong> Check asks the page the same whatever its screenshots show (<a href="https://github.com/heygen-com/hyperframes/commit/6f27ee65cb82201cfdaa8e109f961d2d1da0e0b9">6f27ee65cb</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9103">#9103</a>).</li>
-</ul>
-<h2>Performance</h2>
-<ul>
-<li><strong>Producer:</strong> Share the video box measuring across a chunk&#39;s capture workers (<a href="https://github.com/heygen-com/hyperframes/commit/c772385db0d7b4cb50f4e83fb0fb082f35936269">c772385db0</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9127">#9127</a>).</li>
-</ul>
-<h2>Docs &amp; Examples</h2>
-<ul>
-<li><strong>Studio App:</strong> The reference link field takes TikTok, Instagram and X, not YouTube (<a href="https://github.com/heygen-com/hyperframes/commit/98b2153d4b096a59e2442eb2e0d7e5b478106877">98b2153d4b</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9122">#9122</a>).</li>
-</ul>
-<h2>Internal</h2>
-<ul>
-<li><strong>Core:</strong> One function writes the another-site mark for every page server (<a href="https://github.com/heygen-com/hyperframes/commit/a7c4a86966b10719ae63b3d5765ef2d4f60ccc29">a7c4a86966</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9128">#9128</a>).</li>
-<li>A sealed parity row that differs names the failing test, its side and its error (<a href="https://github.com/heygen-com/hyperframes/commit/7cd7053be098743537f9def99b044dab9f4d5c27">7cd7053be0</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9125">#9125</a>).</li>
-<li><strong>Studio:</strong> Type-check Studio&#39;s utils tests (<a href="https://github.com/heygen-com/hyperframes/commit/b974158e827f773769ca13933735e442ab3ad23b">b974158e82</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9118">#9118</a>).</li>
-<li><strong>Studio:</strong> Type-check Studio&#39;s root dev server tests, styles and telemetry tests (<a href="https://github.com/heygen-com/hyperframes/commit/8d220e765c104c756a8e242e05381380e25e5a09">8d220e765c</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9113">#9113</a>).</li>
-<li><strong>Engine:</strong> One place decides which refused download is asked for again (<a href="https://github.com/heygen-com/hyperframes/commit/26f15ca5873ef38446c33b30945d0be1e37d4739">26f15ca587</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9104">#9104</a>).</li>
-<li>Publishing finds a just-merged release by its own PR number, before GitHub links it (<a href="https://github.com/heygen-com/hyperframes/commit/d87bfa53c60dc124c815606f16284e588e2e45b3">d87bfa53c6</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9111">#9111</a>).</li>
-<li><strong>Studio:</strong> Type-check Studio&#39;s dev server files and test helpers (<a href="https://github.com/heygen-com/hyperframes/commit/8b44c9d2a3b8e90bdf7f2bac650f4fab14d124e7">8b44c9d2a3</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9105">#9105</a>).</li>
-<li>The scale-resize parity row fails when a resize-scale case did not report (<a href="https://github.com/heygen-com/hyperframes/commit/e60261a07cdc6bd2b38034dd3d6354f7de483232">e60261a07c</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9095">#9095</a>).</li>
-<li><strong>Studio:</strong> The player pixel test waits for a decoded frame before it reads (<a href="https://github.com/heygen-com/hyperframes/commit/075a5e4cefd11cb0b79a2dc201da636b5f651f5f">075a5e4cef</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9094">#9094</a>).</li>
-</ul>
-<h2>Full changelog</h2>
-<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.9.107...v0.10.0">https://github.com/heygen-com/hyperframes/compare/v0.9.107...v0.10.0</a></p>
 ]]></content:encoded>
         </item>
     </channel>
