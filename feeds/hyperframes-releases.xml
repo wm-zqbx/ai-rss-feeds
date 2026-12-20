@@ -4,11 +4,49 @@
         <title>hyperframes Releases</title>
         <link>https://github.com/heygen-com/hyperframes/releases</link>
         <description>GitHub releases for heygen-com/hyperframes</description>
-        <lastBuildDate>Sun, 20 Dec 2026 14:10:58 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 21:18:18 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/wm-zqbx/ai-rss-feeds)</generator>
         <language>en</language>
         <atom:link href="https://raw.githubusercontent.com/wm-zqbx/ai-rss-feeds/main/feeds/hyperframes-releases.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[v0.10.58]]></title>
+            <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.58</link>
+            <guid>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.58</guid>
+            <pubDate>Sun, 20 Dec 2026 21:18:18 GMT</pubDate>
+            <description><![CDATA[<h1>HyperFrames v0.10.58</h1>
+<p>Released on 2026-12-20.</p>
+<p>Use <code>--background-output plate.png</code> when removing a still image’s background to save the cutout and background separately. The background has a transparent hole where the subject was so you can layer text behind the subject.</p>
+<h2>Fixes</h2>
+<ul>
+<li><strong>CLI:</strong> Export a PNG background plate alongside a still cutout (<a href="https://github.com/heygen-com/hyperframes/commit/a784bad052dde4912725867c09f490ff6160881c">a784bad052</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10560">#10560</a>).</li>
+<li><strong>CLI:</strong> Keep VTT cues separate across padded blank lines (<a href="https://github.com/heygen-com/hyperframes/commit/d80272f2a8d8053245dc0f438dc50d1488ac0523">d80272f2a8</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10559">#10559</a>).</li>
+<li><strong>Producer:</strong> Keep a fade-in from silencing the whole clip (<a href="https://github.com/heygen-com/hyperframes/commit/5be6ced46189a618305cc5d54c3705baf53038d8">5be6ced461</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10557">#10557</a>).</li>
+</ul>
+<h2>Internal</h2>
+<ul>
+<li><strong>Engine:</strong> Keep mock capture sessions offline (<a href="https://github.com/heygen-com/hyperframes/commit/1bdf01f41ccef250a623749bc37160789a627c18">1bdf01f41c</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10545">#10545</a>).</li>
+</ul>
+<h2>Full changelog</h2>
+<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.57...v0.10.58">https://github.com/heygen-com/hyperframes/compare/v0.10.57...v0.10.58</a></p>
+]]></description>
+            <content:encoded><![CDATA[<h1>HyperFrames v0.10.58</h1>
+<p>Released on 2026-12-20.</p>
+<p>Use <code>--background-output plate.png</code> when removing a still image’s background to save the cutout and background separately. The background has a transparent hole where the subject was so you can layer text behind the subject.</p>
+<h2>Fixes</h2>
+<ul>
+<li><strong>CLI:</strong> Export a PNG background plate alongside a still cutout (<a href="https://github.com/heygen-com/hyperframes/commit/a784bad052dde4912725867c09f490ff6160881c">a784bad052</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10560">#10560</a>).</li>
+<li><strong>CLI:</strong> Keep VTT cues separate across padded blank lines (<a href="https://github.com/heygen-com/hyperframes/commit/d80272f2a8d8053245dc0f438dc50d1488ac0523">d80272f2a8</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10559">#10559</a>).</li>
+<li><strong>Producer:</strong> Keep a fade-in from silencing the whole clip (<a href="https://github.com/heygen-com/hyperframes/commit/5be6ced46189a618305cc5d54c3705baf53038d8">5be6ced461</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10557">#10557</a>).</li>
+</ul>
+<h2>Internal</h2>
+<ul>
+<li><strong>Engine:</strong> Keep mock capture sessions offline (<a href="https://github.com/heygen-com/hyperframes/commit/1bdf01f41ccef250a623749bc37160789a627c18">1bdf01f41c</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10545">#10545</a>).</li>
+</ul>
+<h2>Full changelog</h2>
+<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.57...v0.10.58">https://github.com/heygen-com/hyperframes/compare/v0.10.57...v0.10.58</a></p>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[v0.10.57]]></title>
             <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.57</link>
@@ -3845,50 +3883,6 @@ Cloud renders now accept ZIP uploads up to 2 GiB. Studio previews load fewer vid
 </ul>
 <h2>Full changelog</h2>
 <p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.6...v0.10.7">https://github.com/heygen-com/hyperframes/compare/v0.10.6...v0.10.7</a></p>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[v0.10.6]]></title>
-            <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.6</link>
-            <guid>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.6</guid>
-            <pubDate>Tue, 01 Dec 2026 17:52:57 GMT</pubDate>
-            <description><![CDATA[<h1>HyperFrames v0.10.6</h1>
-<p>Released on 2026-12-01.</p>
-<p>Renders no longer freeze on an earlier scene after a clip-path reveal, and retrying a Studio preview no longer crashes it. A failed composition script now has its own error code.</p>
-<h2>Features</h2>
-<ul>
-<li><strong>Studio:</strong> Tooltips show their shortcut as key chips (<a href="https://github.com/heygen-com/hyperframes/commit/b7732390817871e6391ef80023fabe11fc22451c">b77323908</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9184">#9184</a>).</li>
-</ul>
-<h2>Fixes</h2>
-<ul>
-<li><strong>Engine:</strong> A render no longer repeats an earlier scene&#39;s frame through a still stretch after a clip-path reveal (<a href="https://github.com/heygen-com/hyperframes/commit/9292cfb86624269835ee4ed1ebcb9e64dbcfda1c">9292cfb86</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9190">#9190</a>).</li>
-<li><strong>Studio:</strong> Retrying or reopening a preview no longer crashes it before the composition loads (<a href="https://github.com/heygen-com/hyperframes/commit/3b865147aa39e9e99a2eb8a323cfaf71fbc16526">3b865147a</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9188">#9188</a>).</li>
-<li><strong>Producer:</strong> Give a failed composition script its own error code (<a href="https://github.com/heygen-com/hyperframes/commit/dee838948d148b4f4265b6c643bcf4fb5ec33e2e">dee838948</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9178">#9178</a>).</li>
-<li><strong>CLI:</strong> Check bounds its transition samples, face lookups and network rechecks (<a href="https://github.com/heygen-com/hyperframes/commit/14d9001fb2bf482e46e598266f8108c7002860e2">14d9001fb</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9183">#9183</a>).</li>
-<li><strong>Producer:</strong> Log failedPhase and errorCode on render failure (<a href="https://github.com/heygen-com/hyperframes/commit/b36851301c7f82a8584d1162582eadae6df1f5bf">b36851301</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9186">#9186</a>).</li>
-<li><strong>Studio:</strong> Keep sealed preview Escape deselects across re-arm and resync (<a href="https://github.com/heygen-com/hyperframes/commit/4f6d0cd28b63450f0e8044f48b4a15adfed314e2">4f6d0cd28</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9185">#9185</a>).</li>
-</ul>
-<h2>Full changelog</h2>
-<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.5...v0.10.6">https://github.com/heygen-com/hyperframes/compare/v0.10.5...v0.10.6</a></p>
-]]></description>
-            <content:encoded><![CDATA[<h1>HyperFrames v0.10.6</h1>
-<p>Released on 2026-12-01.</p>
-<p>Renders no longer freeze on an earlier scene after a clip-path reveal, and retrying a Studio preview no longer crashes it. A failed composition script now has its own error code.</p>
-<h2>Features</h2>
-<ul>
-<li><strong>Studio:</strong> Tooltips show their shortcut as key chips (<a href="https://github.com/heygen-com/hyperframes/commit/b7732390817871e6391ef80023fabe11fc22451c">b77323908</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9184">#9184</a>).</li>
-</ul>
-<h2>Fixes</h2>
-<ul>
-<li><strong>Engine:</strong> A render no longer repeats an earlier scene&#39;s frame through a still stretch after a clip-path reveal (<a href="https://github.com/heygen-com/hyperframes/commit/9292cfb86624269835ee4ed1ebcb9e64dbcfda1c">9292cfb86</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9190">#9190</a>).</li>
-<li><strong>Studio:</strong> Retrying or reopening a preview no longer crashes it before the composition loads (<a href="https://github.com/heygen-com/hyperframes/commit/3b865147aa39e9e99a2eb8a323cfaf71fbc16526">3b865147a</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9188">#9188</a>).</li>
-<li><strong>Producer:</strong> Give a failed composition script its own error code (<a href="https://github.com/heygen-com/hyperframes/commit/dee838948d148b4f4265b6c643bcf4fb5ec33e2e">dee838948</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9178">#9178</a>).</li>
-<li><strong>CLI:</strong> Check bounds its transition samples, face lookups and network rechecks (<a href="https://github.com/heygen-com/hyperframes/commit/14d9001fb2bf482e46e598266f8108c7002860e2">14d9001fb</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9183">#9183</a>).</li>
-<li><strong>Producer:</strong> Log failedPhase and errorCode on render failure (<a href="https://github.com/heygen-com/hyperframes/commit/b36851301c7f82a8584d1162582eadae6df1f5bf">b36851301</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9186">#9186</a>).</li>
-<li><strong>Studio:</strong> Keep sealed preview Escape deselects across re-arm and resync (<a href="https://github.com/heygen-com/hyperframes/commit/4f6d0cd28b63450f0e8044f48b4a15adfed314e2">4f6d0cd28</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9185">#9185</a>).</li>
-</ul>
-<h2>Full changelog</h2>
-<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.5...v0.10.6">https://github.com/heygen-com/hyperframes/compare/v0.10.5...v0.10.6</a></p>
 ]]></content:encoded>
         </item>
     </channel>
