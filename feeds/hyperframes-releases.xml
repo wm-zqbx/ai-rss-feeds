@@ -4,11 +4,47 @@
         <title>hyperframes Releases</title>
         <link>https://github.com/heygen-com/hyperframes/releases</link>
         <description>GitHub releases for heygen-com/hyperframes</description>
-        <lastBuildDate>Sun, 20 Dec 2026 06:39:08 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 14:10:58 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/wm-zqbx/ai-rss-feeds)</generator>
         <language>en</language>
         <atom:link href="https://raw.githubusercontent.com/wm-zqbx/ai-rss-feeds/main/feeds/hyperframes-releases.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[v0.10.57]]></title>
+            <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.57</link>
+            <guid>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.57</guid>
+            <pubDate>Sun, 20 Dec 2026 14:10:58 GMT</pubDate>
+            <description><![CDATA[<h1>HyperFrames v0.10.57</h1>
+<p>Released on 2026-12-20.</p>
+<p>On iOS, jumping to the end of a paused clip could leave the screen black. The player now restarts loading if the first frame stalls.</p>
+<h2>Fixes</h2>
+<ul>
+<li><strong>Core:</strong> Resume loading on iOS if a paused video has loaded only its metadata when you seek (<a href="https://github.com/heygen-com/hyperframes/commit/9efb86903641a8e0c18a3874bdf3659e1bf30106">9efb869036</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10544">#10544</a>).</li>
+<li><strong>CLI:</strong> Show large sizes in GB. Use MB when rounding would make an oversized upload look the same size as the limit (<a href="https://github.com/heygen-com/hyperframes/commit/a06b2f699b83fe53d987c3158f31c94f91ee1a5c">a06b2f699b</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10543">#10543</a>).</li>
+</ul>
+<h2>Docs &amp; Examples</h2>
+<ul>
+<li>Document the 2 GB direct upload limit for cloud projects (<a href="https://github.com/heygen-com/hyperframes/commit/c28af4456f7b83746b27e0d858bd3c3ccd4e6fda">c28af4456f</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10542">#10542</a>).</li>
+</ul>
+<h2>Full changelog</h2>
+<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.56...v0.10.57">https://github.com/heygen-com/hyperframes/compare/v0.10.56...v0.10.57</a></p>
+]]></description>
+            <content:encoded><![CDATA[<h1>HyperFrames v0.10.57</h1>
+<p>Released on 2026-12-20.</p>
+<p>On iOS, jumping to the end of a paused clip could leave the screen black. The player now restarts loading if the first frame stalls.</p>
+<h2>Fixes</h2>
+<ul>
+<li><strong>Core:</strong> Resume loading on iOS if a paused video has loaded only its metadata when you seek (<a href="https://github.com/heygen-com/hyperframes/commit/9efb86903641a8e0c18a3874bdf3659e1bf30106">9efb869036</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10544">#10544</a>).</li>
+<li><strong>CLI:</strong> Show large sizes in GB. Use MB when rounding would make an oversized upload look the same size as the limit (<a href="https://github.com/heygen-com/hyperframes/commit/a06b2f699b83fe53d987c3158f31c94f91ee1a5c">a06b2f699b</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10543">#10543</a>).</li>
+</ul>
+<h2>Docs &amp; Examples</h2>
+<ul>
+<li>Document the 2 GB direct upload limit for cloud projects (<a href="https://github.com/heygen-com/hyperframes/commit/c28af4456f7b83746b27e0d858bd3c3ccd4e6fda">c28af4456f</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10542">#10542</a>).</li>
+</ul>
+<h2>Full changelog</h2>
+<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.56...v0.10.57">https://github.com/heygen-com/hyperframes/compare/v0.10.56...v0.10.57</a></p>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[v0.10.56]]></title>
             <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.56</link>
@@ -3853,64 +3889,6 @@ Cloud renders now accept ZIP uploads up to 2 GiB. Studio previews load fewer vid
 </ul>
 <h2>Full changelog</h2>
 <p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.5...v0.10.6">https://github.com/heygen-com/hyperframes/compare/v0.10.5...v0.10.6</a></p>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[v0.10.4]]></title>
-            <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.4</link>
-            <guid>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.4</guid>
-            <pubDate>Mon, 30 Nov 2026 23:12:14 GMT</pubDate>
-            <description><![CDATA[<h1>HyperFrames v0.10.4</h1>
-<p>Released on 2026-11-30.</p>
-<p>Avatar videos can now render on Avatar 6 with <code>--model</code>, and Avatar IV stays the default. Render logs also show how long the warm-up frames took, and naming an element with very long text is faster.</p>
-<h2>Features</h2>
-<ul>
-<li><strong>Media Use:</strong> Avatar videos can render on Avatar 6 or Avatar 6 Turbo with <code>--model</code>. Avatar IV stays the default (<a href="https://github.com/heygen-com/hyperframes/commit/ef8726bc39a62f735b013b8f8b935f0ce6261990">ef8726bc3</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7403">#7403</a>).</li>
-</ul>
-<h2>Fixes</h2>
-<ul>
-<li><strong>CLI:</strong> Check bounds finding frames and inspections whatever the page returns (<a href="https://github.com/heygen-com/hyperframes/commit/ff9781d0ba1e28754f6b725cc1478b128e9eab99">ff9781d0b</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9158">#9158</a>).</li>
-<li><strong>CLI:</strong> A refused read of a started HeyGen job never says nothing was charged (<a href="https://github.com/heygen-com/hyperframes/commit/60f0bbe395f8628d5f1a265cfc81f1d708908d36">60f0bbe39</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9156">#9156</a>).</li>
-<li><strong>CLI:</strong> Check keeps its page requests independent of measured contrast (<a href="https://github.com/heygen-com/hyperframes/commit/3dea0cddce46aed4e36621ce09832b3ea4c4c8e5">3dea0cddc</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9142">#9142</a>).</li>
-<li><strong>Core:</strong> Naming an element with a very long text reads only its start (<a href="https://github.com/heygen-com/hyperframes/commit/fbf985217be09946d88089e26954ae200c223c07">fbf985217</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9138">#9138</a>).</li>
-</ul>
-<h2>Performance</h2>
-<ul>
-<li><strong>Producer:</strong> Report each calibration sample&#39;s capture time (<a href="https://github.com/heygen-com/hyperframes/commit/bdb01eb4eec944f39ad3bac3350a7d6477d9d8da">bdb01eb4e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9140">#9140</a>).</li>
-</ul>
-<h2>Docs &amp; Examples</h2>
-<ul>
-<li>List the homepage&#39;s sitemap in robots.txt (<a href="https://github.com/heygen-com/hyperframes/commit/938c2878676c7f139e0fc6e6e2c3e0084c50ecd6">938c28786</a>, <a href="https://github.com/heygen-com/hyperframes/pull/8621">#8621</a>).</li>
-<li>The free-agents videos load from static.heygen.ai (<a href="https://github.com/heygen-com/hyperframes/commit/29b84deed0e89808beb34b0ddf26e2eb1967d55a">29b84deed</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9141">#9141</a>).</li>
-</ul>
-<h2>Full changelog</h2>
-<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.2...v0.10.4">https://github.com/heygen-com/hyperframes/compare/v0.10.2...v0.10.4</a></p>
-]]></description>
-            <content:encoded><![CDATA[<h1>HyperFrames v0.10.4</h1>
-<p>Released on 2026-11-30.</p>
-<p>Avatar videos can now render on Avatar 6 with <code>--model</code>, and Avatar IV stays the default. Render logs also show how long the warm-up frames took, and naming an element with very long text is faster.</p>
-<h2>Features</h2>
-<ul>
-<li><strong>Media Use:</strong> Avatar videos can render on Avatar 6 or Avatar 6 Turbo with <code>--model</code>. Avatar IV stays the default (<a href="https://github.com/heygen-com/hyperframes/commit/ef8726bc39a62f735b013b8f8b935f0ce6261990">ef8726bc3</a>, <a href="https://github.com/heygen-com/hyperframes/pull/7403">#7403</a>).</li>
-</ul>
-<h2>Fixes</h2>
-<ul>
-<li><strong>CLI:</strong> Check bounds finding frames and inspections whatever the page returns (<a href="https://github.com/heygen-com/hyperframes/commit/ff9781d0ba1e28754f6b725cc1478b128e9eab99">ff9781d0b</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9158">#9158</a>).</li>
-<li><strong>CLI:</strong> A refused read of a started HeyGen job never says nothing was charged (<a href="https://github.com/heygen-com/hyperframes/commit/60f0bbe395f8628d5f1a265cfc81f1d708908d36">60f0bbe39</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9156">#9156</a>).</li>
-<li><strong>CLI:</strong> Check keeps its page requests independent of measured contrast (<a href="https://github.com/heygen-com/hyperframes/commit/3dea0cddce46aed4e36621ce09832b3ea4c4c8e5">3dea0cddc</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9142">#9142</a>).</li>
-<li><strong>Core:</strong> Naming an element with a very long text reads only its start (<a href="https://github.com/heygen-com/hyperframes/commit/fbf985217be09946d88089e26954ae200c223c07">fbf985217</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9138">#9138</a>).</li>
-</ul>
-<h2>Performance</h2>
-<ul>
-<li><strong>Producer:</strong> Report each calibration sample&#39;s capture time (<a href="https://github.com/heygen-com/hyperframes/commit/bdb01eb4eec944f39ad3bac3350a7d6477d9d8da">bdb01eb4e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9140">#9140</a>).</li>
-</ul>
-<h2>Docs &amp; Examples</h2>
-<ul>
-<li>List the homepage&#39;s sitemap in robots.txt (<a href="https://github.com/heygen-com/hyperframes/commit/938c2878676c7f139e0fc6e6e2c3e0084c50ecd6">938c28786</a>, <a href="https://github.com/heygen-com/hyperframes/pull/8621">#8621</a>).</li>
-<li>The free-agents videos load from static.heygen.ai (<a href="https://github.com/heygen-com/hyperframes/commit/29b84deed0e89808beb34b0ddf26e2eb1967d55a">29b84deed</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9141">#9141</a>).</li>
-</ul>
-<h2>Full changelog</h2>
-<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.2...v0.10.4">https://github.com/heygen-com/hyperframes/compare/v0.10.2...v0.10.4</a></p>
 ]]></content:encoded>
         </item>
     </channel>
