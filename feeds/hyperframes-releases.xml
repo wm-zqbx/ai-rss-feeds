@@ -4,11 +4,75 @@
         <title>hyperframes Releases</title>
         <link>https://github.com/heygen-com/hyperframes/releases</link>
         <description>GitHub releases for heygen-com/hyperframes</description>
-        <lastBuildDate>Wed, 23 Dec 2026 23:56:28 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 05:49:24 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/wm-zqbx/ai-rss-feeds)</generator>
         <language>en</language>
         <atom:link href="https://raw.githubusercontent.com/wm-zqbx/ai-rss-feeds/main/feeds/hyperframes-releases.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[v0.10.68]]></title>
+            <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.68</link>
+            <guid>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.68</guid>
+            <pubDate>Thu, 24 Dec 2026 05:49:24 GMT</pubDate>
+            <description><![CDATA[<h1>HyperFrames v0.10.68</h1>
+<p>Released on 2026-12-24.</p>
+<p><code>check</code>, <code>snapshot</code> and <code>render</code> answer quickly in a folder full of large videos, and on Windows they start far fewer helper processes. Play starts sooner in the middle of a film, and <code>publish</code> also leaves the location out of the film inside a motion photo.</p>
+<h2>Changes you may notice</h2>
+<ul>
+<li><strong>Docker:</strong> Let running distributed renders finish before you switch images. A chunk refuses a plan made with another FFmpeg version and is not tried again (<a href="https://github.com/heygen-com/hyperframes/commit/2e4f61fad1d6810fa77e59689dbef2b0b26ab292">2e4f61fad1</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10783">#10783</a>).</li>
+<li><strong>Render:</strong> In distributed renders, a video that is linked by URL under an <code>img</code> that loads lazily and never comes into view now stops the render. Before, it passed (<a href="https://github.com/heygen-com/hyperframes/commit/e413783b3de250806ea56a58fdee6ddd641b19f6">e413783b3d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10786">#10786</a>).</li>
+<li><strong>CLI:</strong> On Windows a render ends when the program that started it directly ends. Ending only a program further out, such as the shell around <code>npx</code>, no longer ends it (<a href="https://github.com/heygen-com/hyperframes/commit/70b8ac7b45268d4d0d74bfab963c7f0e70be517a">70b8ac7b45</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10773">#10773</a>).</li>
+</ul>
+<h2>Features</h2>
+<ul>
+<li><strong>CLI:</strong> <code>publish</code> also leaves the location out of the short film that some phones save inside a photo (<a href="https://github.com/heygen-com/hyperframes/commit/1136a2ba8f3c76b330eb025c9a5327f6c219726b">1136a2ba8f</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10780">#10780</a>).</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li><strong>CLI:</strong> <code>snapshot</code> and <code>render</code> start as fast as in 0.10.67 while the project is open in the desktop app. The work on large files below had made them a second slower, never in a release (<a href="https://github.com/heygen-com/hyperframes/commit/c3a02bc6efdff303b8d18d56399493cce6443bf2">c3a02bc6ef</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10788">#10788</a>).</li>
+<li><strong>Render:</strong> An error about a file of the wrong kind says which kinds clash, such as a video under an <code>img</code>. In distributed renders, files that are linked by URL follow the same rules as packed ones, so a clip with sound and no picture renders there too (<a href="https://github.com/heygen-com/hyperframes/commit/e413783b3de250806ea56a58fdee6ddd641b19f6">e413783b3d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10786">#10786</a>).</li>
+<li><strong>CLI:</strong> On Windows <code>preview</code> starts no PowerShell, and neither does the copy that Studio, <code>check</code> and <code>snapshot</code> make of a video Chrome cannot play. One start is left: when a second program works on the same project (<a href="https://github.com/heygen-com/hyperframes/commit/ff4c574e4ed1e23f6bc615bcb425686df7eb96ee">ff4c574e4e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10774">#10774</a>).</li>
+<li><strong>CLI:</strong> <code>check</code>, <code>snapshot</code>, <code>render</code> and <code>media-treatment</code> no longer wait until every large video in the project folder is read. With 14 GB of video beside the film a first <code>check</code> took 1.7 seconds instead of 35. On macOS and Linux a process of its own reads the large files afterwards, at low priority (<a href="https://github.com/heygen-com/hyperframes/commit/ca10f01a1eb38e78a5d77a63b0df8aeea9e50c0b">ca10f01a1e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10763">#10763</a>).</li>
+<li><strong>CLI:</strong> On Windows <code>check</code>, <code>render</code> and <code>snapshot</code> start fewer helper processes, and in an ordinary run no PowerShell. Computers that refuse such helpers ended the command (<a href="https://github.com/heygen-com/hyperframes/commit/70b8ac7b45268d4d0d74bfab963c7f0e70be517a">70b8ac7b45</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10773">#10773</a>).</li>
+<li><strong>Player:</strong> Once a film stands at a later second, Play no longer waits for clips and pictures of its first frame that are not on screen there. With a slow first clip nothing moved for 7 seconds (<a href="https://github.com/heygen-com/hyperframes/commit/3ce248102a5d623e7c81e675ff98df77577d735b">3ce248102a</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10779">#10779</a>).</li>
+</ul>
+<h2>Internal</h2>
+<ul>
+<li><strong>Docker:</strong> The render images use FFmpeg 8.1.2. A tiled HEIC picture comes out whole and turned the right way (<a href="https://github.com/heygen-com/hyperframes/commit/2e4f61fad1d6810fa77e59689dbef2b0b26ab292">2e4f61fad1</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10783">#10783</a>).</li>
+</ul>
+<h2>Full changelog</h2>
+<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.67...v0.10.68">https://github.com/heygen-com/hyperframes/compare/v0.10.67...v0.10.68</a></p>
+]]></description>
+            <content:encoded><![CDATA[<h1>HyperFrames v0.10.68</h1>
+<p>Released on 2026-12-24.</p>
+<p><code>check</code>, <code>snapshot</code> and <code>render</code> answer quickly in a folder full of large videos, and on Windows they start far fewer helper processes. Play starts sooner in the middle of a film, and <code>publish</code> also leaves the location out of the film inside a motion photo.</p>
+<h2>Changes you may notice</h2>
+<ul>
+<li><strong>Docker:</strong> Let running distributed renders finish before you switch images. A chunk refuses a plan made with another FFmpeg version and is not tried again (<a href="https://github.com/heygen-com/hyperframes/commit/2e4f61fad1d6810fa77e59689dbef2b0b26ab292">2e4f61fad1</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10783">#10783</a>).</li>
+<li><strong>Render:</strong> In distributed renders, a video that is linked by URL under an <code>img</code> that loads lazily and never comes into view now stops the render. Before, it passed (<a href="https://github.com/heygen-com/hyperframes/commit/e413783b3de250806ea56a58fdee6ddd641b19f6">e413783b3d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10786">#10786</a>).</li>
+<li><strong>CLI:</strong> On Windows a render ends when the program that started it directly ends. Ending only a program further out, such as the shell around <code>npx</code>, no longer ends it (<a href="https://github.com/heygen-com/hyperframes/commit/70b8ac7b45268d4d0d74bfab963c7f0e70be517a">70b8ac7b45</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10773">#10773</a>).</li>
+</ul>
+<h2>Features</h2>
+<ul>
+<li><strong>CLI:</strong> <code>publish</code> also leaves the location out of the short film that some phones save inside a photo (<a href="https://github.com/heygen-com/hyperframes/commit/1136a2ba8f3c76b330eb025c9a5327f6c219726b">1136a2ba8f</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10780">#10780</a>).</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li><strong>CLI:</strong> <code>snapshot</code> and <code>render</code> start as fast as in 0.10.67 while the project is open in the desktop app. The work on large files below had made them a second slower, never in a release (<a href="https://github.com/heygen-com/hyperframes/commit/c3a02bc6efdff303b8d18d56399493cce6443bf2">c3a02bc6ef</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10788">#10788</a>).</li>
+<li><strong>Render:</strong> An error about a file of the wrong kind says which kinds clash, such as a video under an <code>img</code>. In distributed renders, files that are linked by URL follow the same rules as packed ones, so a clip with sound and no picture renders there too (<a href="https://github.com/heygen-com/hyperframes/commit/e413783b3de250806ea56a58fdee6ddd641b19f6">e413783b3d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10786">#10786</a>).</li>
+<li><strong>CLI:</strong> On Windows <code>preview</code> starts no PowerShell, and neither does the copy that Studio, <code>check</code> and <code>snapshot</code> make of a video Chrome cannot play. One start is left: when a second program works on the same project (<a href="https://github.com/heygen-com/hyperframes/commit/ff4c574e4ed1e23f6bc615bcb425686df7eb96ee">ff4c574e4e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10774">#10774</a>).</li>
+<li><strong>CLI:</strong> <code>check</code>, <code>snapshot</code>, <code>render</code> and <code>media-treatment</code> no longer wait until every large video in the project folder is read. With 14 GB of video beside the film a first <code>check</code> took 1.7 seconds instead of 35. On macOS and Linux a process of its own reads the large files afterwards, at low priority (<a href="https://github.com/heygen-com/hyperframes/commit/ca10f01a1eb38e78a5d77a63b0df8aeea9e50c0b">ca10f01a1e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10763">#10763</a>).</li>
+<li><strong>CLI:</strong> On Windows <code>check</code>, <code>render</code> and <code>snapshot</code> start fewer helper processes, and in an ordinary run no PowerShell. Computers that refuse such helpers ended the command (<a href="https://github.com/heygen-com/hyperframes/commit/70b8ac7b45268d4d0d74bfab963c7f0e70be517a">70b8ac7b45</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10773">#10773</a>).</li>
+<li><strong>Player:</strong> Once a film stands at a later second, Play no longer waits for clips and pictures of its first frame that are not on screen there. With a slow first clip nothing moved for 7 seconds (<a href="https://github.com/heygen-com/hyperframes/commit/3ce248102a5d623e7c81e675ff98df77577d735b">3ce248102a</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10779">#10779</a>).</li>
+</ul>
+<h2>Internal</h2>
+<ul>
+<li><strong>Docker:</strong> The render images use FFmpeg 8.1.2. A tiled HEIC picture comes out whole and turned the right way (<a href="https://github.com/heygen-com/hyperframes/commit/2e4f61fad1d6810fa77e59689dbef2b0b26ab292">2e4f61fad1</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10783">#10783</a>).</li>
+</ul>
+<h2>Full changelog</h2>
+<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.67...v0.10.68">https://github.com/heygen-com/hyperframes/compare/v0.10.67...v0.10.68</a></p>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[v0.10.67]]></title>
             <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.67</link>
@@ -4087,48 +4151,6 @@ Cloud renders now accept ZIP uploads up to 2 GiB. Studio previews load fewer vid
 </ul>
 <h2>Full changelog</h2>
 <p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.14...v0.10.15">https://github.com/heygen-com/hyperframes/compare/v0.10.14...v0.10.15</a></p>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[v0.10.14]]></title>
-            <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.14</link>
-            <guid>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.14</guid>
-            <pubDate>Fri, 04 Dec 2026 07:17:30 GMT</pubDate>
-            <description><![CDATA[<h1>HyperFrames v0.10.14</h1>
-<p>Released on 2026-12-04.</p>
-<p>The inspector no longer freezes on a file with many adjacent snippets, because it reads each merged range once. Studio&#39;s failed cut and delete toasts now tell the host why.</p>
-<h2>Features</h2>
-<ul>
-<li><strong>Studio:</strong> Cut and delete failure toasts tell the host why, as closed codes (<a href="https://github.com/heygen-com/hyperframes/commit/748d1251be1655de174b655a0508ebba77a26461">748d1251b</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9372">#9372</a>).</li>
-</ul>
-<h2>Performance</h2>
-<ul>
-<li><strong>Inspector:</strong> Merging adjacent snippets reads each merged range once (<a href="https://github.com/heygen-com/hyperframes/commit/63ff5ef33daadf0a74c02dcf80de7021c9a98619">63ff5ef33</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9371">#9371</a>).</li>
-</ul>
-<h2>Internal</h2>
-<ul>
-<li><strong>CLI:</strong> Wait for a mailbox need to be on record, not a fixed 50 ms (<a href="https://github.com/heygen-com/hyperframes/commit/31ecb5bba8e772746a267a0be89ec525a6e28852">31ecb5bba</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9373">#9373</a>).</li>
-</ul>
-<h2>Full changelog</h2>
-<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.13...v0.10.14">https://github.com/heygen-com/hyperframes/compare/v0.10.13...v0.10.14</a></p>
-]]></description>
-            <content:encoded><![CDATA[<h1>HyperFrames v0.10.14</h1>
-<p>Released on 2026-12-04.</p>
-<p>The inspector no longer freezes on a file with many adjacent snippets, because it reads each merged range once. Studio&#39;s failed cut and delete toasts now tell the host why.</p>
-<h2>Features</h2>
-<ul>
-<li><strong>Studio:</strong> Cut and delete failure toasts tell the host why, as closed codes (<a href="https://github.com/heygen-com/hyperframes/commit/748d1251be1655de174b655a0508ebba77a26461">748d1251b</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9372">#9372</a>).</li>
-</ul>
-<h2>Performance</h2>
-<ul>
-<li><strong>Inspector:</strong> Merging adjacent snippets reads each merged range once (<a href="https://github.com/heygen-com/hyperframes/commit/63ff5ef33daadf0a74c02dcf80de7021c9a98619">63ff5ef33</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9371">#9371</a>).</li>
-</ul>
-<h2>Internal</h2>
-<ul>
-<li><strong>CLI:</strong> Wait for a mailbox need to be on record, not a fixed 50 ms (<a href="https://github.com/heygen-com/hyperframes/commit/31ecb5bba8e772746a267a0be89ec525a6e28852">31ecb5bba</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9373">#9373</a>).</li>
-</ul>
-<h2>Full changelog</h2>
-<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.13...v0.10.14">https://github.com/heygen-com/hyperframes/compare/v0.10.13...v0.10.14</a></p>
 ]]></content:encoded>
         </item>
     </channel>
