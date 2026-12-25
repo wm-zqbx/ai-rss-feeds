@@ -4,11 +4,89 @@
         <title>hyperframes Releases</title>
         <link>https://github.com/heygen-com/hyperframes/releases</link>
         <description>GitHub releases for heygen-com/hyperframes</description>
-        <lastBuildDate>Fri, 25 Dec 2026 09:37:59 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 15:32:59 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/wm-zqbx/ai-rss-feeds)</generator>
         <language>en</language>
         <atom:link href="https://raw.githubusercontent.com/wm-zqbx/ai-rss-feeds/main/feeds/hyperframes-releases.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[v0.10.72]]></title>
+            <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.72</link>
+            <guid>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.72</guid>
+            <pubDate>Fri, 25 Dec 2026 15:32:59 GMT</pubDate>
+            <description><![CDATA[<h1>HyperFrames v0.10.72</h1>
+<p>Released on 2026-12-25.</p>
+<p>An HDR clip labelled <code>bt2020c</code> no longer fails the whole export. In Safari a clip&#39;s picture no longer falls back to its start while the film plays. A film that ends with a clip cut out of a longer video rests on that clip&#39;s last picture. In a paused film Studio shows an edit at once also when it moved the playhead, and a preview reload always ends. On Windows a command&#39;s last usage events are usually sent by the next command.</p>
+<h2>Fixes</h2>
+<ul>
+<li><strong>Render:</strong> A film with an HDR clip labelled <code>bt2020c</code> (constant luminance) renders; before, the whole render failed. The clip is read as <code>bt2020nc</code>. That is exactly right when only the label is wrong. A clip that really is constant luminance comes out much too red, so the render gives the warning <code>hdr_colour_label_guessed</code>. Known gaps: a render split over several machines writes it only to its log, and a clip whose label changes to <code>bt2020c</code> partway still fails (<a href="https://github.com/heygen-com/hyperframes/commit/a89c127c7eb0e144ebbe8a3d8787fa3c1f666d1b">a89c127c7e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10891">#10891</a>).</li>
+<li><strong>Player:</strong> In Safari a clip no longer shows its first picture again in the middle of playback. Measured on a Mac and in an iPhone simulator, not on a real iPhone (<a href="https://github.com/heygen-com/hyperframes/commit/57775cb9184c280d9e5f18ea458e0f01975a751b">57775cb918</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10899">#10899</a>).</li>
+<li><strong>Player:</strong> On iPhone a paused jump waits for the first picture the browser has, whatever the page around the film says about <code>readyState</code>. A jump made too early froze the video (<a href="https://github.com/heygen-com/hyperframes/commit/c2ba85df19ff84b7581aa8d787fb58ca1100131c">c2ba85df19</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10898">#10898</a>).</li>
+<li><strong>Player:</strong> On iPhone a clip cut at its front starts at its cut also when the page redefines <code>readyState</code> (<a href="https://github.com/heygen-com/hyperframes/commit/1f987d053b4b4367a594b40a049d613e8ffe0d64">1f987d053b</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10893">#10893</a>).</li>
+<li><strong>Player:</strong> A film that ends with a clip cut out of a longer video rests on the clip&#39;s last picture. It showed the one after it (<a href="https://github.com/heygen-com/hyperframes/commit/8ea00b41e9684ffd116bf431a5ac1b9de3bc2fd6">8ea00b41e9</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10888">#10888</a>).</li>
+<li><strong>Player:</strong> A looping video rests at the end of the film on the same picture as the export. Known gap: when the front is cut and a lap ends exactly on the film&#39;s last picture, they can still differ (<a href="https://github.com/heygen-com/hyperframes/commit/211cf260fab4b218dc6fc935f6bed371c40ae228">211cf260fa</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10904">#10904</a>).</li>
+<li><strong>Studio:</strong> After an edit that moves the playhead in a paused film, such as undoing a cut, the edited film shows at once. The old one stayed for 5 seconds (<a href="https://github.com/heygen-com/hyperframes/commit/6b875e3a67c595fb70e059a9f2a2ea557db5f347">6b875e3a67</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10879">#10879</a>).</li>
+<li><strong>Studio:</strong> A preview reload always ends: the edited film is shown, or the reload is reported as failed (<a href="https://github.com/heygen-com/hyperframes/commit/c8f5d5fd0ff649393c85dc96c7ca01f1a1b0c4ea">c8f5d5fd0f</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10889">#10889</a>).</li>
+<li><strong>Studio server:</strong> Opening a project no longer damages a page that is not saved as UTF-8. Editing such a page still can (<a href="https://github.com/heygen-com/hyperframes/commit/bbb7120233eea3c8221e6585eaaf7dd0bf503eff">bbb7120233</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10907">#10907</a>).</li>
+<li><strong>CLI:</strong> The second <code>check</code> of an unchanged project with video answers at once. Only the third one did (<a href="https://github.com/heygen-com/hyperframes/commit/bed6d6b9f51df21a55553bd2189f5c86f734ff7c">bed6d6b9f5</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10872">#10872</a>).</li>
+<li><strong>CLI:</strong> On Windows the last usage events of a command, which used to be lost, are usually sent by the next command. They wait in a file in the HyperFrames settings folder (<a href="https://github.com/heygen-com/hyperframes/commit/9b27b79e5d524de3dfdb70fe03622945300f01f5">9b27b79e5d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10892">#10892</a>).</li>
+<li><strong>CLI:</strong> Usage events that wait are deleted by most commands run while usage data is off, and are no longer sent once they are a week old (<a href="https://github.com/heygen-com/hyperframes/commit/b1f85f4d1d5960c69661fc2e3569f32d86dfc369">b1f85f4d1d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10903">#10903</a>).</li>
+<li><strong>Render:</strong> With <code>PRODUCER_FILE_NAMES_IN_ERRORS=false</code>, most errors and log lines from before the page opens leave out file names too (<a href="https://github.com/heygen-com/hyperframes/commit/3d33a059106d253e8288513ef685f1e2b3387975">3d33a05910</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10884">#10884</a>).</li>
+</ul>
+<h2>Docs &amp; Examples</h2>
+<ul>
+<li><strong>Skills:</strong> <code>motion.md</code> has an optional softer hard cut between two shots of footage (<a href="https://github.com/heygen-com/hyperframes/commit/1f87be1a38011fd722efe129112037f3acf52352">1f87be1a38</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10890">#10890</a>).</li>
+<li><strong>Release notes:</strong> The 0.10.71 notes name every file the history keeps (<a href="https://github.com/heygen-com/hyperframes/commit/7c09b18988346d5a7d28bf47c5b6b4b5bfd6149a">7c09b18988</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10895">#10895</a>).</li>
+<li><strong>Release notes:</strong> Three sentences of the 0.10.71 notes say only what it does (<a href="https://github.com/heygen-com/hyperframes/commit/ab76a44dca263af67061cfee5c4a008dec59a43d">ab76a44dca</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10900">#10900</a>).</li>
+</ul>
+<h2>Internal</h2>
+<ul>
+<li><strong>CI:</strong> A <code>git fetch</code> that receives no data for 30 seconds is meant to stop and be tried again. One that hung for longer has been seen since (<a href="https://github.com/heygen-com/hyperframes/commit/c8869a174affce7466f8d0a51b3dd5adfd1aac26">c8869a174a</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10887">#10887</a>).</li>
+<li><strong>CI:</strong> A release upload that hangs or breaks off is tried again (<a href="https://github.com/heygen-com/hyperframes/commit/b3bc6ecdf96412a23ed1e7cb600ebc7950b93649">b3bc6ecdf9</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10897">#10897</a>).</li>
+<li><strong>CI:</strong> A job list GitHub does not give for a moment no longer fails all Windows checks (<a href="https://github.com/heygen-com/hyperframes/commit/b6aca40673a63809ba77131e3961fe4862550f14">b6aca40673</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10901">#10901</a>).</li>
+<li><strong>Tests:</strong> The lifecycle tests of the CLI pass in any order (<a href="https://github.com/heygen-com/hyperframes/commit/6e59bbfd9c4456038a12dcf98121b5e4a9d7835b">6e59bbfd9c</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10896">#10896</a>).</li>
+<li><strong>Tests:</strong> The comparison of drawn elements is split, so a slow machine has time for each part (<a href="https://github.com/heygen-com/hyperframes/commit/9fc783518e8f5b8b653e489f7215480ab8f338fc">9fc783518e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10894">#10894</a>).</li>
+</ul>
+<h2>Full changelog</h2>
+<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.71...v0.10.72">https://github.com/heygen-com/hyperframes/compare/v0.10.71...v0.10.72</a></p>
+]]></description>
+            <content:encoded><![CDATA[<h1>HyperFrames v0.10.72</h1>
+<p>Released on 2026-12-25.</p>
+<p>An HDR clip labelled <code>bt2020c</code> no longer fails the whole export. In Safari a clip&#39;s picture no longer falls back to its start while the film plays. A film that ends with a clip cut out of a longer video rests on that clip&#39;s last picture. In a paused film Studio shows an edit at once also when it moved the playhead, and a preview reload always ends. On Windows a command&#39;s last usage events are usually sent by the next command.</p>
+<h2>Fixes</h2>
+<ul>
+<li><strong>Render:</strong> A film with an HDR clip labelled <code>bt2020c</code> (constant luminance) renders; before, the whole render failed. The clip is read as <code>bt2020nc</code>. That is exactly right when only the label is wrong. A clip that really is constant luminance comes out much too red, so the render gives the warning <code>hdr_colour_label_guessed</code>. Known gaps: a render split over several machines writes it only to its log, and a clip whose label changes to <code>bt2020c</code> partway still fails (<a href="https://github.com/heygen-com/hyperframes/commit/a89c127c7eb0e144ebbe8a3d8787fa3c1f666d1b">a89c127c7e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10891">#10891</a>).</li>
+<li><strong>Player:</strong> In Safari a clip no longer shows its first picture again in the middle of playback. Measured on a Mac and in an iPhone simulator, not on a real iPhone (<a href="https://github.com/heygen-com/hyperframes/commit/57775cb9184c280d9e5f18ea458e0f01975a751b">57775cb918</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10899">#10899</a>).</li>
+<li><strong>Player:</strong> On iPhone a paused jump waits for the first picture the browser has, whatever the page around the film says about <code>readyState</code>. A jump made too early froze the video (<a href="https://github.com/heygen-com/hyperframes/commit/c2ba85df19ff84b7581aa8d787fb58ca1100131c">c2ba85df19</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10898">#10898</a>).</li>
+<li><strong>Player:</strong> On iPhone a clip cut at its front starts at its cut also when the page redefines <code>readyState</code> (<a href="https://github.com/heygen-com/hyperframes/commit/1f987d053b4b4367a594b40a049d613e8ffe0d64">1f987d053b</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10893">#10893</a>).</li>
+<li><strong>Player:</strong> A film that ends with a clip cut out of a longer video rests on the clip&#39;s last picture. It showed the one after it (<a href="https://github.com/heygen-com/hyperframes/commit/8ea00b41e9684ffd116bf431a5ac1b9de3bc2fd6">8ea00b41e9</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10888">#10888</a>).</li>
+<li><strong>Player:</strong> A looping video rests at the end of the film on the same picture as the export. Known gap: when the front is cut and a lap ends exactly on the film&#39;s last picture, they can still differ (<a href="https://github.com/heygen-com/hyperframes/commit/211cf260fab4b218dc6fc935f6bed371c40ae228">211cf260fa</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10904">#10904</a>).</li>
+<li><strong>Studio:</strong> After an edit that moves the playhead in a paused film, such as undoing a cut, the edited film shows at once. The old one stayed for 5 seconds (<a href="https://github.com/heygen-com/hyperframes/commit/6b875e3a67c595fb70e059a9f2a2ea557db5f347">6b875e3a67</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10879">#10879</a>).</li>
+<li><strong>Studio:</strong> A preview reload always ends: the edited film is shown, or the reload is reported as failed (<a href="https://github.com/heygen-com/hyperframes/commit/c8f5d5fd0ff649393c85dc96c7ca01f1a1b0c4ea">c8f5d5fd0f</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10889">#10889</a>).</li>
+<li><strong>Studio server:</strong> Opening a project no longer damages a page that is not saved as UTF-8. Editing such a page still can (<a href="https://github.com/heygen-com/hyperframes/commit/bbb7120233eea3c8221e6585eaaf7dd0bf503eff">bbb7120233</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10907">#10907</a>).</li>
+<li><strong>CLI:</strong> The second <code>check</code> of an unchanged project with video answers at once. Only the third one did (<a href="https://github.com/heygen-com/hyperframes/commit/bed6d6b9f51df21a55553bd2189f5c86f734ff7c">bed6d6b9f5</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10872">#10872</a>).</li>
+<li><strong>CLI:</strong> On Windows the last usage events of a command, which used to be lost, are usually sent by the next command. They wait in a file in the HyperFrames settings folder (<a href="https://github.com/heygen-com/hyperframes/commit/9b27b79e5d524de3dfdb70fe03622945300f01f5">9b27b79e5d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10892">#10892</a>).</li>
+<li><strong>CLI:</strong> Usage events that wait are deleted by most commands run while usage data is off, and are no longer sent once they are a week old (<a href="https://github.com/heygen-com/hyperframes/commit/b1f85f4d1d5960c69661fc2e3569f32d86dfc369">b1f85f4d1d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10903">#10903</a>).</li>
+<li><strong>Render:</strong> With <code>PRODUCER_FILE_NAMES_IN_ERRORS=false</code>, most errors and log lines from before the page opens leave out file names too (<a href="https://github.com/heygen-com/hyperframes/commit/3d33a059106d253e8288513ef685f1e2b3387975">3d33a05910</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10884">#10884</a>).</li>
+</ul>
+<h2>Docs &amp; Examples</h2>
+<ul>
+<li><strong>Skills:</strong> <code>motion.md</code> has an optional softer hard cut between two shots of footage (<a href="https://github.com/heygen-com/hyperframes/commit/1f87be1a38011fd722efe129112037f3acf52352">1f87be1a38</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10890">#10890</a>).</li>
+<li><strong>Release notes:</strong> The 0.10.71 notes name every file the history keeps (<a href="https://github.com/heygen-com/hyperframes/commit/7c09b18988346d5a7d28bf47c5b6b4b5bfd6149a">7c09b18988</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10895">#10895</a>).</li>
+<li><strong>Release notes:</strong> Three sentences of the 0.10.71 notes say only what it does (<a href="https://github.com/heygen-com/hyperframes/commit/ab76a44dca263af67061cfee5c4a008dec59a43d">ab76a44dca</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10900">#10900</a>).</li>
+</ul>
+<h2>Internal</h2>
+<ul>
+<li><strong>CI:</strong> A <code>git fetch</code> that receives no data for 30 seconds is meant to stop and be tried again. One that hung for longer has been seen since (<a href="https://github.com/heygen-com/hyperframes/commit/c8869a174affce7466f8d0a51b3dd5adfd1aac26">c8869a174a</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10887">#10887</a>).</li>
+<li><strong>CI:</strong> A release upload that hangs or breaks off is tried again (<a href="https://github.com/heygen-com/hyperframes/commit/b3bc6ecdf96412a23ed1e7cb600ebc7950b93649">b3bc6ecdf9</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10897">#10897</a>).</li>
+<li><strong>CI:</strong> A job list GitHub does not give for a moment no longer fails all Windows checks (<a href="https://github.com/heygen-com/hyperframes/commit/b6aca40673a63809ba77131e3961fe4862550f14">b6aca40673</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10901">#10901</a>).</li>
+<li><strong>Tests:</strong> The lifecycle tests of the CLI pass in any order (<a href="https://github.com/heygen-com/hyperframes/commit/6e59bbfd9c4456038a12dcf98121b5e4a9d7835b">6e59bbfd9c</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10896">#10896</a>).</li>
+<li><strong>Tests:</strong> The comparison of drawn elements is split, so a slow machine has time for each part (<a href="https://github.com/heygen-com/hyperframes/commit/9fc783518e8f5b8b653e489f7215480ab8f338fc">9fc783518e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10894">#10894</a>).</li>
+</ul>
+<h2>Full changelog</h2>
+<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.71...v0.10.72">https://github.com/heygen-com/hyperframes/compare/v0.10.71...v0.10.72</a></p>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[v0.10.71]]></title>
             <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.71</link>
@@ -16,10 +94,10 @@
             <pubDate>Fri, 25 Dec 2026 09:37:59 GMT</pubDate>
             <description><![CDATA[<h1>HyperFrames v0.10.71</h1>
 <p>Released on 2026-12-25.</p>
-<p>The history keeps the last copy of every file that Undo, Redo or going back takes out of the project. A jump in a paused film lands sooner in long films. A host can make a drop into the project one undo step. The check now names volume curves and audio effects the export would refuse.</p>
+<p>The history keeps the last copy of every file that Undo, Redo or going back takes out of the project. A jump in a paused film lands at once when its clip is moved or trimmed while it waits. A host that runs the history itself can make a drop into the project one undo step. The check now names volume curves and audio effects the export would refuse.</p>
 <h2>Features</h2>
 <ul>
-<li><strong>Studio server:</strong> A host can hold one gesture that saves in several parts as one whole step in the history, with <code>whole: true</code> on its claims. One undo then takes all of it, also when another program saves a file in between. The host must end the step (<a href="https://github.com/heygen-com/hyperframes/commit/c2820b949c9d7883ad145b62c7b65fdf6f715c2f">c2820b949c</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10810">#10810</a>).</li>
+<li><strong>Studio server:</strong> A host that runs the history itself can hold one gesture that saves in several parts as one whole step in the history, with <code>whole: true</code> on its claims. One undo then takes all of it, also when another program saves a file in between. The host must end the step (<a href="https://github.com/heygen-com/hyperframes/commit/c2820b949c9d7883ad145b62c7b65fdf6f715c2f">c2820b949c</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10810">#10810</a>).</li>
 </ul>
 <h2>Fixes</h2>
 <ul>
@@ -27,8 +105,8 @@
 <li><strong>Player:</strong> A jump in a paused film lands at once when its clip is moved or trimmed while the jump still waits for its picture. The old picture could stay for 5 seconds (<a href="https://github.com/heygen-com/hyperframes/commit/f2bb82f406e30f74bb3c27c8ccd3cbf57d8093a7">f2bb82f406</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10842">#10842</a>).</li>
 <li><strong>Player:</strong> A sound that ends before its slot is found at the right place after a script changes its default rate or sets it to loop (<a href="https://github.com/heygen-com/hyperframes/commit/3deabdbf5b1e0cb2cffa74d4053546c803ac6c66">3deabdbf5b</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10864">#10864</a>).</li>
 <li><strong>CLI:</strong> <code>init --example</code> accepts only a plain example name. A path is refused before a project folder is made (<a href="https://github.com/heygen-com/hyperframes/commit/f1670404f02f508c6120d857bc8d0a2b959a3ec8">f1670404f0</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10852">#10852</a>).</li>
-<li><strong>Lint:</strong> A volume curve that drives something that does not exist, or an audio effect that does not exist, is reported with the names that work. The export refused such a film after the check had passed it (<a href="https://github.com/heygen-com/hyperframes/commit/89aeb595b41fcd44b5f91cc9956a5c5bc688e926">89aeb595b4</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10850">#10850</a>).</li>
-<li><strong>Lint:</strong> A sound whose hidden group stands only in a <code>&lt;template&gt;</code>, or with an endless negative length, is an error, because the export fails on it (<a href="https://github.com/heygen-com/hyperframes/commit/e81d4badb8409622ec07813e5b61fc379ccef813">e81d4badb8</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10865">#10865</a>).</li>
+<li><strong>Lint:</strong> A volume curve whose target the render can&#39;t read, or an audio effect that does not exist, is reported with the names that work. The export refused such a film after the check had passed it (<a href="https://github.com/heygen-com/hyperframes/commit/89aeb595b41fcd44b5f91cc9956a5c5bc688e926">89aeb595b4</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10850">#10850</a>).</li>
+<li><strong>Lint:</strong> A volume curve or audio effect the render can&#39;t read is an error also on a sound whose hidden group stands only in a <code>&lt;template&gt;</code>, or whose length is endless and negative. The export mixes such a sound and fails on it (<a href="https://github.com/heygen-com/hyperframes/commit/e81d4badb8409622ec07813e5b61fc379ccef813">e81d4badb8</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10865">#10865</a>).</li>
 <li><strong>Check:</strong> Text hidden for the whole of a short sub-composition is an error, as in a plain clip (<a href="https://github.com/heygen-com/hyperframes/commit/2db091df4bbb737ea8bcbe2b9de71879619eaf7e">2db091df4b</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10866">#10866</a>).</li>
 <li><strong>Skills:</strong> Joining clips with <code>ffmpeg</code> keeps their sound in step: <code>media-use</code> copies the picture and encodes only the sound anew. Joins with <code>-c copy</code> drifted more with every clip (<a href="https://github.com/heygen-com/hyperframes/commit/f3faf400795622fe31085d3731e8fd37838ab239">f3faf40079</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10876">#10876</a>).</li>
 <li><strong>Check:</strong> The warning about a closing card says how to exempt a captions track: <code>data-track-kind=&quot;captions&quot;</code> (<a href="https://github.com/heygen-com/hyperframes/commit/49676f4f307de7d522c847b69579f7a23184429b">49676f4f30</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10869">#10869</a>).</li>
@@ -36,7 +114,7 @@
 </ul>
 <h2>Performance</h2>
 <ul>
-<li><strong>Player:</strong> A jump in a paused film no longer works out every clip in the film, only those on screen (<a href="https://github.com/heygen-com/hyperframes/commit/e5bd6457a3d60ac8fb51eba2d07dfb6498b58b93">e5bd6457a3</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10851">#10851</a>).</li>
+<li><strong>Player:</strong> Most jumps in a paused film now work out only the clips on screen (<a href="https://github.com/heygen-com/hyperframes/commit/e5bd6457a3d60ac8fb51eba2d07dfb6498b58b93">e5bd6457a3</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10851">#10851</a>).</li>
 </ul>
 <p>A correction to v0.10.70: #10811 applies to Chrome and Firefox. Safari and iPhone behave as before.</p>
 <h2>Full changelog</h2>
@@ -44,10 +122,10 @@
 ]]></description>
             <content:encoded><![CDATA[<h1>HyperFrames v0.10.71</h1>
 <p>Released on 2026-12-25.</p>
-<p>The history keeps the last copy of every file that Undo, Redo or going back takes out of the project. A jump in a paused film lands sooner in long films. A host can make a drop into the project one undo step. The check now names volume curves and audio effects the export would refuse.</p>
+<p>The history keeps the last copy of every file that Undo, Redo or going back takes out of the project. A jump in a paused film lands at once when its clip is moved or trimmed while it waits. A host that runs the history itself can make a drop into the project one undo step. The check now names volume curves and audio effects the export would refuse.</p>
 <h2>Features</h2>
 <ul>
-<li><strong>Studio server:</strong> A host can hold one gesture that saves in several parts as one whole step in the history, with <code>whole: true</code> on its claims. One undo then takes all of it, also when another program saves a file in between. The host must end the step (<a href="https://github.com/heygen-com/hyperframes/commit/c2820b949c9d7883ad145b62c7b65fdf6f715c2f">c2820b949c</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10810">#10810</a>).</li>
+<li><strong>Studio server:</strong> A host that runs the history itself can hold one gesture that saves in several parts as one whole step in the history, with <code>whole: true</code> on its claims. One undo then takes all of it, also when another program saves a file in between. The host must end the step (<a href="https://github.com/heygen-com/hyperframes/commit/c2820b949c9d7883ad145b62c7b65fdf6f715c2f">c2820b949c</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10810">#10810</a>).</li>
 </ul>
 <h2>Fixes</h2>
 <ul>
@@ -55,8 +133,8 @@
 <li><strong>Player:</strong> A jump in a paused film lands at once when its clip is moved or trimmed while the jump still waits for its picture. The old picture could stay for 5 seconds (<a href="https://github.com/heygen-com/hyperframes/commit/f2bb82f406e30f74bb3c27c8ccd3cbf57d8093a7">f2bb82f406</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10842">#10842</a>).</li>
 <li><strong>Player:</strong> A sound that ends before its slot is found at the right place after a script changes its default rate or sets it to loop (<a href="https://github.com/heygen-com/hyperframes/commit/3deabdbf5b1e0cb2cffa74d4053546c803ac6c66">3deabdbf5b</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10864">#10864</a>).</li>
 <li><strong>CLI:</strong> <code>init --example</code> accepts only a plain example name. A path is refused before a project folder is made (<a href="https://github.com/heygen-com/hyperframes/commit/f1670404f02f508c6120d857bc8d0a2b959a3ec8">f1670404f0</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10852">#10852</a>).</li>
-<li><strong>Lint:</strong> A volume curve that drives something that does not exist, or an audio effect that does not exist, is reported with the names that work. The export refused such a film after the check had passed it (<a href="https://github.com/heygen-com/hyperframes/commit/89aeb595b41fcd44b5f91cc9956a5c5bc688e926">89aeb595b4</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10850">#10850</a>).</li>
-<li><strong>Lint:</strong> A sound whose hidden group stands only in a <code>&lt;template&gt;</code>, or with an endless negative length, is an error, because the export fails on it (<a href="https://github.com/heygen-com/hyperframes/commit/e81d4badb8409622ec07813e5b61fc379ccef813">e81d4badb8</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10865">#10865</a>).</li>
+<li><strong>Lint:</strong> A volume curve whose target the render can&#39;t read, or an audio effect that does not exist, is reported with the names that work. The export refused such a film after the check had passed it (<a href="https://github.com/heygen-com/hyperframes/commit/89aeb595b41fcd44b5f91cc9956a5c5bc688e926">89aeb595b4</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10850">#10850</a>).</li>
+<li><strong>Lint:</strong> A volume curve or audio effect the render can&#39;t read is an error also on a sound whose hidden group stands only in a <code>&lt;template&gt;</code>, or whose length is endless and negative. The export mixes such a sound and fails on it (<a href="https://github.com/heygen-com/hyperframes/commit/e81d4badb8409622ec07813e5b61fc379ccef813">e81d4badb8</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10865">#10865</a>).</li>
 <li><strong>Check:</strong> Text hidden for the whole of a short sub-composition is an error, as in a plain clip (<a href="https://github.com/heygen-com/hyperframes/commit/2db091df4bbb737ea8bcbe2b9de71879619eaf7e">2db091df4b</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10866">#10866</a>).</li>
 <li><strong>Skills:</strong> Joining clips with <code>ffmpeg</code> keeps their sound in step: <code>media-use</code> copies the picture and encodes only the sound anew. Joins with <code>-c copy</code> drifted more with every clip (<a href="https://github.com/heygen-com/hyperframes/commit/f3faf400795622fe31085d3731e8fd37838ab239">f3faf40079</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10876">#10876</a>).</li>
 <li><strong>Check:</strong> The warning about a closing card says how to exempt a captions track: <code>data-track-kind=&quot;captions&quot;</code> (<a href="https://github.com/heygen-com/hyperframes/commit/49676f4f307de7d522c847b69579f7a23184429b">49676f4f30</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10869">#10869</a>).</li>
@@ -64,7 +142,7 @@
 </ul>
 <h2>Performance</h2>
 <ul>
-<li><strong>Player:</strong> A jump in a paused film no longer works out every clip in the film, only those on screen (<a href="https://github.com/heygen-com/hyperframes/commit/e5bd6457a3d60ac8fb51eba2d07dfb6498b58b93">e5bd6457a3</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10851">#10851</a>).</li>
+<li><strong>Player:</strong> Most jumps in a paused film now work out only the clips on screen (<a href="https://github.com/heygen-com/hyperframes/commit/e5bd6457a3d60ac8fb51eba2d07dfb6498b58b93">e5bd6457a3</a>, <a href="https://github.com/heygen-com/hyperframes/pull/10851">#10851</a>).</li>
 </ul>
 <p>A correction to v0.10.70: #10811 applies to Chrome and Firefox. Safari and iPhone behave as before.</p>
 <h2>Full changelog</h2>
@@ -3879,80 +3957,6 @@ Cloud renders now accept ZIP uploads up to 2 GiB. Studio previews load fewer vid
 </ul>
 <h2>Full changelog</h2>
 <p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.19...v0.10.20">https://github.com/heygen-com/hyperframes/compare/v0.10.19...v0.10.20</a></p>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[v0.10.19]]></title>
-            <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.19</link>
-            <guid>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.19</guid>
-            <pubDate>Mon, 07 Dec 2026 12:11:04 GMT</pubDate>
-            <description><![CDATA[<h1>HyperFrames v0.10.19</h1>
-<p>Released on 2026-12-07.</p>
-<p>Apps can now give their own buttons Studio&#39;s glowing aurora pill with the new <code>AuroraPill</code> export. Sealed previews load sooner and show a picked element&#39;s box sooner, and a transition label marks the right clips when sub-compositions reuse an id. Scripts with many timelines and large components no longer stall the CLI.</p>
-<h2>Features</h2>
-<ul>
-<li><strong>Studio:</strong> The glowing aurora pill is a reusable <code>AuroraPill</code> button exported from <code>@hyperframes/studio/ui</code>, so an app can give its own buttons that look (<a href="https://github.com/heygen-com/hyperframes/commit/7e7798f5079c9dc31210554eaf9605dfad7e163f">7e7798f507</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9590">#9590</a>).</li>
-</ul>
-<h2>Fixes</h2>
-<ul>
-<li><strong>CLI:</strong> <code>hyperframes auto</code> runs the same ffmpeg as the rest of the CLI and opens each project file only as the format it expects (<a href="https://github.com/heygen-com/hyperframes/commit/e0600e1be12d3526bf8aa111629eb0cd913cecd0">e0600e1be1</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9587">#9587</a>).</li>
-<li><strong>CLI:</strong> <code>hyperframes auto</code> takes brand font and logo files only from inside the project, on Windows drives and network paths too (<a href="https://github.com/heygen-com/hyperframes/commit/9779b6465a82715a0f966e91af750fba20744c08">9779b6465a</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9586">#9586</a>).</li>
-<li><strong>CLI:</strong> <code>hyperframes add</code> and Studio&#39;s catalog install read a component&#39;s timeline note in one pass, so a large component installs quickly (<a href="https://github.com/heygen-com/hyperframes/commit/7f22321c6b61470e62affe95c1b7d2b3bea9eb1f">7f22321c6b</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9585">#9585</a>).</li>
-<li><strong>Parsers:</strong> A script that builds many timelines from helpers no longer makes <code>hyperframes keyframes</code> run out of memory (<a href="https://github.com/heygen-com/hyperframes/commit/51050152e0836d4bf882fc2ff8112d2085ca5d0f">51050152e0</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9321">#9321</a>).</li>
-<li><strong>CLI:</strong> <code>hyperframes auto</code>&#39;s later steps start HyperFrames only from an absolute path outside the project, and open only work folders you named (<a href="https://github.com/heygen-com/hyperframes/commit/084fe51d946a48256bc1f8796fbf581487009525">084fe51d94</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9322">#9322</a>).</li>
-<li><strong>Studio:</strong> The aurora pill lines up an icon with its words, and its shine sits on the words (<a href="https://github.com/heygen-com/hyperframes/commit/e9abd548d6f84c771233596649472f7b9f262118">e9abd548d6</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9591">#9591</a>).</li>
-<li><strong>Core:</strong> A transition label marks the right clips when two sub-compositions reuse an element id (<a href="https://github.com/heygen-com/hyperframes/commit/39a01408690902d04e353166a3e6972179d85614">39a0140869</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9579">#9579</a>).</li>
-<li><strong>Studio Server:</strong> A preview proxy encode runs at lower priority even when the host learns its process id late (<a href="https://github.com/heygen-com/hyperframes/commit/9566f1ee0222a9ccea80289658a419f6ef385b46">9566f1ee02</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9577">#9577</a>).</li>
-<li><strong>Studio:</strong> A thumbnail waits for a slow preview page as long as the player does, Windows included, instead of giving up first (<a href="https://github.com/heygen-com/hyperframes/commit/b5ae527c14faf45b0156320cdf2add925b779bbe">b5ae527c14</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9576">#9576</a>).</li>
-</ul>
-<h2>Performance</h2>
-<ul>
-<li><strong>Studio:</strong> In a sealed preview, the box around a picked element or group shows sooner (<a href="https://github.com/heygen-com/hyperframes/commit/6dcd8ab36c4cf41eed0276e4a5e4e974c6f8bda8">6dcd8ab36c</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9580">#9580</a>).</li>
-<li><strong>Studio:</strong> A sealed preview loads sooner when its host hands over a page ticket along with the frame token (<a href="https://github.com/heygen-com/hyperframes/commit/c643c1d20dc98847be1bafce060e0d8ce9ff28e5">c643c1d20d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9574">#9574</a>).</li>
-</ul>
-<h2>Internal</h2>
-<ul>
-<li><strong>Studio:</strong> The property panel coverage tests load the panel once before timing (<a href="https://github.com/heygen-com/hyperframes/commit/ac161fb73103bb650f9fe87ee277c4593152b4c2">ac161fb731</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9583">#9583</a>).</li>
-<li><strong>Engine:</strong> Download timeout tests wait for the download itself, not a turn count (<a href="https://github.com/heygen-com/hyperframes/commit/8ffac1efd6e9bf09a175e111b3d4372817703da6">8ffac1efd6</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9573">#9573</a>).</li>
-<li><strong>Studio:</strong> The edit bench sampler reads each preview frame once per sample (<a href="https://github.com/heygen-com/hyperframes/commit/650f9ef05ed86586f76c3e7dfad6c8a388587fac">650f9ef05e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9572">#9572</a>).</li>
-<li><strong>Studio:</strong> Split the Studio test jobs by measured browser test time (<a href="https://github.com/heygen-com/hyperframes/commit/91d9c2db2737b05f605addc0d6595b348bbe6cd1">91d9c2db27</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9569">#9569</a>).</li>
-</ul>
-<h2>Full changelog</h2>
-<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.18...v0.10.19">https://github.com/heygen-com/hyperframes/compare/v0.10.18...v0.10.19</a></p>
-]]></description>
-            <content:encoded><![CDATA[<h1>HyperFrames v0.10.19</h1>
-<p>Released on 2026-12-07.</p>
-<p>Apps can now give their own buttons Studio&#39;s glowing aurora pill with the new <code>AuroraPill</code> export. Sealed previews load sooner and show a picked element&#39;s box sooner, and a transition label marks the right clips when sub-compositions reuse an id. Scripts with many timelines and large components no longer stall the CLI.</p>
-<h2>Features</h2>
-<ul>
-<li><strong>Studio:</strong> The glowing aurora pill is a reusable <code>AuroraPill</code> button exported from <code>@hyperframes/studio/ui</code>, so an app can give its own buttons that look (<a href="https://github.com/heygen-com/hyperframes/commit/7e7798f5079c9dc31210554eaf9605dfad7e163f">7e7798f507</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9590">#9590</a>).</li>
-</ul>
-<h2>Fixes</h2>
-<ul>
-<li><strong>CLI:</strong> <code>hyperframes auto</code> runs the same ffmpeg as the rest of the CLI and opens each project file only as the format it expects (<a href="https://github.com/heygen-com/hyperframes/commit/e0600e1be12d3526bf8aa111629eb0cd913cecd0">e0600e1be1</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9587">#9587</a>).</li>
-<li><strong>CLI:</strong> <code>hyperframes auto</code> takes brand font and logo files only from inside the project, on Windows drives and network paths too (<a href="https://github.com/heygen-com/hyperframes/commit/9779b6465a82715a0f966e91af750fba20744c08">9779b6465a</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9586">#9586</a>).</li>
-<li><strong>CLI:</strong> <code>hyperframes add</code> and Studio&#39;s catalog install read a component&#39;s timeline note in one pass, so a large component installs quickly (<a href="https://github.com/heygen-com/hyperframes/commit/7f22321c6b61470e62affe95c1b7d2b3bea9eb1f">7f22321c6b</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9585">#9585</a>).</li>
-<li><strong>Parsers:</strong> A script that builds many timelines from helpers no longer makes <code>hyperframes keyframes</code> run out of memory (<a href="https://github.com/heygen-com/hyperframes/commit/51050152e0836d4bf882fc2ff8112d2085ca5d0f">51050152e0</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9321">#9321</a>).</li>
-<li><strong>CLI:</strong> <code>hyperframes auto</code>&#39;s later steps start HyperFrames only from an absolute path outside the project, and open only work folders you named (<a href="https://github.com/heygen-com/hyperframes/commit/084fe51d946a48256bc1f8796fbf581487009525">084fe51d94</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9322">#9322</a>).</li>
-<li><strong>Studio:</strong> The aurora pill lines up an icon with its words, and its shine sits on the words (<a href="https://github.com/heygen-com/hyperframes/commit/e9abd548d6f84c771233596649472f7b9f262118">e9abd548d6</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9591">#9591</a>).</li>
-<li><strong>Core:</strong> A transition label marks the right clips when two sub-compositions reuse an element id (<a href="https://github.com/heygen-com/hyperframes/commit/39a01408690902d04e353166a3e6972179d85614">39a0140869</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9579">#9579</a>).</li>
-<li><strong>Studio Server:</strong> A preview proxy encode runs at lower priority even when the host learns its process id late (<a href="https://github.com/heygen-com/hyperframes/commit/9566f1ee0222a9ccea80289658a419f6ef385b46">9566f1ee02</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9577">#9577</a>).</li>
-<li><strong>Studio:</strong> A thumbnail waits for a slow preview page as long as the player does, Windows included, instead of giving up first (<a href="https://github.com/heygen-com/hyperframes/commit/b5ae527c14faf45b0156320cdf2add925b779bbe">b5ae527c14</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9576">#9576</a>).</li>
-</ul>
-<h2>Performance</h2>
-<ul>
-<li><strong>Studio:</strong> In a sealed preview, the box around a picked element or group shows sooner (<a href="https://github.com/heygen-com/hyperframes/commit/6dcd8ab36c4cf41eed0276e4a5e4e974c6f8bda8">6dcd8ab36c</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9580">#9580</a>).</li>
-<li><strong>Studio:</strong> A sealed preview loads sooner when its host hands over a page ticket along with the frame token (<a href="https://github.com/heygen-com/hyperframes/commit/c643c1d20dc98847be1bafce060e0d8ce9ff28e5">c643c1d20d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9574">#9574</a>).</li>
-</ul>
-<h2>Internal</h2>
-<ul>
-<li><strong>Studio:</strong> The property panel coverage tests load the panel once before timing (<a href="https://github.com/heygen-com/hyperframes/commit/ac161fb73103bb650f9fe87ee277c4593152b4c2">ac161fb731</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9583">#9583</a>).</li>
-<li><strong>Engine:</strong> Download timeout tests wait for the download itself, not a turn count (<a href="https://github.com/heygen-com/hyperframes/commit/8ffac1efd6e9bf09a175e111b3d4372817703da6">8ffac1efd6</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9573">#9573</a>).</li>
-<li><strong>Studio:</strong> The edit bench sampler reads each preview frame once per sample (<a href="https://github.com/heygen-com/hyperframes/commit/650f9ef05ed86586f76c3e7dfad6c8a388587fac">650f9ef05e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9572">#9572</a>).</li>
-<li><strong>Studio:</strong> Split the Studio test jobs by measured browser test time (<a href="https://github.com/heygen-com/hyperframes/commit/91d9c2db2737b05f605addc0d6595b348bbe6cd1">91d9c2db27</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9569">#9569</a>).</li>
-</ul>
-<h2>Full changelog</h2>
-<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.18...v0.10.19">https://github.com/heygen-com/hyperframes/compare/v0.10.18...v0.10.19</a></p>
 ]]></content:encoded>
         </item>
     </channel>
