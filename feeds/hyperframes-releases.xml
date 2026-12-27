@@ -4,11 +4,37 @@
         <title>hyperframes Releases</title>
         <link>https://github.com/heygen-com/hyperframes/releases</link>
         <description>GitHub releases for heygen-com/hyperframes</description>
-        <lastBuildDate>Sun, 27 Dec 2026 06:36:30 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 09:31:29 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/wm-zqbx/ai-rss-feeds)</generator>
         <language>en</language>
         <atom:link href="https://raw.githubusercontent.com/wm-zqbx/ai-rss-feeds/main/feeds/hyperframes-releases.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[v0.10.78]]></title>
+            <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.78</link>
+            <guid>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.78</guid>
+            <pubDate>Sun, 27 Dec 2026 09:31:29 GMT</pubDate>
+            <description><![CDATA[<h1>HyperFrames v0.10.78</h1>
+<p>Released on 2026-12-27.</p>
+<p>Distributed renders have a new option that draws the slow parts of a film in larger tiles. Scenes with a camera zoomed into strong glows can finish in about half the time.</p>
+<h2>New option</h2>
+<ul>
+<li><strong>Render:</strong> <code>renderChunk</code> and <code>renderChunkV2</code> accept <code>largeRasterTiles: true</code>. A part of a chunk is then drawn in larger tiles, and so is a whole chunk when it is tried again after its capture stalled. The option is off by default, and renders on your own computer do not use it (<a href="https://github.com/heygen-com/hyperframes/commit/8e8987097b96183d5635bb5c200e2ed1b0e70a0f">8e8987097b</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11064">#11064</a>).</li>
+</ul>
+<h2>Full changelog</h2>
+<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.77...v0.10.78">https://github.com/heygen-com/hyperframes/compare/v0.10.77...v0.10.78</a></p>
+]]></description>
+            <content:encoded><![CDATA[<h1>HyperFrames v0.10.78</h1>
+<p>Released on 2026-12-27.</p>
+<p>Distributed renders have a new option that draws the slow parts of a film in larger tiles. Scenes with a camera zoomed into strong glows can finish in about half the time.</p>
+<h2>New option</h2>
+<ul>
+<li><strong>Render:</strong> <code>renderChunk</code> and <code>renderChunkV2</code> accept <code>largeRasterTiles: true</code>. A part of a chunk is then drawn in larger tiles, and so is a whole chunk when it is tried again after its capture stalled. The option is off by default, and renders on your own computer do not use it (<a href="https://github.com/heygen-com/hyperframes/commit/8e8987097b96183d5635bb5c200e2ed1b0e70a0f">8e8987097b</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11064">#11064</a>).</li>
+</ul>
+<h2>Full changelog</h2>
+<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.77...v0.10.78">https://github.com/heygen-com/hyperframes/compare/v0.10.77...v0.10.78</a></p>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[v0.10.77]]></title>
             <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.77</link>
@@ -4051,84 +4077,6 @@ Cloud renders now accept ZIP uploads up to 2 GiB. Studio previews load fewer vid
 </ul>
 <h2>Full changelog</h2>
 <p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.25...v0.10.26">https://github.com/heygen-com/hyperframes/compare/v0.10.25...v0.10.26</a></p>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[v0.10.25]]></title>
-            <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.25</link>
-            <guid>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.25</guid>
-            <pubDate>Tue, 08 Dec 2026 18:53:21 GMT</pubDate>
-            <description><![CDATA[<h1>HyperFrames v0.10.25</h1>
-<p>Released on 2026-12-08.</p>
-<p><code>hyperframes auto</code> cut-outs now line up with the footage frame for frame. Playlist entries reached through links stay inside the playlist folder, and stalled renders and timed-out page loads say what they were waiting on.</p>
-<h2>Features</h2>
-<ul>
-<li><strong>Player:</strong> A previewtiming event reports how the preview loaded and played (<a href="https://github.com/heygen-com/hyperframes/commit/b9aca3361e18e150f57eb7069c4d59f91d49e436">b9aca3361e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9667">#9667</a>).</li>
-</ul>
-<h2>Fixes</h2>
-<ul>
-<li><strong>Producer:</strong> A stalled render names the startup step each browser is stuck in (<a href="https://github.com/heygen-com/hyperframes/commit/44ea2cb85e5aef984404ef515ac8e98895430f49">44ea2cb85e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9683">#9683</a>).</li>
-<li><strong>Engine:</strong> Keep playlist entries inside the playlist folder after links are followed (<a href="https://github.com/heygen-com/hyperframes/commit/a8c4cb17f2162654fb0544414f7b59bb34b371e0">a8c4cb17f2</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9675">#9675</a>).</li>
-<li><strong>CLI:</strong> Auto&#39;s cut-outs line up with the footage frame for frame (<a href="https://github.com/heygen-com/hyperframes/commit/ca7744fd14c3d2ac246f9ddfa6e3e2c6af0df9ef">ca7744fd14</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9662">#9662</a>).</li>
-<li><strong>Producer:</strong> Reuse a stored object only when S3&#39;s own checksum is its digest (<a href="https://github.com/heygen-com/hyperframes/commit/2da7ec8861266a9007a1616c3d5342c2a9bd3c49">2da7ec8861</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9680">#9680</a>).</li>
-<li><strong>Engine:</strong> A page load that times out names the requests it waited on and the last page event (<a href="https://github.com/heygen-com/hyperframes/commit/c66c3e82474065a4c150fa12be00712320cbc9d3">c66c3e8247</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9685">#9685</a>).</li>
-<li><strong>Distributed:</strong> The Lambda and Cloud Run adapters carry each chunk&#39;s launch mode to assemble (<a href="https://github.com/heygen-com/hyperframes/commit/06ddfa1432984cdbea29dd24d0b8bc5f6887088a">06ddfa1432</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9682">#9682</a>).</li>
-<li><strong>Distributed:</strong> Each chunk reports the mode its browsers launched in, and assemble compares it (<a href="https://github.com/heygen-com/hyperframes/commit/c340be0ef605c5a8728f536a015609d98f4b09bb">c340be0ef6</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9681">#9681</a>).</li>
-<li><strong>Ci:</strong> The flake gate finishes within its job when a PR touches slow render tests (<a href="https://github.com/heygen-com/hyperframes/commit/96ba6924347b0d8c6505f109ee94a1bcbe97d5eb">96ba692434</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9677">#9677</a>).</li>
-<li><strong>Release:</strong> A release can be prepared when the previous one has late commits to list (<a href="https://github.com/heygen-com/hyperframes/commit/bc6640f61d264c01ae9d66c3c7b6cab4a6d6f926">bc6640f61d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9679">#9679</a>).</li>
-<li><strong>Parsers:</strong> A tween a helper builds has one id for reading and editing (<a href="https://github.com/heygen-com/hyperframes/commit/c614db8948375b386a6de14a2a57f6488eb2bc77">c614db8948</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9670">#9670</a>).</li>
-<li><strong>Producer:</strong> A page whose script never returns fails once instead of retrying the stall (<a href="https://github.com/heygen-com/hyperframes/commit/f16534972f507231713dce7f5bd05fa4d97cf02a">f16534972f</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9673">#9673</a>).</li>
-</ul>
-<h2>Performance</h2>
-<ul>
-<li><strong>Studio:</strong> An <audio> on a video file plays its sound-only copy, not the whole video (<a href="https://github.com/heygen-com/hyperframes/commit/679fd0de9d41ae8d9d5def1753b4a635d54912c5">679fd0de9d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9657">#9657</a>).</li>
-</ul>
-<h2>Docs &amp; Examples</h2>
-<ul>
-<li><strong>Changelog:</strong> Weekly digest 2026-11-30-2026-12-07 (<a href="https://github.com/heygen-com/hyperframes/commit/09d6dfa28567871135db8f44ad3acf1f5bb30e2a">09d6dfa285</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9625">#9625</a>).</li>
-</ul>
-<h2>Internal</h2>
-<ul>
-<li><strong>Chrome:</strong> Pin chrome-headless-shell 158.0.8127.107 wherever the repo installs it (<a href="https://github.com/heygen-com/hyperframes/commit/6a327d4d347ff062c87df100e78fe2c8135ea453">6a327d4d34</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9692">#9692</a>).</li>
-</ul>
-<h2>Full changelog</h2>
-<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.24...v0.10.25">https://github.com/heygen-com/hyperframes/compare/v0.10.24...v0.10.25</a></p>
-]]></description>
-            <content:encoded><![CDATA[<h1>HyperFrames v0.10.25</h1>
-<p>Released on 2026-12-08.</p>
-<p><code>hyperframes auto</code> cut-outs now line up with the footage frame for frame. Playlist entries reached through links stay inside the playlist folder, and stalled renders and timed-out page loads say what they were waiting on.</p>
-<h2>Features</h2>
-<ul>
-<li><strong>Player:</strong> A previewtiming event reports how the preview loaded and played (<a href="https://github.com/heygen-com/hyperframes/commit/b9aca3361e18e150f57eb7069c4d59f91d49e436">b9aca3361e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9667">#9667</a>).</li>
-</ul>
-<h2>Fixes</h2>
-<ul>
-<li><strong>Producer:</strong> A stalled render names the startup step each browser is stuck in (<a href="https://github.com/heygen-com/hyperframes/commit/44ea2cb85e5aef984404ef515ac8e98895430f49">44ea2cb85e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9683">#9683</a>).</li>
-<li><strong>Engine:</strong> Keep playlist entries inside the playlist folder after links are followed (<a href="https://github.com/heygen-com/hyperframes/commit/a8c4cb17f2162654fb0544414f7b59bb34b371e0">a8c4cb17f2</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9675">#9675</a>).</li>
-<li><strong>CLI:</strong> Auto&#39;s cut-outs line up with the footage frame for frame (<a href="https://github.com/heygen-com/hyperframes/commit/ca7744fd14c3d2ac246f9ddfa6e3e2c6af0df9ef">ca7744fd14</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9662">#9662</a>).</li>
-<li><strong>Producer:</strong> Reuse a stored object only when S3&#39;s own checksum is its digest (<a href="https://github.com/heygen-com/hyperframes/commit/2da7ec8861266a9007a1616c3d5342c2a9bd3c49">2da7ec8861</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9680">#9680</a>).</li>
-<li><strong>Engine:</strong> A page load that times out names the requests it waited on and the last page event (<a href="https://github.com/heygen-com/hyperframes/commit/c66c3e82474065a4c150fa12be00712320cbc9d3">c66c3e8247</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9685">#9685</a>).</li>
-<li><strong>Distributed:</strong> The Lambda and Cloud Run adapters carry each chunk&#39;s launch mode to assemble (<a href="https://github.com/heygen-com/hyperframes/commit/06ddfa1432984cdbea29dd24d0b8bc5f6887088a">06ddfa1432</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9682">#9682</a>).</li>
-<li><strong>Distributed:</strong> Each chunk reports the mode its browsers launched in, and assemble compares it (<a href="https://github.com/heygen-com/hyperframes/commit/c340be0ef605c5a8728f536a015609d98f4b09bb">c340be0ef6</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9681">#9681</a>).</li>
-<li><strong>Ci:</strong> The flake gate finishes within its job when a PR touches slow render tests (<a href="https://github.com/heygen-com/hyperframes/commit/96ba6924347b0d8c6505f109ee94a1bcbe97d5eb">96ba692434</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9677">#9677</a>).</li>
-<li><strong>Release:</strong> A release can be prepared when the previous one has late commits to list (<a href="https://github.com/heygen-com/hyperframes/commit/bc6640f61d264c01ae9d66c3c7b6cab4a6d6f926">bc6640f61d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9679">#9679</a>).</li>
-<li><strong>Parsers:</strong> A tween a helper builds has one id for reading and editing (<a href="https://github.com/heygen-com/hyperframes/commit/c614db8948375b386a6de14a2a57f6488eb2bc77">c614db8948</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9670">#9670</a>).</li>
-<li><strong>Producer:</strong> A page whose script never returns fails once instead of retrying the stall (<a href="https://github.com/heygen-com/hyperframes/commit/f16534972f507231713dce7f5bd05fa4d97cf02a">f16534972f</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9673">#9673</a>).</li>
-</ul>
-<h2>Performance</h2>
-<ul>
-<li><strong>Studio:</strong> An <audio> on a video file plays its sound-only copy, not the whole video (<a href="https://github.com/heygen-com/hyperframes/commit/679fd0de9d41ae8d9d5def1753b4a635d54912c5">679fd0de9d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9657">#9657</a>).</li>
-</ul>
-<h2>Docs &amp; Examples</h2>
-<ul>
-<li><strong>Changelog:</strong> Weekly digest 2026-11-30-2026-12-07 (<a href="https://github.com/heygen-com/hyperframes/commit/09d6dfa28567871135db8f44ad3acf1f5bb30e2a">09d6dfa285</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9625">#9625</a>).</li>
-</ul>
-<h2>Internal</h2>
-<ul>
-<li><strong>Chrome:</strong> Pin chrome-headless-shell 158.0.8127.107 wherever the repo installs it (<a href="https://github.com/heygen-com/hyperframes/commit/6a327d4d347ff062c87df100e78fe2c8135ea453">6a327d4d34</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9692">#9692</a>).</li>
-</ul>
-<h2>Full changelog</h2>
-<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.24...v0.10.25">https://github.com/heygen-com/hyperframes/compare/v0.10.24...v0.10.25</a></p>
 ]]></content:encoded>
         </item>
     </channel>
