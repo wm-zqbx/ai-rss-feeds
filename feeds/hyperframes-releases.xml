@@ -4,11 +4,93 @@
         <title>hyperframes Releases</title>
         <link>https://github.com/heygen-com/hyperframes/releases</link>
         <description>GitHub releases for heygen-com/hyperframes</description>
-        <lastBuildDate>Sun, 27 Dec 2026 14:51:15 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 11:12:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/wm-zqbx/ai-rss-feeds)</generator>
         <language>en</language>
         <atom:link href="https://raw.githubusercontent.com/wm-zqbx/ai-rss-feeds/main/feeds/hyperframes-releases.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[v0.10.80]]></title>
+            <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.80</link>
+            <guid>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.80</guid>
+            <pubDate>Mon, 28 Dec 2026 11:12:36 GMT</pubDate>
+            <description><![CDATA[<h1>HyperFrames v0.10.80</h1>
+<p>Released on 2026-12-28.</p>
+<p>Two renders started in the same second now get separate default filenames. Studio and the CLI also preserve edits made while a save or media check is in progress.</p>
+<h2>Breaking change for scripts</h2>
+<ul>
+<li>Default render filenames now include a random suffix after the timestamp so simultaneous renders get separate files. If your script predicts the filename, pass <code>--output renders/final.mp4</code> instead. Give concurrent runs distinct paths. For a single background render, read <code>outputPath</code> from <code>--background --json</code>. (<a href="https://github.com/heygen-com/hyperframes/commit/d92ee43a660fdd573ab11afe79436adedaadf991">d92ee43a66</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11159">#11159</a>)</li>
+<li><code>hyperframes diff</code> now writes each moment&#39;s cell, original and yours pictures to <code>worst-cells/</code> in the <code>--out</code> folder. The sheet stays at <code>worst.jpg</code>, and a run with no worst moments removes it. Read the paths from <code>worst[].cell.picture</code> and <code>sheet</code> in the <code>--json</code> result. Pictures left at the top level by earlier versions are not removed or updated. (<a href="https://github.com/heygen-com/hyperframes/commit/24d6e14a12860d9c538c83027d4905c6eaa68d77">24d6e14a12</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11153">#11153</a>)</li>
+</ul>
+<h2>Keeping your work</h2>
+<ul>
+<li>Studio keeps a save made while it adds element IDs to a page. (<a href="https://github.com/heygen-com/hyperframes/commit/b5d1569e2dbf72382b40d146f2bea2321f92dad0">b5d1569e2d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11152">#11152</a>)</li>
+<li>Applying a media treatment keeps edits made while the CLI checks the project. (<a href="https://github.com/heygen-com/hyperframes/commit/e5331e7dd6e87931594e82fdf85aa40c6de62c35">e5331e7dd6</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11157">#11157</a>)</li>
+<li>Keyframe screenshots no longer replace HTML files used by scenes in the project. (<a href="https://github.com/heygen-com/hyperframes/commit/6c8fd90b4477aeeb8d7e1124b2a9428b7141d051">6c8fd90b44</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11154">#11154</a>)</li>
+<li>Capturing a screenshot from a nested project also protects existing HTML pages outside that project. (<a href="https://github.com/heygen-com/hyperframes/commit/5f2d505c7a1337ea49d5453959334118c7a70fcf">5f2d505c7a</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11160">#11160</a>)</li>
+<li>Installing a skill no longer replaces other skills in your other editors. A copy you changed in another editor is kept, with a warning. (<a href="https://github.com/heygen-com/hyperframes/commit/a509e1c6c47487188515291a5e1fdf5b6f8a2d16">a509e1c6c4</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11150">#11150</a>)</li>
+<li><code>hyperframes diff</code> no longer deletes other files in its output folder whose names start with <code>worst-</code>. (<a href="https://github.com/heygen-com/hyperframes/commit/24d6e14a12860d9c538c83027d4905c6eaa68d77">24d6e14a12</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11153">#11153</a>)</li>
+</ul>
+<h2>Rendering</h2>
+<ul>
+<li>On macOS, <code>--gpu</code> renders at standard and high quality now use higher bitrates and can produce larger files. Draft quality and explicit bitrates are unchanged. (<a href="https://github.com/heygen-com/hyperframes/commit/12836880c323f811f98f0c9d58121e44d2b3036d">12836880c3</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9338">#9338</a>)</li>
+<li>Volume and speed curves without a version now use version 1. Previously a missing version could stop the entire export. A speed curve without a version on a muted video, which used to be ignored, now changes its speed. (<a href="https://github.com/heygen-com/hyperframes/commit/8698467e0d883161dbd1e083fbb3ffddb3ac4b9c">8698467e0d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11139">#11139</a>)</li>
+<li>A scene&#39;s unquoted CSS <code>url()</code> with escaped spaces or parentheses now uses the scene&#39;s picture, not a root file with the same name. (<a href="https://github.com/heygen-com/hyperframes/commit/2dad599c033f1cd81ddc63b949c319dfb4dfb7b4">2dad599c03</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11093">#11093</a>)</li>
+<li>Timing logs for images that load late no longer include filenames. (<a href="https://github.com/heygen-com/hyperframes/commit/83a24aea475866f16f938505f8ffb8f4e4f829a3">83a24aea47</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11148">#11148</a>)</li>
+</ul>
+<h2>Documentation and tests</h2>
+<ul>
+<li>The documentation explains when a curve defaults to version 1. (<a href="https://github.com/heygen-com/hyperframes/commit/afa289a529646452fb9b69e71abe132c6bcf5f24">afa289a529</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11141">#11141</a>)</li>
+<li>A new test checks that Studio keeps a save when Windows blocks the first attempt to rename the file. (<a href="https://github.com/heygen-com/hyperframes/commit/c23529366248399aa3afdb03d913b29ec8e9e538">c235293662</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11158">#11158</a>)</li>
+<li>The preload test now runs with 10 and 20 clips instead of 20 and 60. (<a href="https://github.com/heygen-com/hyperframes/commit/c4167f976934083b7245c5c01fce1df52d387021">c4167f9769</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11140">#11140</a>)</li>
+</ul>
+<h2>Known issues</h2>
+<ul>
+<li>If a cut starts in a gap with no sound, the next sound can play early in the export. See <a href="https://github.com/heygen-com/hyperframes/pull/11059">#11059</a>.</li>
+<li>Typing in the Code editor after adding an image to the open file can remove the image. See <a href="https://github.com/heygen-com/hyperframes/pull/11057">#11057</a>.</li>
+</ul>
+<h2>Full changelog</h2>
+<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.79...v0.10.80">https://github.com/heygen-com/hyperframes/compare/v0.10.79...v0.10.80</a></p>
+]]></description>
+            <content:encoded><![CDATA[<h1>HyperFrames v0.10.80</h1>
+<p>Released on 2026-12-28.</p>
+<p>Two renders started in the same second now get separate default filenames. Studio and the CLI also preserve edits made while a save or media check is in progress.</p>
+<h2>Breaking change for scripts</h2>
+<ul>
+<li>Default render filenames now include a random suffix after the timestamp so simultaneous renders get separate files. If your script predicts the filename, pass <code>--output renders/final.mp4</code> instead. Give concurrent runs distinct paths. For a single background render, read <code>outputPath</code> from <code>--background --json</code>. (<a href="https://github.com/heygen-com/hyperframes/commit/d92ee43a660fdd573ab11afe79436adedaadf991">d92ee43a66</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11159">#11159</a>)</li>
+<li><code>hyperframes diff</code> now writes each moment&#39;s cell, original and yours pictures to <code>worst-cells/</code> in the <code>--out</code> folder. The sheet stays at <code>worst.jpg</code>, and a run with no worst moments removes it. Read the paths from <code>worst[].cell.picture</code> and <code>sheet</code> in the <code>--json</code> result. Pictures left at the top level by earlier versions are not removed or updated. (<a href="https://github.com/heygen-com/hyperframes/commit/24d6e14a12860d9c538c83027d4905c6eaa68d77">24d6e14a12</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11153">#11153</a>)</li>
+</ul>
+<h2>Keeping your work</h2>
+<ul>
+<li>Studio keeps a save made while it adds element IDs to a page. (<a href="https://github.com/heygen-com/hyperframes/commit/b5d1569e2dbf72382b40d146f2bea2321f92dad0">b5d1569e2d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11152">#11152</a>)</li>
+<li>Applying a media treatment keeps edits made while the CLI checks the project. (<a href="https://github.com/heygen-com/hyperframes/commit/e5331e7dd6e87931594e82fdf85aa40c6de62c35">e5331e7dd6</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11157">#11157</a>)</li>
+<li>Keyframe screenshots no longer replace HTML files used by scenes in the project. (<a href="https://github.com/heygen-com/hyperframes/commit/6c8fd90b4477aeeb8d7e1124b2a9428b7141d051">6c8fd90b44</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11154">#11154</a>)</li>
+<li>Capturing a screenshot from a nested project also protects existing HTML pages outside that project. (<a href="https://github.com/heygen-com/hyperframes/commit/5f2d505c7a1337ea49d5453959334118c7a70fcf">5f2d505c7a</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11160">#11160</a>)</li>
+<li>Installing a skill no longer replaces other skills in your other editors. A copy you changed in another editor is kept, with a warning. (<a href="https://github.com/heygen-com/hyperframes/commit/a509e1c6c47487188515291a5e1fdf5b6f8a2d16">a509e1c6c4</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11150">#11150</a>)</li>
+<li><code>hyperframes diff</code> no longer deletes other files in its output folder whose names start with <code>worst-</code>. (<a href="https://github.com/heygen-com/hyperframes/commit/24d6e14a12860d9c538c83027d4905c6eaa68d77">24d6e14a12</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11153">#11153</a>)</li>
+</ul>
+<h2>Rendering</h2>
+<ul>
+<li>On macOS, <code>--gpu</code> renders at standard and high quality now use higher bitrates and can produce larger files. Draft quality and explicit bitrates are unchanged. (<a href="https://github.com/heygen-com/hyperframes/commit/12836880c323f811f98f0c9d58121e44d2b3036d">12836880c3</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9338">#9338</a>)</li>
+<li>Volume and speed curves without a version now use version 1. Previously a missing version could stop the entire export. A speed curve without a version on a muted video, which used to be ignored, now changes its speed. (<a href="https://github.com/heygen-com/hyperframes/commit/8698467e0d883161dbd1e083fbb3ffddb3ac4b9c">8698467e0d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11139">#11139</a>)</li>
+<li>A scene&#39;s unquoted CSS <code>url()</code> with escaped spaces or parentheses now uses the scene&#39;s picture, not a root file with the same name. (<a href="https://github.com/heygen-com/hyperframes/commit/2dad599c033f1cd81ddc63b949c319dfb4dfb7b4">2dad599c03</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11093">#11093</a>)</li>
+<li>Timing logs for images that load late no longer include filenames. (<a href="https://github.com/heygen-com/hyperframes/commit/83a24aea475866f16f938505f8ffb8f4e4f829a3">83a24aea47</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11148">#11148</a>)</li>
+</ul>
+<h2>Documentation and tests</h2>
+<ul>
+<li>The documentation explains when a curve defaults to version 1. (<a href="https://github.com/heygen-com/hyperframes/commit/afa289a529646452fb9b69e71abe132c6bcf5f24">afa289a529</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11141">#11141</a>)</li>
+<li>A new test checks that Studio keeps a save when Windows blocks the first attempt to rename the file. (<a href="https://github.com/heygen-com/hyperframes/commit/c23529366248399aa3afdb03d913b29ec8e9e538">c235293662</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11158">#11158</a>)</li>
+<li>The preload test now runs with 10 and 20 clips instead of 20 and 60. (<a href="https://github.com/heygen-com/hyperframes/commit/c4167f976934083b7245c5c01fce1df52d387021">c4167f9769</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11140">#11140</a>)</li>
+</ul>
+<h2>Known issues</h2>
+<ul>
+<li>If a cut starts in a gap with no sound, the next sound can play early in the export. See <a href="https://github.com/heygen-com/hyperframes/pull/11059">#11059</a>.</li>
+<li>Typing in the Code editor after adding an image to the open file can remove the image. See <a href="https://github.com/heygen-com/hyperframes/pull/11057">#11057</a>.</li>
+</ul>
+<h2>Full changelog</h2>
+<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.79...v0.10.80">https://github.com/heygen-com/hyperframes/compare/v0.10.79...v0.10.80</a></p>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[v0.10.79]]></title>
             <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.79</link>
@@ -4055,68 +4137,6 @@ Cloud renders now accept ZIP uploads up to 2 GiB. Studio previews load fewer vid
 </ul>
 <h2>Full changelog</h2>
 <p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.27...v0.10.28">https://github.com/heygen-com/hyperframes/compare/v0.10.27...v0.10.28</a></p>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[v0.10.27]]></title>
-            <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.27</link>
-            <guid>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.27</guid>
-            <pubDate>Wed, 09 Dec 2026 09:42:55 GMT</pubDate>
-            <description><![CDATA[<h1>HyperFrames v0.10.27</h1>
-<p>Released on 2026-12-09.</p>
-<p>Audio reads wait up to a minute for a fresh upload, so stems no longer fail right after it lands. HDR renders keep the transparency of videos with alpha.</p>
-<h2>Fixes</h2>
-<ul>
-<li><strong>CLI:</strong> Stems wait for a just-uploaded asset instead of failing with asset_not_found (<a href="https://github.com/heygen-com/hyperframes/commit/f2aa3c60e2860f37228a0c7b0405189e52304f60">f2aa3c60e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9739">#9739</a>).</li>
-<li><strong>Producer:</strong> A resumed forced-drawElement retry keeps its checkpoints until its mode is known (<a href="https://github.com/heygen-com/hyperframes/commit/009733315ae3367df643bbba9c104a38ccc5701f">009733315</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9737">#9737</a>).</li>
-<li><strong>Producer:</strong> An HDR render keeps the transparency of an HDR video with alpha (<a href="https://github.com/heygen-com/hyperframes/commit/834897edaf66de995f76592311a64906f6949c37">834897eda</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9736">#9736</a>).</li>
-<li><strong>Engine:</strong> Transparent video keeps its alpha when an HDR render converts its colours (<a href="https://github.com/heygen-com/hyperframes/commit/7efabbc6814bb9430856e8416f381e0f6f721216">7efabbc68</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9734">#9734</a>).</li>
-<li><strong>Cloudrun:</strong> Uploads go only to a bucket of the deployed project (<a href="https://github.com/heygen-com/hyperframes/commit/7129d4f732eaee178afeb72e4a0fb6e3c485e144">7129d4f73</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9740">#9740</a>).</li>
-<li><strong>CLI:</strong> Save captured animations as plain keyframe data with embedded assets only (<a href="https://github.com/heygen-com/hyperframes/commit/26ae24b1bcc29c282bf22db73d5b780fa0e3246b">26ae24b1b</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9738">#9738</a>).</li>
-<li><strong>CLI:</strong> Auto keeps font names, row ids and a recorded library inside their folders (<a href="https://github.com/heygen-com/hyperframes/commit/954ecd9fe02a9df82f31f3c4926cb06219e568c0">954ecd9fe</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9632">#9632</a>).</li>
-</ul>
-<h2>Performance</h2>
-<ul>
-<li><strong>Studio Server:</strong> Reading a project file no longer blocks the server&#39;s thread (<a href="https://github.com/heygen-com/hyperframes/commit/12561e7222093ecf0bb7f062a8c6389c730baa5d">12561e722</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9732">#9732</a>).</li>
-</ul>
-<h2>Internal</h2>
-<ul>
-<li><strong>Windows:</strong> A failing test prints the runner&#39;s busiest processes before it (<a href="https://github.com/heygen-com/hyperframes/commit/07f20e621ccdeda250444d04ecf5a6e891cf8952">07f20e621</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9731">#9731</a>).</li>
-</ul>
-<h2>Full changelog</h2>
-<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.26...v0.10.27">https://github.com/heygen-com/hyperframes/compare/v0.10.26...v0.10.27</a></p>
-<h2>Also in this release</h2>
-<ul>
-<li><strong>CLI:</strong> Auto saves the page its edit check read (<a href="https://github.com/heygen-com/hyperframes/commit/2e587b31ac3fc319bec4e7cbd5a47d1d9a3ac574">2e587b31ac</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9742">#9742</a>).</li>
-</ul>
-]]></description>
-            <content:encoded><![CDATA[<h1>HyperFrames v0.10.27</h1>
-<p>Released on 2026-12-09.</p>
-<p>Audio reads wait up to a minute for a fresh upload, so stems no longer fail right after it lands. HDR renders keep the transparency of videos with alpha.</p>
-<h2>Fixes</h2>
-<ul>
-<li><strong>CLI:</strong> Stems wait for a just-uploaded asset instead of failing with asset_not_found (<a href="https://github.com/heygen-com/hyperframes/commit/f2aa3c60e2860f37228a0c7b0405189e52304f60">f2aa3c60e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9739">#9739</a>).</li>
-<li><strong>Producer:</strong> A resumed forced-drawElement retry keeps its checkpoints until its mode is known (<a href="https://github.com/heygen-com/hyperframes/commit/009733315ae3367df643bbba9c104a38ccc5701f">009733315</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9737">#9737</a>).</li>
-<li><strong>Producer:</strong> An HDR render keeps the transparency of an HDR video with alpha (<a href="https://github.com/heygen-com/hyperframes/commit/834897edaf66de995f76592311a64906f6949c37">834897eda</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9736">#9736</a>).</li>
-<li><strong>Engine:</strong> Transparent video keeps its alpha when an HDR render converts its colours (<a href="https://github.com/heygen-com/hyperframes/commit/7efabbc6814bb9430856e8416f381e0f6f721216">7efabbc68</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9734">#9734</a>).</li>
-<li><strong>Cloudrun:</strong> Uploads go only to a bucket of the deployed project (<a href="https://github.com/heygen-com/hyperframes/commit/7129d4f732eaee178afeb72e4a0fb6e3c485e144">7129d4f73</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9740">#9740</a>).</li>
-<li><strong>CLI:</strong> Save captured animations as plain keyframe data with embedded assets only (<a href="https://github.com/heygen-com/hyperframes/commit/26ae24b1bcc29c282bf22db73d5b780fa0e3246b">26ae24b1b</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9738">#9738</a>).</li>
-<li><strong>CLI:</strong> Auto keeps font names, row ids and a recorded library inside their folders (<a href="https://github.com/heygen-com/hyperframes/commit/954ecd9fe02a9df82f31f3c4926cb06219e568c0">954ecd9fe</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9632">#9632</a>).</li>
-</ul>
-<h2>Performance</h2>
-<ul>
-<li><strong>Studio Server:</strong> Reading a project file no longer blocks the server&#39;s thread (<a href="https://github.com/heygen-com/hyperframes/commit/12561e7222093ecf0bb7f062a8c6389c730baa5d">12561e722</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9732">#9732</a>).</li>
-</ul>
-<h2>Internal</h2>
-<ul>
-<li><strong>Windows:</strong> A failing test prints the runner&#39;s busiest processes before it (<a href="https://github.com/heygen-com/hyperframes/commit/07f20e621ccdeda250444d04ecf5a6e891cf8952">07f20e621</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9731">#9731</a>).</li>
-</ul>
-<h2>Full changelog</h2>
-<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.26...v0.10.27">https://github.com/heygen-com/hyperframes/compare/v0.10.26...v0.10.27</a></p>
-<h2>Also in this release</h2>
-<ul>
-<li><strong>CLI:</strong> Auto saves the page its edit check read (<a href="https://github.com/heygen-com/hyperframes/commit/2e587b31ac3fc319bec4e7cbd5a47d1d9a3ac574">2e587b31ac</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9742">#9742</a>).</li>
-</ul>
 ]]></content:encoded>
         </item>
     </channel>
