@@ -4,11 +4,107 @@
         <title>hyperframes Releases</title>
         <link>https://github.com/heygen-com/hyperframes/releases</link>
         <description>GitHub releases for heygen-com/hyperframes</description>
-        <lastBuildDate>Mon, 28 Dec 2026 11:12:36 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 01:59:50 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/wm-zqbx/ai-rss-feeds)</generator>
         <language>en</language>
         <atom:link href="https://raw.githubusercontent.com/wm-zqbx/ai-rss-feeds/main/feeds/hyperframes-releases.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[v0.10.81]]></title>
+            <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.81</link>
+            <guid>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.81</guid>
+            <pubDate>Tue, 29 Dec 2026 01:59:50 GMT</pubDate>
+            <description><![CDATA[<h1>HyperFrames v0.10.81</h1>
+<p>Released on 2026-12-29.</p>
+<p>Studio keeps newly added pictures when you type in Code. PNG and HLS exports now keep files whose names fall outside the export’s naming patterns.</p>
+<h2>Studio</h2>
+<ul>
+<li>If you add a picture with Code open, your next keystroke no longer removes it. Retrying a failed save keeps the picture too. (<a href="https://github.com/heygen-com/hyperframes/commit/41622fbc241384e547c81f9386d8616115a32138">41622fbc24</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11057">#11057</a>)</li>
+<li>When you reopen a project after an interrupted Undo, Studio keeps any newer file saved under the same name. (<a href="https://github.com/heygen-com/hyperframes/commit/11a0859323e875622f03af2b214cf1be46cd0fe4">11a0859323</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11156">#11156</a>)</li>
+<li>If two copies of a text layer share a key, deleting one leaves the other in the preview and the saved page. (<a href="https://github.com/heygen-com/hyperframes/commit/e5b7454d8ee770dbbea7713f0cca3d83c0090578">e5b7454d8e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11168">#11168</a>)</li>
+<li>Editing a point on a title&#39;s second motion path leaves the first path intact. (<a href="https://github.com/heygen-com/hyperframes/commit/2b3900b6a78bb5caf6d453f09dc86d61787a7a6c">2b3900b6a7</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11173">#11173</a>)</li>
+<li>When two movements overlap on the same row, Remove Position keyframe deletes the diamond at the playhead. (<a href="https://github.com/heygen-com/hyperframes/commit/7f33c0d5a47eb9f2ed80a228219aa89d7cfda632">7f33c0d5a4</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11169">#11169</a>)</li>
+<li>When two keyframes sit close together, Studio removes the nearer one. A tie goes to the earlier keyframe. (<a href="https://github.com/heygen-com/hyperframes/commit/e43d304b30015eb90f8b3044e0a782c8281de918">e43d304b30</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11172">#11172</a>)</li>
+<li>Duck under voice keeps volume edits you save while Studio measures the voice. (<a href="https://github.com/heygen-com/hyperframes/commit/5470ec2fec2df8cef3a4765854aa8b3730b1d50e">5470ec2fec</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11182">#11182</a>)</li>
+<li>Stretching a full volume lane keeps both the point you moved and the last point when you reopen the project. (<a href="https://github.com/heygen-com/hyperframes/commit/04ca710dd333e2767d151a506c5d306e30af835e">04ca710dd3</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11180">#11180</a>)</li>
+<li>At 512 points, you can still move volume points. Double-clicking an empty spot leaves the mix unchanged. (<a href="https://github.com/heygen-com/hyperframes/commit/2f62e8a672dc9cd7ec2642c46ac50206862dc4d1">2f62e8a672</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11183">#11183</a>)</li>
+<li>On Windows, you can reopen project history or update editor skills after an interrupted lock update. (<a href="https://github.com/heygen-com/hyperframes/commit/34f5b3683dd846317ef1890d4017c371efd27dec">34f5b3683d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11171">#11171</a>)</li>
+</ul>
+<h2>Exports and media</h2>
+<ul>
+<li>PNG sequence and HLS exports use filenames to decide what to replace or remove. Keep files with names like <code>frame_000001.png</code> or <code>video_00099.ts</code> in a separate folder. (<a href="https://github.com/heygen-com/hyperframes/commit/a98f376329a761c68be94dba7e59e539e32604e6">a98f376329</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11162">#11162</a>)</li>
+<li>If a folder export stops halfway through replacing a link, the backup keeps the original link. (<a href="https://github.com/heygen-com/hyperframes/commit/c20e0d25928a620a4070e5eab049b2b44d90a2e0">c20e0d2592</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11170">#11170</a>)</li>
+<li>Undoing a media treatment preserves edits you made before applying it, even if the preview had yet to record them. (<a href="https://github.com/heygen-com/hyperframes/commit/7d0958b25f414795c92cdc7859825533b7530385">7d0958b25f</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11163">#11163</a>)</li>
+<li>If an import fails, the error tells you where to find the finished recording, image or video. (<a href="https://github.com/heygen-com/hyperframes/commit/a8be74670aaf56964653259d788e91106fa58f8a">a8be74670a</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11186">#11186</a>)</li>
+<li>Finished downloads and color presets survive even if a temporary file is still in use. (<a href="https://github.com/heygen-com/hyperframes/commit/1534b242dbb62075e0b7e5c0a03e8c6ecceb045c">1534b242db</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11178">#11178</a>)</li>
+</ul>
+<h2>Capture, fonts and command line</h2>
+<ul>
+<li><code>hyperframes keyframes</code> now refuses <code>.html</code> and <code>.htm</code> screenshot names before capture, even for new files. Use <code>--shot out.png</code> instead. (<a href="https://github.com/heygen-com/hyperframes/commit/ed695d9a17c10322b2d5ce8592150fd56d5c5ea7">ed695d9a17</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11164">#11164</a>)</li>
+<li>Saved website captures keep styles the browser loaded even if a second download fails. (<a href="https://github.com/heygen-com/hyperframes/commit/152b2a024385f3eef92753f09e2b398dd3bb9ce8">152b2a0243</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11181">#11181</a>)</li>
+<li>Commenting out a font rule no longer stops HyperFrames from embedding the bundled font. (<a href="https://github.com/heygen-com/hyperframes/commit/e3234d152f73953a1b285dc2ac931201b53ca0e0">e3234d152f</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11187">#11187</a>)</li>
+<li>If a font server returns an HTML error page, HyperFrames leaves it out of the cache and the rendered page. (<a href="https://github.com/heygen-com/hyperframes/commit/15f14933108dae49dc7bb3985a9189cd938aee26">15f1493310</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11189">#11189</a>)</li>
+<li><code>hyperframes lint</code> checks large pages faster by reading the same HTML fewer times. (<a href="https://github.com/heygen-com/hyperframes/commit/ece19e31e454f217e14bdaf92db9787de39317f3">ece19e31e4</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11177">#11177</a>)</li>
+<li>On Windows, you can update an unmodified skill copy even if the installer failed to record the last update. (<a href="https://github.com/heygen-com/hyperframes/commit/72aed91a5550e579b3e3945540b0b1067c7adc86">72aed91a55</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11161">#11161</a>)</li>
+</ul>
+<h2>Documentation and tests</h2>
+<ul>
+<li>The weekly update for December 21 covers releases 0.10.60 through 0.10.80. (<a href="https://github.com/heygen-com/hyperframes/commit/f02db1338e9a4c9ead4dd6132cd2658b6555841c">f02db1338e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11192">#11192</a>)</li>
+<li>The parser tests now check all 213 registry blocks for missing content. (<a href="https://github.com/heygen-com/hyperframes/commit/b5a0958a6f5a6fff0594f58a119b04ed3ff1d0e2">b5a0958a6f</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11049">#11049</a>)</li>
+<li>Two tests check that Undo catches edits even when a file’s timestamp stays the same. (<a href="https://github.com/heygen-com/hyperframes/commit/bc34fac80cbb10a0ba00eadd008220af6259781e">bc34fac80c</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11086">#11086</a>)</li>
+<li>The check for flaky tests now fails if Vitest cannot list the changed tests. (<a href="https://github.com/heygen-com/hyperframes/commit/9dffd39ebec373fdae072a4d35d2d2e0f387ead7">9dffd39ebe</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11089">#11089</a>)</li>
+<li>Capture, share and render tests now run independently of their order and the shell’s render settings. (<a href="https://github.com/heygen-com/hyperframes/commit/9dad161125faf32e480022137375187ed2bfad42">9dad161125</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11149">#11149</a>)</li>
+<li>The moving label test uses a shorter clip so it can finish on slower Windows runners. (<a href="https://github.com/heygen-com/hyperframes/commit/408b524f927909a41027c9098afecc178d7b081d">408b524f92</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11115">#11115</a>)</li>
+</ul>
+<h2>Full changelog</h2>
+<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.80...v0.10.81">https://github.com/heygen-com/hyperframes/compare/v0.10.80...v0.10.81</a></p>
+]]></description>
+            <content:encoded><![CDATA[<h1>HyperFrames v0.10.81</h1>
+<p>Released on 2026-12-29.</p>
+<p>Studio keeps newly added pictures when you type in Code. PNG and HLS exports now keep files whose names fall outside the export’s naming patterns.</p>
+<h2>Studio</h2>
+<ul>
+<li>If you add a picture with Code open, your next keystroke no longer removes it. Retrying a failed save keeps the picture too. (<a href="https://github.com/heygen-com/hyperframes/commit/41622fbc241384e547c81f9386d8616115a32138">41622fbc24</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11057">#11057</a>)</li>
+<li>When you reopen a project after an interrupted Undo, Studio keeps any newer file saved under the same name. (<a href="https://github.com/heygen-com/hyperframes/commit/11a0859323e875622f03af2b214cf1be46cd0fe4">11a0859323</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11156">#11156</a>)</li>
+<li>If two copies of a text layer share a key, deleting one leaves the other in the preview and the saved page. (<a href="https://github.com/heygen-com/hyperframes/commit/e5b7454d8ee770dbbea7713f0cca3d83c0090578">e5b7454d8e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11168">#11168</a>)</li>
+<li>Editing a point on a title&#39;s second motion path leaves the first path intact. (<a href="https://github.com/heygen-com/hyperframes/commit/2b3900b6a78bb5caf6d453f09dc86d61787a7a6c">2b3900b6a7</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11173">#11173</a>)</li>
+<li>When two movements overlap on the same row, Remove Position keyframe deletes the diamond at the playhead. (<a href="https://github.com/heygen-com/hyperframes/commit/7f33c0d5a47eb9f2ed80a228219aa89d7cfda632">7f33c0d5a4</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11169">#11169</a>)</li>
+<li>When two keyframes sit close together, Studio removes the nearer one. A tie goes to the earlier keyframe. (<a href="https://github.com/heygen-com/hyperframes/commit/e43d304b30015eb90f8b3044e0a782c8281de918">e43d304b30</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11172">#11172</a>)</li>
+<li>Duck under voice keeps volume edits you save while Studio measures the voice. (<a href="https://github.com/heygen-com/hyperframes/commit/5470ec2fec2df8cef3a4765854aa8b3730b1d50e">5470ec2fec</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11182">#11182</a>)</li>
+<li>Stretching a full volume lane keeps both the point you moved and the last point when you reopen the project. (<a href="https://github.com/heygen-com/hyperframes/commit/04ca710dd333e2767d151a506c5d306e30af835e">04ca710dd3</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11180">#11180</a>)</li>
+<li>At 512 points, you can still move volume points. Double-clicking an empty spot leaves the mix unchanged. (<a href="https://github.com/heygen-com/hyperframes/commit/2f62e8a672dc9cd7ec2642c46ac50206862dc4d1">2f62e8a672</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11183">#11183</a>)</li>
+<li>On Windows, you can reopen project history or update editor skills after an interrupted lock update. (<a href="https://github.com/heygen-com/hyperframes/commit/34f5b3683dd846317ef1890d4017c371efd27dec">34f5b3683d</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11171">#11171</a>)</li>
+</ul>
+<h2>Exports and media</h2>
+<ul>
+<li>PNG sequence and HLS exports use filenames to decide what to replace or remove. Keep files with names like <code>frame_000001.png</code> or <code>video_00099.ts</code> in a separate folder. (<a href="https://github.com/heygen-com/hyperframes/commit/a98f376329a761c68be94dba7e59e539e32604e6">a98f376329</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11162">#11162</a>)</li>
+<li>If a folder export stops halfway through replacing a link, the backup keeps the original link. (<a href="https://github.com/heygen-com/hyperframes/commit/c20e0d25928a620a4070e5eab049b2b44d90a2e0">c20e0d2592</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11170">#11170</a>)</li>
+<li>Undoing a media treatment preserves edits you made before applying it, even if the preview had yet to record them. (<a href="https://github.com/heygen-com/hyperframes/commit/7d0958b25f414795c92cdc7859825533b7530385">7d0958b25f</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11163">#11163</a>)</li>
+<li>If an import fails, the error tells you where to find the finished recording, image or video. (<a href="https://github.com/heygen-com/hyperframes/commit/a8be74670aaf56964653259d788e91106fa58f8a">a8be74670a</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11186">#11186</a>)</li>
+<li>Finished downloads and color presets survive even if a temporary file is still in use. (<a href="https://github.com/heygen-com/hyperframes/commit/1534b242dbb62075e0b7e5c0a03e8c6ecceb045c">1534b242db</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11178">#11178</a>)</li>
+</ul>
+<h2>Capture, fonts and command line</h2>
+<ul>
+<li><code>hyperframes keyframes</code> now refuses <code>.html</code> and <code>.htm</code> screenshot names before capture, even for new files. Use <code>--shot out.png</code> instead. (<a href="https://github.com/heygen-com/hyperframes/commit/ed695d9a17c10322b2d5ce8592150fd56d5c5ea7">ed695d9a17</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11164">#11164</a>)</li>
+<li>Saved website captures keep styles the browser loaded even if a second download fails. (<a href="https://github.com/heygen-com/hyperframes/commit/152b2a024385f3eef92753f09e2b398dd3bb9ce8">152b2a0243</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11181">#11181</a>)</li>
+<li>Commenting out a font rule no longer stops HyperFrames from embedding the bundled font. (<a href="https://github.com/heygen-com/hyperframes/commit/e3234d152f73953a1b285dc2ac931201b53ca0e0">e3234d152f</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11187">#11187</a>)</li>
+<li>If a font server returns an HTML error page, HyperFrames leaves it out of the cache and the rendered page. (<a href="https://github.com/heygen-com/hyperframes/commit/15f14933108dae49dc7bb3985a9189cd938aee26">15f1493310</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11189">#11189</a>)</li>
+<li><code>hyperframes lint</code> checks large pages faster by reading the same HTML fewer times. (<a href="https://github.com/heygen-com/hyperframes/commit/ece19e31e454f217e14bdaf92db9787de39317f3">ece19e31e4</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11177">#11177</a>)</li>
+<li>On Windows, you can update an unmodified skill copy even if the installer failed to record the last update. (<a href="https://github.com/heygen-com/hyperframes/commit/72aed91a5550e579b3e3945540b0b1067c7adc86">72aed91a55</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11161">#11161</a>)</li>
+</ul>
+<h2>Documentation and tests</h2>
+<ul>
+<li>The weekly update for December 21 covers releases 0.10.60 through 0.10.80. (<a href="https://github.com/heygen-com/hyperframes/commit/f02db1338e9a4c9ead4dd6132cd2658b6555841c">f02db1338e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11192">#11192</a>)</li>
+<li>The parser tests now check all 213 registry blocks for missing content. (<a href="https://github.com/heygen-com/hyperframes/commit/b5a0958a6f5a6fff0594f58a119b04ed3ff1d0e2">b5a0958a6f</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11049">#11049</a>)</li>
+<li>Two tests check that Undo catches edits even when a file’s timestamp stays the same. (<a href="https://github.com/heygen-com/hyperframes/commit/bc34fac80cbb10a0ba00eadd008220af6259781e">bc34fac80c</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11086">#11086</a>)</li>
+<li>The check for flaky tests now fails if Vitest cannot list the changed tests. (<a href="https://github.com/heygen-com/hyperframes/commit/9dffd39ebec373fdae072a4d35d2d2e0f387ead7">9dffd39ebe</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11089">#11089</a>)</li>
+<li>Capture, share and render tests now run independently of their order and the shell’s render settings. (<a href="https://github.com/heygen-com/hyperframes/commit/9dad161125faf32e480022137375187ed2bfad42">9dad161125</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11149">#11149</a>)</li>
+<li>The moving label test uses a shorter clip so it can finish on slower Windows runners. (<a href="https://github.com/heygen-com/hyperframes/commit/408b524f927909a41027c9098afecc178d7b081d">408b524f92</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11115">#11115</a>)</li>
+</ul>
+<h2>Full changelog</h2>
+<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.80...v0.10.81">https://github.com/heygen-com/hyperframes/compare/v0.10.80...v0.10.81</a></p>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[v0.10.80]]></title>
             <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.80</link>
@@ -4103,40 +4199,6 @@ Cloud renders now accept ZIP uploads up to 2 GiB. Studio previews load fewer vid
 <li><strong>Codegen:</strong> Resync cloud client from EF 26d0f20a (<a href="https://github.com/heygen-com/hyperframes/commit/167c26130624cd7d88f13d09caed60cd6955dfba">167c261306</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9713">#9713</a>).</li>
 <li><strong>Producer:</strong> Cover the other pages that report a passed composition setup (<a href="https://github.com/heygen-com/hyperframes/commit/118ede47cfa79035361435758086ff4728ddd1d7">118ede47cf</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9773">#9773</a>).</li>
 </ul>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[v0.10.28]]></title>
-            <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.28</link>
-            <guid>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.28</guid>
-            <pubDate>Wed, 09 Dec 2026 12:07:25 GMT</pubDate>
-            <description><![CDATA[<h1>HyperFrames v0.10.28</h1>
-<p>Released on 2026-12-09.</p>
-<p>Timeline edits in a sealed preview find their clip even when the page copy never arrives. Blurred grows and turns render at the right size, and a reload no longer waits on a hidden preview.</p>
-<h2>Fixes</h2>
-<ul>
-<li><strong>Producer:</strong> A failed probe&#39;s stack reaches the debug log (<a href="https://github.com/heygen-com/hyperframes/commit/fa007f68b9287a02c43dc31e4d5cfd3c43b97023">fa007f68b9</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9750">#9750</a>).</li>
-<li><strong>Studio:</strong> A sealed preview&#39;s timeline edits find their clip when the page copy does not come (<a href="https://github.com/heygen-com/hyperframes/commit/08b30730da086eba9a26a07c2e5c64dad2fd9708">08b30730da</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9749">#9749</a>).</li>
-<li><strong>Core:</strong> Blurred grow or turn renders draw copies sized to the path (<a href="https://github.com/heygen-com/hyperframes/commit/deb5eebb509185b0d634a9b3af4ebb41cdc32377">deb5eebb50</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9746">#9746</a>).</li>
-<li><strong>Studio:</strong> A reload stops spending its wait while the preview&#39;s stage is hidden (<a href="https://github.com/heygen-com/hyperframes/commit/d0633f8fdbfb9d13df2437b2a1691f400a805aba">d0633f8fdb</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9741">#9741</a>).</li>
-<li><strong>CLI:</strong> Auto&#39;s edit check reads scripts and values as the page runs them (<a href="https://github.com/heygen-com/hyperframes/commit/70c3e362a99c6559b82742b8c0adc2c5f671228b">70c3e362a9</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9743">#9743</a>).</li>
-</ul>
-<h2>Full changelog</h2>
-<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.27...v0.10.28">https://github.com/heygen-com/hyperframes/compare/v0.10.27...v0.10.28</a></p>
-]]></description>
-            <content:encoded><![CDATA[<h1>HyperFrames v0.10.28</h1>
-<p>Released on 2026-12-09.</p>
-<p>Timeline edits in a sealed preview find their clip even when the page copy never arrives. Blurred grows and turns render at the right size, and a reload no longer waits on a hidden preview.</p>
-<h2>Fixes</h2>
-<ul>
-<li><strong>Producer:</strong> A failed probe&#39;s stack reaches the debug log (<a href="https://github.com/heygen-com/hyperframes/commit/fa007f68b9287a02c43dc31e4d5cfd3c43b97023">fa007f68b9</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9750">#9750</a>).</li>
-<li><strong>Studio:</strong> A sealed preview&#39;s timeline edits find their clip when the page copy does not come (<a href="https://github.com/heygen-com/hyperframes/commit/08b30730da086eba9a26a07c2e5c64dad2fd9708">08b30730da</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9749">#9749</a>).</li>
-<li><strong>Core:</strong> Blurred grow or turn renders draw copies sized to the path (<a href="https://github.com/heygen-com/hyperframes/commit/deb5eebb509185b0d634a9b3af4ebb41cdc32377">deb5eebb50</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9746">#9746</a>).</li>
-<li><strong>Studio:</strong> A reload stops spending its wait while the preview&#39;s stage is hidden (<a href="https://github.com/heygen-com/hyperframes/commit/d0633f8fdbfb9d13df2437b2a1691f400a805aba">d0633f8fdb</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9741">#9741</a>).</li>
-<li><strong>CLI:</strong> Auto&#39;s edit check reads scripts and values as the page runs them (<a href="https://github.com/heygen-com/hyperframes/commit/70c3e362a99c6559b82742b8c0adc2c5f671228b">70c3e362a9</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9743">#9743</a>).</li>
-</ul>
-<h2>Full changelog</h2>
-<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.27...v0.10.28">https://github.com/heygen-com/hyperframes/compare/v0.10.27...v0.10.28</a></p>
 ]]></content:encoded>
         </item>
     </channel>
