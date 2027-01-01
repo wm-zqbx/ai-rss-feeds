@@ -4,11 +4,63 @@
         <title>hyperframes Releases</title>
         <link>https://github.com/heygen-com/hyperframes/releases</link>
         <description>GitHub releases for heygen-com/hyperframes</description>
-        <lastBuildDate>Thu, 31 Dec 2026 02:11:55 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 20:31:49 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/wm-zqbx/ai-rss-feeds)</generator>
         <language>en</language>
         <atom:link href="https://raw.githubusercontent.com/wm-zqbx/ai-rss-feeds/main/feeds/hyperframes-releases.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[v0.10.85]]></title>
+            <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.85</link>
+            <guid>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.85</guid>
+            <pubDate>Thu, 31 Dec 2026 20:31:49 GMT</pubDate>
+            <description><![CDATA[<h1>HyperFrames v0.10.85</h1>
+<p>Released on 2026-12-31.</p>
+<p>On Windows, preview no longer misses saves when many files change at once. Installing every skill no longer copies the docs folder.</p>
+<h2>Preview</h2>
+<ul>
+<li>On Windows, preview no longer misses saves when many files change at once. Before, an open tab could keep showing the old version. (<a href="https://github.com/heygen-com/hyperframes/commit/55c9292a833dfe36bfc8c906b252c5450185b479">55c9292a83</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11329">#11329</a>)</li>
+<li>On Windows, preview also notices files saved, deleted or renamed while it is starting up. This gap was found by reading the code and simulating it, and was not measured on Windows. (<a href="https://github.com/heygen-com/hyperframes/commit/e988adeedce2405a4b464cc926f246ccdea631b6">e988adeedc</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11332">#11332</a>)</li>
+</ul>
+<h2>Skills</h2>
+<ul>
+<li>Installing every skill with <code>npx skills add</code> copies about 5 MB instead of about 140 MB. The docs folder no longer comes along. (<a href="https://github.com/heygen-com/hyperframes/commit/f510304a888d27b398961cc56b4cbf02e3c05255">f510304a88</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11327">#11327</a>)</li>
+</ul>
+<h2>Docs and catalog</h2>
+<ul>
+<li>Catalog pages that only have a recorded clip show their clip, install command and code again. (<a href="https://github.com/heygen-com/hyperframes/commit/94bbc8d97f8870dcab361821a6e9a3b9d60bc3be">94bbc8d97f</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11313">#11313</a>)</li>
+<li>Copy-paste examples in the catalog keep apostrophes in their default values. (<a href="https://github.com/heygen-com/hyperframes/commit/87c38af42a5fd093db01f893347548504372e987">87c38af42a</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11317">#11317</a>)</li>
+<li>The Chat Thread default messages show a plain apostrophe. (<a href="https://github.com/heygen-com/hyperframes/commit/fac922613eaec94df92d3f48b697bea54fc1c4c5">fac922613e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11312">#11312</a>)</li>
+<li>The determinism page says which frames can still differ between renders. (<a href="https://github.com/heygen-com/hyperframes/commit/28237ed7e82f60b412720f2ec8e76fe97b20c9ff">28237ed7e8</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11311">#11311</a>)</li>
+<li>The generated catalog pages are up to date with the registry. (<a href="https://github.com/heygen-com/hyperframes/commit/b091a57706427a78f4cd726f586db7e374536c82">b091a57706</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11316">#11316</a>)</li>
+</ul>
+<h2>Full changelog</h2>
+<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.84...v0.10.85">https://github.com/heygen-com/hyperframes/compare/v0.10.84...v0.10.85</a></p>
+]]></description>
+            <content:encoded><![CDATA[<h1>HyperFrames v0.10.85</h1>
+<p>Released on 2026-12-31.</p>
+<p>On Windows, preview no longer misses saves when many files change at once. Installing every skill no longer copies the docs folder.</p>
+<h2>Preview</h2>
+<ul>
+<li>On Windows, preview no longer misses saves when many files change at once. Before, an open tab could keep showing the old version. (<a href="https://github.com/heygen-com/hyperframes/commit/55c9292a833dfe36bfc8c906b252c5450185b479">55c9292a83</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11329">#11329</a>)</li>
+<li>On Windows, preview also notices files saved, deleted or renamed while it is starting up. This gap was found by reading the code and simulating it, and was not measured on Windows. (<a href="https://github.com/heygen-com/hyperframes/commit/e988adeedce2405a4b464cc926f246ccdea631b6">e988adeedc</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11332">#11332</a>)</li>
+</ul>
+<h2>Skills</h2>
+<ul>
+<li>Installing every skill with <code>npx skills add</code> copies about 5 MB instead of about 140 MB. The docs folder no longer comes along. (<a href="https://github.com/heygen-com/hyperframes/commit/f510304a888d27b398961cc56b4cbf02e3c05255">f510304a88</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11327">#11327</a>)</li>
+</ul>
+<h2>Docs and catalog</h2>
+<ul>
+<li>Catalog pages that only have a recorded clip show their clip, install command and code again. (<a href="https://github.com/heygen-com/hyperframes/commit/94bbc8d97f8870dcab361821a6e9a3b9d60bc3be">94bbc8d97f</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11313">#11313</a>)</li>
+<li>Copy-paste examples in the catalog keep apostrophes in their default values. (<a href="https://github.com/heygen-com/hyperframes/commit/87c38af42a5fd093db01f893347548504372e987">87c38af42a</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11317">#11317</a>)</li>
+<li>The Chat Thread default messages show a plain apostrophe. (<a href="https://github.com/heygen-com/hyperframes/commit/fac922613eaec94df92d3f48b697bea54fc1c4c5">fac922613e</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11312">#11312</a>)</li>
+<li>The determinism page says which frames can still differ between renders. (<a href="https://github.com/heygen-com/hyperframes/commit/28237ed7e82f60b412720f2ec8e76fe97b20c9ff">28237ed7e8</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11311">#11311</a>)</li>
+<li>The generated catalog pages are up to date with the registry. (<a href="https://github.com/heygen-com/hyperframes/commit/b091a57706427a78f4cd726f586db7e374536c82">b091a57706</a>, <a href="https://github.com/heygen-com/hyperframes/pull/11316">#11316</a>)</li>
+</ul>
+<h2>Full changelog</h2>
+<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.84...v0.10.85">https://github.com/heygen-com/hyperframes/compare/v0.10.84...v0.10.85</a></p>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[v0.10.84]]></title>
             <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.84</link>
@@ -4212,54 +4264,6 @@ Cloud renders now accept ZIP uploads up to 2 GiB. Studio previews load fewer vid
 <li><strong>Studio Server:</strong> A slow disk no longer freezes the server while a thumbnail is saved (<a href="https://github.com/heygen-com/hyperframes/commit/9d375a49bf9446c74fabdb329193fc9ef8bb6c7d">9d375a49bf</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9922">#9922</a>).</li>
 <li><strong>Studio:</strong> Split preview gesture hold out of previewChannel so ui drops core (<a href="https://github.com/heygen-com/hyperframes/commit/535ad410f264610d6bc4a9ce1ad62d6bcca0eb7c">535ad410f2</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9921">#9921</a>).</li>
 <li><strong>Studio:</strong> Close paused video frame host when preview iframe unmounts or retires (<a href="https://github.com/heygen-com/hyperframes/commit/2e7ea2f498026c66de67d8a2ac213dea14f3941e">2e7ea2f498</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9920">#9920</a>).</li>
-</ul>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[v0.10.32]]></title>
-            <link>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.32</link>
-            <guid>https://github.com/heygen-com/hyperframes/releases/tag/v0.10.32</guid>
-            <pubDate>Thu, 10 Dec 2026 18:13:08 GMT</pubDate>
-            <description><![CDATA[<h1>HyperFrames v0.10.32</h1>
-<p>Released on 2026-12-10.</p>
-<p>You can now sign in to HyperFrames from ChatGPT and Codex cloud sandboxes. This release also tightens Auto&#39;s edit check and keeps Studio preview editing working when a page sets its own policy meta.</p>
-<h2>Fixes</h2>
-<ul>
-<li><strong>Core:</strong> A page&#39;s own policy meta after the runtime keeps the preview&#39;s editing (<a href="https://github.com/heygen-com/hyperframes/commit/221e7ce5fe2a79fe3d23cfb86aac122c4f796a07">221e7ce5fe</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9884">#9884</a>).</li>
-<li><strong>CLI:</strong> Sign in from ChatGPT and Codex cloud sandboxes (<a href="https://github.com/heygen-com/hyperframes/commit/0582d14217dd18dde02a66a3194a6649e0997f99">0582d14217</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9877">#9877</a>).</li>
-<li><strong>CLI:</strong> Auto&#39;s play record covers shadow roots (<a href="https://github.com/heygen-com/hyperframes/commit/6f6448f485bf2d1d40f91e0e4580f519ae13808b">6f6448f485</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9858">#9858</a>).</li>
-<li><strong>CLI:</strong> Edit check follows values into the sinks a page already has (<a href="https://github.com/heygen-com/hyperframes/commit/98aa74e74c775cf0e57eaad28a1304b8f5351f5d">98aa74e74c</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9850">#9850</a>).</li>
-<li><strong>CLI:</strong> Auto&#39;s edit check binds names the way the browser does (<a href="https://github.com/heygen-com/hyperframes/commit/77ea53a9fd646964a983932bd9d308358c7bcb1f">77ea53a9fd</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9849">#9849</a>).</li>
-<li><strong>CLI:</strong> Auto reads scheme addresses and in-play code as Chrome does on any origin (<a href="https://github.com/heygen-com/hyperframes/commit/d7753d3c997a29c0d7e259b99c7328445fc8e1fa">d7753d3c99</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9851">#9851</a>).</li>
-<li><strong>CLI:</strong> Auto&#39;s edit check judges property names chosen at run time (<a href="https://github.com/heygen-com/hyperframes/commit/d359af6ca2d882e89f88e7e52fad124df4349f23">d359af6ca2</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9852">#9852</a>).</li>
-</ul>
-<h2>Full changelog</h2>
-<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.31...v0.10.32">https://github.com/heygen-com/hyperframes/compare/v0.10.31...v0.10.32</a></p>
-<h2>Also in this release</h2>
-<ul>
-<li><strong>Studio Server:</strong> Renaming a nested folder rewrites the paths files beside it use (<a href="https://github.com/heygen-com/hyperframes/commit/ddf70d59de2b9758dc9c3309e5a18deeb17806f6">ddf70d59de</a>, <a href="https://github.com/heygen-com/hyperframes/pull/6367">#6367</a>).</li>
-<li><strong>Producer:</strong> Avoid double PNG disk reads and cache injected HTML in fileServer (<a href="https://github.com/heygen-com/hyperframes/commit/e8911c8929cf67eb7b935b0a2f5a76981eb31986">e8911c8929</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9904">#9904</a>).</li>
-</ul>
-]]></description>
-            <content:encoded><![CDATA[<h1>HyperFrames v0.10.32</h1>
-<p>Released on 2026-12-10.</p>
-<p>You can now sign in to HyperFrames from ChatGPT and Codex cloud sandboxes. This release also tightens Auto&#39;s edit check and keeps Studio preview editing working when a page sets its own policy meta.</p>
-<h2>Fixes</h2>
-<ul>
-<li><strong>Core:</strong> A page&#39;s own policy meta after the runtime keeps the preview&#39;s editing (<a href="https://github.com/heygen-com/hyperframes/commit/221e7ce5fe2a79fe3d23cfb86aac122c4f796a07">221e7ce5fe</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9884">#9884</a>).</li>
-<li><strong>CLI:</strong> Sign in from ChatGPT and Codex cloud sandboxes (<a href="https://github.com/heygen-com/hyperframes/commit/0582d14217dd18dde02a66a3194a6649e0997f99">0582d14217</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9877">#9877</a>).</li>
-<li><strong>CLI:</strong> Auto&#39;s play record covers shadow roots (<a href="https://github.com/heygen-com/hyperframes/commit/6f6448f485bf2d1d40f91e0e4580f519ae13808b">6f6448f485</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9858">#9858</a>).</li>
-<li><strong>CLI:</strong> Edit check follows values into the sinks a page already has (<a href="https://github.com/heygen-com/hyperframes/commit/98aa74e74c775cf0e57eaad28a1304b8f5351f5d">98aa74e74c</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9850">#9850</a>).</li>
-<li><strong>CLI:</strong> Auto&#39;s edit check binds names the way the browser does (<a href="https://github.com/heygen-com/hyperframes/commit/77ea53a9fd646964a983932bd9d308358c7bcb1f">77ea53a9fd</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9849">#9849</a>).</li>
-<li><strong>CLI:</strong> Auto reads scheme addresses and in-play code as Chrome does on any origin (<a href="https://github.com/heygen-com/hyperframes/commit/d7753d3c997a29c0d7e259b99c7328445fc8e1fa">d7753d3c99</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9851">#9851</a>).</li>
-<li><strong>CLI:</strong> Auto&#39;s edit check judges property names chosen at run time (<a href="https://github.com/heygen-com/hyperframes/commit/d359af6ca2d882e89f88e7e52fad124df4349f23">d359af6ca2</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9852">#9852</a>).</li>
-</ul>
-<h2>Full changelog</h2>
-<p><a href="https://github.com/heygen-com/hyperframes/compare/v0.10.31...v0.10.32">https://github.com/heygen-com/hyperframes/compare/v0.10.31...v0.10.32</a></p>
-<h2>Also in this release</h2>
-<ul>
-<li><strong>Studio Server:</strong> Renaming a nested folder rewrites the paths files beside it use (<a href="https://github.com/heygen-com/hyperframes/commit/ddf70d59de2b9758dc9c3309e5a18deeb17806f6">ddf70d59de</a>, <a href="https://github.com/heygen-com/hyperframes/pull/6367">#6367</a>).</li>
-<li><strong>Producer:</strong> Avoid double PNG disk reads and cache injected HTML in fileServer (<a href="https://github.com/heygen-com/hyperframes/commit/e8911c8929cf67eb7b935b0a2f5a76981eb31986">e8911c8929</a>, <a href="https://github.com/heygen-com/hyperframes/pull/9904">#9904</a>).</li>
 </ul>
 ]]></content:encoded>
         </item>
